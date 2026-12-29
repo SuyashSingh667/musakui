@@ -161,9 +161,11 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
       if (!container) return;
       const width = container.clientWidth;
       const height = container.clientHeight;
+      const isMobile = width < 640;
+      const circleHalf = isMobile ? 14 : 16;
       const rowYs = rowRefs.current
         .slice(0, rows.length)
-        .map((el) => (el ? el.offsetTop + 16 : 0));
+        .map((el) => (el ? el.offsetTop + circleHalf : 0));
       setTrackMetrics({ width, height, rowYs });
     };
 
@@ -180,8 +182,8 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
     }
 
     const isMobile = width < 640;
-    const padX = isMobile ? 20 : 56;
-    const gap = isMobile ? 6 : 16;
+    const padX = isMobile ? 24 : 56;
+    const gap = isMobile ? 8 : 16;
     const usableW = width - padX * 2;
     const colW = (usableW - gap * 2) / 3;
     const colCenters = [
@@ -190,10 +192,10 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
       padX + colW * 2.5 + gap * 2,
     ];
     const leftTurnX = isMobile
-      ? 10
+      ? 9
       : Math.max(24, colCenters[0] - 48);
     const rightTurnX = isMobile
-      ? width - 10
+      ? width - 9
       : Math.min(width - 24, colCenters[2] + 48);
 
     const buildPath = (maxRowIdx: number, endColX?: number) => {
@@ -316,7 +318,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
       {/* Serpentine Metro-Line Path */}
       <div
         ref={trackContainerRef}
-        className="relative px-5 sm:px-14 py-4 space-y-10 sm:space-y-12"
+        className="relative px-6 sm:px-14 py-4 space-y-12 sm:space-y-14"
       >
         {/* Single Continuous Curved SVG Metro Track */}
         {fullTrackD && (
@@ -331,7 +333,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
               fill="none"
               stroke="var(--ink)"
               strokeOpacity={0.75}
-              strokeWidth={isMobileTrack ? 10 : 13}
+              strokeWidth={isMobileTrack ? 8 : 13}
               strokeLinecap="round"
               strokeLinejoin="round"
             />
@@ -340,7 +342,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
               d={fullTrackD}
               fill="none"
               stroke="#dbe4cf"
-              strokeWidth={isMobileTrack ? 6 : 8}
+              strokeWidth={isMobileTrack ? 5 : 8}
               strokeLinecap="round"
               strokeLinejoin="round"
             />
@@ -350,7 +352,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                 d={progressTrackD}
                 fill="none"
                 stroke="#6c7f5e"
-                strokeWidth={isMobileTrack ? 6 : 8}
+                strokeWidth={isMobileTrack ? 5 : 8}
                 strokeLinecap="round"
                 strokeLinejoin="round"
               />
@@ -370,7 +372,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
               }}
               className="relative"
             >
-              <div className="relative z-10 grid grid-cols-3 gap-1.5 sm:gap-4">
+              <div className="relative z-10 grid grid-cols-3 gap-2 sm:gap-4">
                 {ordered.map((node, nIdx) => {
                   if (node.kind === 'readit') {
                     const globalIdx = nodes.indexOf(node);
@@ -385,17 +387,15 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                     return (
                       <div
                         key={`read-${node.stop.id}`}
-                        className={`flex flex-col items-center text-center gap-2 ${
-                          isReadLocked ? 'opacity-50' : ''
-                        }`}
+                        className="flex flex-col items-center text-center gap-2"
                       >
                         <button
                           type="button"
                           disabled={isReadLocked}
                           onClick={() => !isReadLocked && openReadIt(node.stop)}
-                          className={`w-8 h-8 rounded-full border-2 border-dashed flex items-center justify-center shadow-xs transition-transform ${
+                          className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border-2 border-dashed flex items-center justify-center shadow-xs transition-transform ${
                             isReadLocked
-                              ? 'border-[var(--ink)]/30 bg-[var(--surface)] text-[var(--muted)] cursor-not-allowed'
+                              ? 'border-[var(--ink)]/30 bg-[var(--bg)] text-[var(--muted)] cursor-not-allowed'
                               : 'border-[var(--indigo)] bg-[var(--surface)] text-[var(--indigo)] hover:scale-110 cursor-pointer'
                           }`}
                           title={
@@ -416,7 +416,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                           onClick={() => !isReadLocked && openReadIt(node.stop)}
                           className={`rounded-xl border border-dashed border-[var(--hairline)] bg-[var(--surface)]/75 px-1.5 py-1.5 sm:px-3 sm:py-2 transition ${
                             isReadLocked
-                              ? 'cursor-not-allowed'
+                              ? 'opacity-55 cursor-not-allowed'
                               : 'hover:border-[var(--indigo)] cursor-pointer'
                           }`}
                         >
@@ -444,19 +444,17 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                     <div
                       key={`stop-${node.stopNumber}-${nIdx}`}
                       ref={isCurrent ? currentStopRef : undefined}
-                      className={`flex flex-col items-center text-center gap-2 ${
-                        isLocked ? 'opacity-50' : ''
-                      }`}
+                      className="flex flex-col items-center text-center gap-2"
                     >
                       {/* Node Circle */}
                       <div className="relative">
                         <div
-                          className={`w-8 h-8 rounded-full border-2 flex items-center justify-center text-[11px] font-extrabold transition ${
+                          className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border-2 flex items-center justify-center text-[11px] font-extrabold transition ${
                             isCurrent
                               ? 'border-[var(--vermilion)] bg-[var(--vermilion)] text-white ring-4 ring-[var(--vermilion)]/25'
                               : isStopDone
                                 ? 'border-[var(--matcha)] bg-[var(--matcha)] text-white'
-                                : 'border-[var(--ink)]/50 bg-[var(--surface)] text-[var(--muted)]'
+                                : 'border-[var(--ink)]/40 bg-[var(--bg)] text-[var(--muted)]'
                           }`}
                         >
                           {isStopDone ? (
@@ -479,7 +477,9 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                         className={`w-full max-w-[172px] rounded-xl sm:rounded-2xl px-1 sm:px-2.5 py-1.5 sm:py-2 transition ${
                           isCurrent
                             ? 'border-2 border-[var(--ink)] bg-[var(--surface)] shadow-md mt-1'
-                            : 'bg-transparent'
+                            : isLocked
+                              ? 'bg-transparent opacity-55'
+                              : 'bg-transparent'
                         }`}
                       >
                         <div className="flex justify-center gap-1 sm:gap-1.5">
@@ -491,7 +491,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                                 type="button"
                                 disabled={isLocked}
                                 onClick={() => !isLocked && onOpenKanji(k)}
-                                className={`w-7 h-7 sm:w-9 sm:h-9 rounded-md sm:rounded-lg font-mincho text-sm sm:text-lg font-bold flex items-center justify-center transition ${
+                                className={`w-[26px] h-[26px] sm:w-9 sm:h-9 rounded-md sm:rounded-lg font-mincho text-xs sm:text-lg font-bold flex items-center justify-center transition ${
                                   isLocked
                                     ? 'border border-dashed border-[var(--ink)]/30 bg-[var(--surface)]/40 text-[var(--muted)] cursor-not-allowed'
                                     : kLearned
@@ -509,7 +509,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                             );
                           })}
                         </div>
-                        <div className="mt-1.5 text-[11px] font-medium text-[var(--muted)] truncate">
+                        <div className="mt-1.5 text-[9.5px] sm:text-[11px] leading-snug font-medium text-[var(--muted)] line-clamp-2">
                           {node.kanji.map((k) => k.meanings.en?.[0] ?? '').join(' · ')}
                         </div>
                       </div>
