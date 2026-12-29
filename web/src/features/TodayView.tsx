@@ -66,7 +66,7 @@ export function TodayView({
       }}
     >
       {/* Classical Framed Greeting & Jar */}
-      <div className="flex items-stretch justify-center gap-8">
+      <div className="flex items-stretch justify-center gap-0 lg:gap-8">
         <ClassicalColumn side="left" />
 
         <div className="flex-1 max-w-2xl space-y-6">
@@ -89,7 +89,7 @@ export function TodayView({
               Your Dailoqa Journey Guide
             </h1>
 
-            <div className="flex flex-wrap items-center justify-center gap-5 pt-1 text-sm">
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5 pt-1 text-sm">
               <span className="inline-flex items-center gap-1.5 font-semibold">
                 <Flame className="w-4 h-4 text-[var(--vermilion)]" />
                 {progress.streakDays} day streak

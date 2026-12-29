@@ -418,7 +418,7 @@ export function StudioView({
           </motion.div>
 
           {/* Right: Sumi Brush Canvas & SRS Grading */}
-          <div className="lg:col-span-6 rounded-3xl border border-[var(--hairline)] bg-[var(--surface)] p-6 flex flex-col items-center gap-5">
+          <div className="lg:col-span-6 rounded-3xl border border-[var(--hairline)] bg-[var(--surface)] p-4 sm:p-6 flex flex-col items-center gap-5">
             <BrushCanvas
               paths={activeKanji.paths}
               starts={activeKanji.starts}
@@ -542,7 +542,7 @@ export function StudioView({
               </div>
             </div>
 
-            <div className="lg:col-span-7 rounded-3xl border border-[var(--hairline)] bg-[var(--surface)] p-6 flex flex-col items-center gap-5">
+            <div className="lg:col-span-7 rounded-3xl border border-[var(--hairline)] bg-[var(--surface)] p-4 sm:p-6 flex flex-col items-center gap-5">
               <BrushCanvas
                 paths={activeKana.paths}
                 starts={activeKana.starts}

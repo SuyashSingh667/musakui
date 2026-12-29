@@ -295,7 +295,7 @@ export default function App() {
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 pb-24 sm:pb-10">
+      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-8 pb-28 sm:pb-10">
         {tab === 'today' && (
           <TodayView
             data={data}
@@ -346,21 +346,21 @@ export default function App() {
       </main>
 
       {/* Mobile Bottom Nav */}
-      <nav className="sm:hidden fixed bottom-0 inset-x-0 z-30 border-t border-[var(--hairline)] bg-[var(--surface)]/95 backdrop-blur-md px-4 py-2 flex justify-around">
+      <nav className="sm:hidden fixed bottom-0 inset-x-0 z-30 border-t border-[var(--hairline)] bg-[var(--surface)]/95 backdrop-blur-md px-1.5 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] flex justify-around gap-0.5">
         {navItems.map((item) => {
           const Icon = item.icon;
           const active = tab === item.id;
           return (
-              <button
+            <button
               key={item.id}
               type="button"
               onClick={() => navigate(item.id)}
-              className={`flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-semibold cursor-pointer ${
+              className={`flex-1 min-w-0 flex flex-col items-center gap-0.5 px-1 py-1.5 rounded-xl text-[10px] font-semibold touch-manipulation cursor-pointer ${
                 active ? 'text-[var(--vermilion)]' : 'text-[var(--muted)]'
               }`}
             >
-              <Icon className="w-4 h-4" />
-              <span>{item.label}</span>
+              <Icon className="w-4 h-4 shrink-0" />
+              <span className="truncate max-w-full">{item.label}</span>
             </button>
           );
         })}

@@ -156,6 +156,20 @@ export function BrushCanvas({
   );
 
   const [themeTick, setThemeTick] = useState(0);
+  const [canvasSize, setCanvasSize] = useState(() =>
+    typeof window !== 'undefined'
+      ? Math.min(size, Math.max(230, window.innerWidth - 72))
+      : size,
+  );
+
+  useEffect(() => {
+    const updateSize = () => {
+      setCanvasSize(Math.min(size, Math.max(230, window.innerWidth - 72)));
+    };
+    updateSize();
+    window.addEventListener('resize', updateSize);
+    return () => window.removeEventListener('resize', updateSize);
+  }, [size]);
 
   useEffect(() => {
     const meta = document.querySelector('meta[name="color-scheme"]');
@@ -174,16 +188,16 @@ export function BrushCanvas({
     const canvas = canvasRef.current;
     if (!canvas) return;
     const dpr = window.devicePixelRatio || 1;
-    canvas.width = size * dpr;
-    canvas.height = size * dpr;
+    canvas.width = canvasSize * dpr;
+    canvas.height = canvasSize * dpr;
 
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
     ctx.scale(dpr, dpr);
-    ctx.clearRect(0, 0, size, size);
+    ctx.clearRect(0, 0, canvasSize, canvasSize);
 
-    const scale = size / VIEWBOX;
+    const scale = canvasSize / VIEWBOX;
     const scheme = document.querySelector('meta[name="color-scheme"]')?.getAttribute('content');
     const isDark =
       scheme === 'dark' ||
@@ -231,7 +245,7 @@ export function BrushCanvas({
         : defaultInk;
       drawBrushStroke(activePoints, activeCol);
     }
-  }, [completedStrokes, activePoints, size, effectiveColorCoded, storySteps, nextStrokeIdx, themeTick]);
+  }, [completedStrokes, activePoints, canvasSize, effectiveColorCoded, storySteps, nextStrokeIdx, themeTick]);
 
   const handlePointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
     if (isFinished || isPlayingDemo) return;
@@ -366,7 +380,7 @@ export function BrushCanvas({
         }
         transition={{ duration: 0.28 }}
         className="relative rounded-2xl border border-[var(--hairline)] bg-[var(--surface)] shadow-sm overflow-hidden select-none"
-        style={{ width: size, height: size }}
+        style={{ width: canvasSize, height: canvasSize }}
       >
         <svg
           viewBox={`0 0 ${VIEWBOX} ${VIEWBOX}`}
@@ -474,7 +488,7 @@ export function BrushCanvas({
         </div>
       </motion.div>
 
-      <div className="flex items-center gap-2">
+      <div className="flex flex-wrap items-center justify-center gap-2">
         <button
           type="button"
           onClick={() => setShowGuide((v) => !v)}

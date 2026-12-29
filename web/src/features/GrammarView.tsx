@@ -146,7 +146,7 @@ export function GrammarView({ data }: GrammarViewProps) {
       {/* PARTICLES DIVISION (kept as-is) */}
       {division === 'particles' && (
         <div className="space-y-6">
-          <div className="inline-flex rounded-full border border-[var(--hairline)] bg-[var(--surface)] p-1">
+          <div className="inline-flex flex-wrap justify-center max-w-full rounded-full border border-[var(--hairline)] bg-[var(--surface)] p-1 gap-0.5">
             {(
               [
                 { id: 'particles', label: 'Particles' },
@@ -514,8 +514,24 @@ export function GrammarView({ data }: GrammarViewProps) {
             </div>
           </div>
 
-          {/* Lesson / Category Filter Pills */}
-          <div className="flex gap-1.5 overflow-x-auto pb-1">
+          {/* Lesson / Category Filter: Dropdown on mobile, Pills on sm+ */}
+          <div className="sm:hidden">
+            <select
+              value={selectedGroup}
+              onChange={(e) => setSelectedGroup(e.target.value)}
+              aria-label="Filter grammar by lesson or topic"
+              className="w-full rounded-2xl border border-[var(--hairline)] bg-[var(--surface)] px-3.5 py-2.5 text-xs font-semibold text-[var(--ink)] outline-none focus:border-[var(--matcha)]"
+            >
+              <option value="ALL">All ({levelPatterns.length})</option>
+              {groups.map((grp) => (
+                <option key={grp} value={grp}>
+                  {grp}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="hidden sm:flex gap-1.5 overflow-x-auto pb-1">
             <button
               type="button"
               onClick={() => setSelectedGroup('ALL')}

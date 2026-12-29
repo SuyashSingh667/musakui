@@ -514,7 +514,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
 
       {/* Compact Next Stop Banner */}
       {nextKanjiStop && (
-        <div className="sticky bottom-16 sm:bottom-4 z-20 flex justify-center">
+        <div className="sticky bottom-20 sm:bottom-4 z-20 flex justify-center">
           <button
             type="button"
             onClick={() => {
