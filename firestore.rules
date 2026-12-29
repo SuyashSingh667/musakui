@@ -1,0 +1,103 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures:
+//
+// Collection: users
+// Document ID: {userId} (must match Firebase Auth UID)
+// Fields:
+//   - version: int (required, must equal 1) - schema version
+//   - cards: map (required, max 20000 entries) - SRS/study card progress map
+//   - streakDays: int (required, 0 <= streakDays <= 100000) - study streak count
+//   - lastStudyDay: string | null (optional, string length <= 20) - last study date key
+//   - totalStrokesDrawn: int (required, 0 <= totalStrokesDrawn <= 100000000) - cumulative strokes drawn
+//   - updatedAt: int (required, > 0) - client/epoch timestamp in milliseconds
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if user owns the resource (for user-owned documents)
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Validate required fields exist
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate that the document contains only the allowed fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // ===============================================================
+    // Domain Validators (Used in both create and update)
+    // ===============================================================
+
+    function isValidUserDoc(data) {
+      return hasRequiredFields([
+               'version',
+               'cards',
+               'streakDays',
+               'totalStrokesDrawn',
+               'updatedAt'
+             ]) &&
+             hasOnlyAllowedFields([
+               'version',
+               'cards',
+               'streakDays',
+               'lastStudyDay',
+               'totalStrokesDrawn',
+               'updatedAt'
+             ]) &&
+             data.version is int &&
+             data.version == 1 &&
+             data.cards is map &&
+             data.cards.size() <= 20000 &&
+             data.streakDays is int &&
+             data.streakDays >= 0 &&
+             data.streakDays <= 100000 &&
+             data.totalStrokesDrawn is int &&
+             data.totalStrokesDrawn >= 0 &&
+             data.totalStrokesDrawn <= 100000000 &&
+             data.updatedAt is int &&
+             data.updatedAt > 0 &&
+             (
+               !('lastStudyDay' in data) ||
+               data.lastStudyDay == null ||
+               (data.lastStudyDay is string && data.lastStudyDay.size() <= 20)
+             );
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && isValidUserDoc(request.resource.data);
+      allow update: if isOwner(userId) && isValidUserDoc(request.resource.data);
+      allow delete: if isOwner(userId);
+    }
+
+    // Default deny all other reads and writes
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

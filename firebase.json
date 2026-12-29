@@ -1,0 +1,20 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Musakui",
+        "supportEmail": "suyashsingh33333@gmail.com",
+        "authorizedRedirectUris": [
+          "https://musakui-ae7bd.firebaseapp.com/__/auth/handler",
+          "https://musakui.vercel.app/__/auth/handler",
+          "https://suyashsingh667.github.io/__/auth/handler",
+          "http://localhost:5173/__/auth/handler"
+        ]
+      }
+    }
+  }
+}

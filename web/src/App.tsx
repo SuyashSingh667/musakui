@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
+import { onAuthStateChanged, type User } from 'firebase/auth';
 import {
   Sparkles,
   Brush,
@@ -9,7 +10,14 @@ import {
   ScrollText,
   Sun,
   Moon,
+  User as UserIcon,
 } from 'lucide-react';
+import { auth } from './core/firebase';
+import {
+  loadCloudProgress,
+  mergeProgress,
+  saveCloudProgress,
+} from './core/cloudSync';
 import { loadDatasets, type LoadedDatasets } from './data/stores';
 import {
   createCard,
@@ -29,6 +37,7 @@ import { GrammarView } from './features/GrammarView';
 import { PathView } from './features/PathView';
 import { ReviewQuizView } from './features/ReviewQuizView';
 import { ScrollView } from './features/ScrollView';
+import { AuthModal } from './features/AuthModal';
 
 type Tab = 'today' | 'studio' | 'grammar' | 'path' | 'scroll' | 'search' | 'review';
 type ThemePref = 'light' | 'dark';
@@ -44,6 +53,12 @@ export default function App() {
   const [progress, setProgress] = useState<UserProgress>(() => loadProgress());
   const [activeKanji, setActiveKanji] = useState<KanjiEntry | null>(null);
   const [reviewBatch, setReviewBatch] = useState<KanjiEntry[]>([]);
+  const [user, setUser] = useState<User | null>(null);
+  const [authOpen, setAuthOpen] = useState(false);
+  const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced' | 'error'>('idle');
+  const hydratedUidRef = useRef<string | null>(null);
+  const progressRef = useRef(progress);
+  progressRef.current = progress;
   const [theme, setTheme] = useState<ThemePref>(() => {
     try {
       const saved = localStorage.getItem('color-scheme');
@@ -83,7 +98,46 @@ export default function App() {
 
   useEffect(() => {
     saveProgress(progress);
-  }, [progress]);
+    if (!user || hydratedUidRef.current !== user.uid) return;
+    setSyncStatus('syncing');
+    const timer = window.setTimeout(() => {
+      saveCloudProgress(user.uid, progress)
+        .then(() => setSyncStatus('synced'))
+        .catch(() => setSyncStatus('error'));
+    }, 600);
+    return () => window.clearTimeout(timer);
+  }, [progress, user]);
+
+  const syncUserProgress = async (u: User) => {
+    setSyncStatus('syncing');
+    try {
+      const remote = await loadCloudProgress(u.uid);
+      const merged = remote
+        ? mergeProgress(progressRef.current, remote)
+        : progressRef.current;
+      hydratedUidRef.current = u.uid;
+      setProgress(merged);
+      saveProgress(merged);
+      await saveCloudProgress(u.uid, merged);
+      setSyncStatus('synced');
+    } catch {
+      hydratedUidRef.current = u.uid;
+      setSyncStatus('error');
+    }
+  };
+
+  useEffect(() => {
+    const unsub = onAuthStateChanged(auth, (u) => {
+      setUser(u);
+      if (u) {
+        void syncUserProgress(u);
+      } else {
+        hydratedUidRef.current = null;
+        setSyncStatus('idle');
+      }
+    });
+    return () => unsub();
+  }, []);
 
   useEffect(() => {
     const meta = document.querySelector('meta[name="color-scheme"]');
@@ -279,6 +333,27 @@ export default function App() {
           <div className="flex items-center gap-2">
             <button
               type="button"
+              onClick={() => setAuthOpen(true)}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full border border-[var(--hairline)] bg-[var(--surface)] hover:bg-[var(--elevated)] text-xs font-semibold cursor-pointer"
+              aria-label={user ? 'Account settings' : 'Sign in'}
+              title={user ? `Signed in as ${user.email ?? user.displayName}` : 'Sign in to sync progress'}
+            >
+              {user?.photoURL ? (
+                <img
+                  src={user.photoURL}
+                  alt=""
+                  className="w-4 h-4 rounded-full"
+                  referrerPolicy="no-referrer"
+                />
+              ) : (
+                <UserIcon className="w-3.5 h-3.5" />
+              )}
+              <span className="max-w-[84px] truncate">
+                {user ? (user.displayName?.split(' ')[0] ?? 'Account') : 'Sign In'}
+              </span>
+            </button>
+            <button
+              type="button"
               onClick={toggleTheme}
               className="p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] hover:bg-[var(--elevated)] cursor-pointer"
               aria-label="Toggle color theme"
@@ -365,6 +440,19 @@ export default function App() {
           );
         })}
       </nav>
+
+      <AuthModal
+        open={authOpen}
+        onClose={() => setAuthOpen(false)}
+        user={user}
+        syncStatus={syncStatus}
+        onSyncNow={() => user && void syncUserProgress(user)}
+        learnedCount={
+          Object.values(progress.cards).filter(
+            (c) => c.reps >= 1 && !c.id.startsWith('kana:'),
+          ).length
+        }
+      />
     </div>
   );
 }
