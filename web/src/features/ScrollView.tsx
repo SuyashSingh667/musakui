@@ -117,22 +117,22 @@ export function ScrollView({ data, progress, onOpenKanji }: ScrollViewProps) {
       </div>
 
       {/* Classic Hanging Scroll */}
-      <div className="relative mx-auto w-full max-w-[340px] flex flex-col items-center">
+      <div className="relative mx-auto w-full max-w-[340px] sm:max-w-[460px] md:max-w-[520px] flex flex-col items-center">
         {/* Top Wooden Dowel */}
-        <div className="w-full h-3 rounded-full bg-[var(--ink)] border border-[var(--ink)]/40 shadow-sm z-10" />
+        <div className="w-full h-3 sm:h-3.5 rounded-full bg-[var(--ink)] border border-[var(--ink)]/40 shadow-sm z-10" />
 
         {/* Scroll Sheet */}
         <motion.div
           key={level}
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          className="w-[92%] bg-[var(--surface)] border-x border-[var(--hairline)] px-5 py-6 shadow-lg space-y-5"
+          className="w-[92%] bg-[var(--surface)] border-x border-[var(--hairline)] px-5 py-6 sm:px-8 sm:py-8 shadow-lg space-y-5 sm:space-y-6"
         >
           <div className="flex items-baseline justify-between gap-3">
-            <h1 className="font-display italic text-xl font-bold">
+            <h1 className="font-display italic text-xl sm:text-2xl font-bold">
               My {level} scroll
             </h1>
-            <span className="text-xs font-semibold text-[var(--muted)]">
+            <span className="text-xs sm:text-sm font-semibold text-[var(--muted)]">
               {learnedInLevel.length} of {levelKanji.length}
             </span>
           </div>
@@ -145,7 +145,7 @@ export function ScrollView({ data, progress, onOpenKanji }: ScrollViewProps) {
               </p>
             </div>
           ) : (
-            <div className="grid grid-cols-4 gap-2.5">
+            <div className="grid grid-cols-4 gap-2.5 sm:gap-3.5">
               {learnedInLevel.map((k) => (
                 <button
                   key={k.c}
