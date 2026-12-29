@@ -60,7 +60,7 @@ export function TodayView({
 
   return (
     <div
-      className="space-y-8"
+      className="space-y-4 sm:space-y-8"
       onClick={() => {
         if (highlightedLevel) setHighlightedLevel(null);
       }}
@@ -69,11 +69,11 @@ export function TodayView({
       <div className="flex items-stretch justify-center gap-0 lg:gap-8">
         <ClassicalColumn side="left" />
 
-        <div className="flex-1 max-w-2xl space-y-6">
+        <div className="flex-1 max-w-2xl space-y-2.5 sm:space-y-6">
           <motion.section
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-center space-y-3 pt-1"
+            className="text-center space-y-1.5 sm:space-y-3 pt-0 sm:pt-1"
           >
             <div className="hidden sm:block">
               <DebossedSeal />
@@ -87,11 +87,11 @@ export function TodayView({
               </span>
             </div>
 
-            <h1 className="font-display italic text-3xl sm:text-5xl font-bold tracking-tight">
+            <h1 className="font-display italic text-2xl sm:text-5xl font-bold tracking-tight">
               Your Dailoqa Journey Guide
             </h1>
 
-            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5 pt-1 text-sm">
+            <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-5 pt-0.5 sm:pt-1 text-xs sm:text-sm">
               <span className="inline-flex items-center gap-1.5 font-semibold">
                 <Flame className="w-4 h-4 text-[var(--vermilion)]" />
                 {progress.streakDays} day streak
@@ -121,10 +121,12 @@ export function TodayView({
             )}
           </motion.section>
 
-          <VictorianDivider />
+          <div className="hidden sm:block">
+            <VictorianDivider />
+          </div>
 
           {/* Centered Kanji Jar */}
-          <section className="flex justify-center py-2">
+          <section className="flex justify-center py-0 sm:py-2 scale-[0.9] sm:scale-100 origin-top -mb-9 sm:mb-0">
             <KanjiJar
               learnedKanji={learnedKanji}
               dueIds={dueIds}

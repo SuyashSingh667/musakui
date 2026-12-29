@@ -208,7 +208,7 @@ export default function App() {
     <div className="min-h-screen washi-grain flex flex-col">
       {/* Top Bar */}
       <header className="sticky top-0 z-30 border-b border-[var(--hairline)] bg-[var(--bg)]/85 backdrop-blur-md">
-        <div className="w-full px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <div className="w-full px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-4">
           <button
             type="button"
             onClick={() => navigate('today')}
@@ -295,7 +295,7 @@ export default function App() {
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-8 pb-28 sm:pb-10">
+      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 pt-2.5 pb-28 sm:py-8 sm:pb-10">
         {tab === 'today' && (
           <TodayView
             data={data}
