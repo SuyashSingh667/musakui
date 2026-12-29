@@ -6,6 +6,7 @@
 node_modules/
 dist/
 *.tsbuildinfo
+.vercel/
 
 # Environment & OS files
 .env
