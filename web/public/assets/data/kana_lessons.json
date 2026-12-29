@@ -1,0 +1,734 @@
+{
+ "version": 1,
+ "lessons": [
+  {
+   "id": "dakuten",
+   "badge": "が",
+   "title": {
+    "en": "Two dots and a circle",
+    "fr": "Deux points et un rond"
+   },
+   "pathLabel": {
+    "en": "が ぱ · Two dots and a circle",
+    "fr": "が ぱ · Deux points et un rond"
+   },
+   "intro": {
+    "en": "Two dots make a sound buzz: か ka becomes が ga. A little circle turns は ha into ぱ pa. 25 new sounds, and every kanji reading that uses them.",
+    "fr": "Deux points font vibrer le son : か ka devient が ga. Un petit rond change は ha en ぱ pa. 25 nouveaux sons, et toutes les lectures de kanji qui s’en servent."
+   },
+   "count": 25,
+   "video": "kana-dakuten",
+   "rows": [
+    {
+     "base": "かきくけこ",
+     "mark": "゛",
+     "cells": [
+      {
+       "kana": "が",
+       "ro": "ga",
+       "kata": "ガ"
+      },
+      {
+       "kana": "ぎ",
+       "ro": "gi",
+       "kata": "ギ"
+      },
+      {
+       "kana": "ぐ",
+       "ro": "gu",
+       "kata": "グ"
+      },
+      {
+       "kana": "げ",
+       "ro": "ge",
+       "kata": "ゲ"
+      },
+      {
+       "kana": "ご",
+       "ro": "go",
+       "kata": "ゴ"
+      }
+     ],
+     "chip": {
+      "top": "か→",
+      "en": "+ dots",
+      "fr": "+ points"
+     }
+    },
+    {
+     "base": "さしすせそ",
+     "mark": "゛",
+     "cells": [
+      {
+       "kana": "ざ",
+       "ro": "za",
+       "kata": "ザ"
+      },
+      {
+       "kana": "じ",
+       "ro": "ji",
+       "kata": "ジ"
+      },
+      {
+       "kana": "ず",
+       "ro": "zu",
+       "kata": "ズ"
+      },
+      {
+       "kana": "ぜ",
+       "ro": "ze",
+       "kata": "ゼ"
+      },
+      {
+       "kana": "ぞ",
+       "ro": "zo",
+       "kata": "ゾ"
+      }
+     ],
+     "note": {
+      "en": "じ is ji, as in jeans.",
+      "fr": "じ se dit « dji », comme dans « jeans » en anglais."
+     },
+     "chip": {
+      "top": "さ→",
+      "en": "+ dots",
+      "fr": "+ points"
+     }
+    },
+    {
+     "base": "たちつてと",
+     "mark": "゛",
+     "cells": [
+      {
+       "kana": "だ",
+       "ro": "da",
+       "kata": "ダ"
+      },
+      {
+       "kana": "ぢ",
+       "ro": "ji",
+       "kata": "ヂ",
+       "rare": true
+      },
+      {
+       "kana": "づ",
+       "ro": "zu",
+       "kata": "ヅ",
+       "rare": true
+      },
+      {
+       "kana": "で",
+       "ro": "de",
+       "kata": "デ"
+      },
+      {
+       "kana": "ど",
+       "ro": "do",
+       "kata": "ド"
+      }
+     ],
+     "note": {
+      "en": "ぢ and づ sound just like じ and ず, and you’ll rarely see them.",
+      "fr": "ぢ et づ se disent comme じ et ず, et on les voit rarement."
+     },
+     "chip": {
+      "top": "た→",
+      "en": "+ dots",
+      "fr": "+ points"
+     }
+    },
+    {
+     "base": "はひふへほ",
+     "mark": "゛",
+     "cells": [
+      {
+       "kana": "ば",
+       "ro": "ba",
+       "kata": "バ"
+      },
+      {
+       "kana": "び",
+       "ro": "bi",
+       "kata": "ビ"
+      },
+      {
+       "kana": "ぶ",
+       "ro": "bu",
+       "kata": "ブ"
+      },
+      {
+       "kana": "べ",
+       "ro": "be",
+       "kata": "ベ"
+      },
+      {
+       "kana": "ぼ",
+       "ro": "bo",
+       "kata": "ボ"
+      }
+     ],
+     "chip": {
+      "top": "は→",
+      "en": "+ dots",
+      "fr": "+ points"
+     }
+    },
+    {
+     "base": "はひふへほ",
+     "mark": "゜",
+     "cells": [
+      {
+       "kana": "ぱ",
+       "ro": "pa",
+       "kata": "パ"
+      },
+      {
+       "kana": "ぴ",
+       "ro": "pi",
+       "kata": "ピ"
+      },
+      {
+       "kana": "ぷ",
+       "ro": "pu",
+       "kata": "プ"
+      },
+      {
+       "kana": "ぺ",
+       "ro": "pe",
+       "kata": "ペ"
+      },
+      {
+       "kana": "ぽ",
+       "ro": "po",
+       "kata": "ポ"
+      }
+     ],
+     "note": {
+      "en": "The little circle turns h into p.",
+      "fr": "Le petit rond change le h en p."
+     },
+     "chip": {
+      "top": "は→",
+      "en": "+ circle",
+      "fr": "+ rond"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “pa”?",
+      "fr": "Lequel se dit « pa » ?"
+     },
+     "options": [
+      {
+       "ja": "ば"
+      },
+      {
+       "ja": "は"
+      },
+      {
+       "ja": "ぱ"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "ぱ is pa: the little circle turns h into p. ば (ba) has the two dots, は is ha.",
+      "fr": "ぱ se dit « pa » : le petit rond change h en p. ば (« ba ») a les deux points, は se dit « ha »."
+     },
+     "sound": "ぱ"
+    },
+    {
+     "prompt": {
+      "en": "Which one is “ga”?",
+      "fr": "Lequel se dit « ga » ?"
+     },
+     "options": [
+      {
+       "ja": "か"
+      },
+      {
+       "ja": "が"
+      },
+      {
+       "ja": "ざ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "が is ga: か (ka) with the two dots. ざ is za.",
+      "fr": "が se dit « ga » : か (« ka ») avec les deux points. ざ se dit « za »."
+     },
+     "sound": "が"
+    },
+    {
+     "prompt": {
+      "en": "You hear “ji”. Which one do you usually write?",
+      "fr": "Vous entendez « dji ». Lequel écrit-on presque toujours ?"
+     },
+     "options": [
+      {
+       "ja": "し"
+      },
+      {
+       "ja": "じ"
+      },
+      {
+       "ja": "ぢ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "じ. ぢ sounds the same, but it’s rare. し is shi.",
+      "fr": "じ. ぢ se dit pareil, mais on le voit rarement. し se dit « chi »."
+     },
+     "sound": "じ"
+    },
+    {
+     "prompt": {
+      "en": "How do you read だいがく (大学, university)?",
+      "fr": "Comment lit-on だいがく (大学, université) ?"
+     },
+     "options": [
+      {
+       "en": "taigaku",
+       "fr": "taigaku"
+      },
+      {
+       "en": "daigaku",
+       "fr": "daigaku"
+      },
+      {
+       "en": "daikaku",
+       "fr": "daikaku"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "daigaku: だ is da and が is ga, both with the two dots.",
+      "fr": "« daigakou » : だ se dit « da » et が « ga », tous deux avec les deux points."
+     },
+     "word": "だいがく"
+    }
+   ]
+  },
+  {
+   "id": "yoon",
+   "badge": "きゃ",
+   "title": {
+    "en": "Two kana, one beat",
+    "fr": "Deux kana, un seul temps"
+   },
+   "pathLabel": {
+    "en": "きゃ · Two kana, one beat",
+    "fr": "きゃ · Deux kana, un seul temps"
+   },
+   "intro": {
+    "en": "A small ゃ, ゅ or ょ joins the kana before it, and the two take one beat: き ki and a small ゃ make きゃ kya. 33 new sounds.",
+    "fr": "Un petit ゃ, ゅ ou ょ s’accroche au kana d’avant, et les deux ne comptent que pour un temps : き ki et un petit ゃ font きゃ kya. 33 nouveaux sons."
+   },
+   "count": 33,
+   "video": "kana-yoon",
+   "rows": [
+    {
+     "base": "き",
+     "baseRo": "ki",
+     "chip": {
+      "top": "き+",
+      "en": "ki +",
+      "fr": "ki +"
+     },
+     "cells": [
+      {
+       "kana": "きゃ",
+       "ro": "kya",
+       "kata": "キャ"
+      },
+      {
+       "kana": "きゅ",
+       "ro": "kyu",
+       "kata": "キュ"
+      },
+      {
+       "kana": "きょ",
+       "ro": "kyo",
+       "kata": "キョ"
+      }
+     ]
+    },
+    {
+     "base": "し",
+     "baseRo": "shi",
+     "chip": {
+      "top": "し+",
+      "en": "shi +",
+      "fr": "shi +"
+     },
+     "cells": [
+      {
+       "kana": "しゃ",
+       "ro": "sha",
+       "kata": "シャ"
+      },
+      {
+       "kana": "しゅ",
+       "ro": "shu",
+       "kata": "シュ"
+      },
+      {
+       "kana": "しょ",
+       "ro": "sho",
+       "kata": "ショ"
+      }
+     ],
+     "note": {
+      "en": "No y here: sha, shu, sho.",
+      "fr": "Pas de y ici : « cha », « chou », « cho »."
+     }
+    },
+    {
+     "base": "ち",
+     "baseRo": "chi",
+     "chip": {
+      "top": "ち+",
+      "en": "chi +",
+      "fr": "chi +"
+     },
+     "cells": [
+      {
+       "kana": "ちゃ",
+       "ro": "cha",
+       "kata": "チャ"
+      },
+      {
+       "kana": "ちゅ",
+       "ro": "chu",
+       "kata": "チュ"
+      },
+      {
+       "kana": "ちょ",
+       "ro": "cho",
+       "kata": "チョ"
+      }
+     ],
+     "note": {
+      "en": "No y here: cha, chu, cho.",
+      "fr": "Pas de y ici : « tcha », « tchou », « tcho »."
+     }
+    },
+    {
+     "base": "に",
+     "baseRo": "ni",
+     "chip": {
+      "top": "に+",
+      "en": "ni +",
+      "fr": "ni +"
+     },
+     "cells": [
+      {
+       "kana": "にゃ",
+       "ro": "nya",
+       "kata": "ニャ"
+      },
+      {
+       "kana": "にゅ",
+       "ro": "nyu",
+       "kata": "ニュ"
+      },
+      {
+       "kana": "にょ",
+       "ro": "nyo",
+       "kata": "ニョ"
+      }
+     ]
+    },
+    {
+     "base": "ひ",
+     "baseRo": "hi",
+     "chip": {
+      "top": "ひ+",
+      "en": "hi +",
+      "fr": "hi +"
+     },
+     "cells": [
+      {
+       "kana": "ひゃ",
+       "ro": "hya",
+       "kata": "ヒャ"
+      },
+      {
+       "kana": "ひゅ",
+       "ro": "hyu",
+       "kata": "ヒュ"
+      },
+      {
+       "kana": "ひょ",
+       "ro": "hyo",
+       "kata": "ヒョ"
+      }
+     ]
+    },
+    {
+     "base": "み",
+     "baseRo": "mi",
+     "chip": {
+      "top": "み+",
+      "en": "mi +",
+      "fr": "mi +"
+     },
+     "cells": [
+      {
+       "kana": "みゃ",
+       "ro": "mya",
+       "kata": "ミャ"
+      },
+      {
+       "kana": "みゅ",
+       "ro": "myu",
+       "kata": "ミュ"
+      },
+      {
+       "kana": "みょ",
+       "ro": "myo",
+       "kata": "ミョ"
+      }
+     ]
+    },
+    {
+     "base": "り",
+     "baseRo": "ri",
+     "chip": {
+      "top": "り+",
+      "en": "ri +",
+      "fr": "ri +"
+     },
+     "cells": [
+      {
+       "kana": "りゃ",
+       "ro": "rya",
+       "kata": "リャ"
+      },
+      {
+       "kana": "りゅ",
+       "ro": "ryu",
+       "kata": "リュ"
+      },
+      {
+       "kana": "りょ",
+       "ro": "ryo",
+       "kata": "リョ"
+      }
+     ]
+    },
+    {
+     "base": "ぎ",
+     "baseRo": "gi",
+     "chip": {
+      "top": "ぎ+",
+      "en": "gi +",
+      "fr": "gi +"
+     },
+     "cells": [
+      {
+       "kana": "ぎゃ",
+       "ro": "gya",
+       "kata": "ギャ"
+      },
+      {
+       "kana": "ぎゅ",
+       "ro": "gyu",
+       "kata": "ギュ"
+      },
+      {
+       "kana": "ぎょ",
+       "ro": "gyo",
+       "kata": "ギョ"
+      }
+     ]
+    },
+    {
+     "base": "じ",
+     "baseRo": "ji",
+     "chip": {
+      "top": "じ+",
+      "en": "ji +",
+      "fr": "ji +"
+     },
+     "cells": [
+      {
+       "kana": "じゃ",
+       "ro": "ja",
+       "kata": "ジャ"
+      },
+      {
+       "kana": "じゅ",
+       "ro": "ju",
+       "kata": "ジュ"
+      },
+      {
+       "kana": "じょ",
+       "ro": "jo",
+       "kata": "ジョ"
+      }
+     ],
+     "note": {
+      "en": "No y here: ja, ju, jo.",
+      "fr": "Pas de y ici : « dja », « djou », « djo »."
+     }
+    },
+    {
+     "base": "び",
+     "baseRo": "bi",
+     "chip": {
+      "top": "び+",
+      "en": "bi +",
+      "fr": "bi +"
+     },
+     "cells": [
+      {
+       "kana": "びゃ",
+       "ro": "bya",
+       "kata": "ビャ"
+      },
+      {
+       "kana": "びゅ",
+       "ro": "byu",
+       "kata": "ビュ"
+      },
+      {
+       "kana": "びょ",
+       "ro": "byo",
+       "kata": "ビョ"
+      }
+     ]
+    },
+    {
+     "base": "ぴ",
+     "baseRo": "pi",
+     "chip": {
+      "top": "ぴ+",
+      "en": "pi +",
+      "fr": "pi +"
+     },
+     "cells": [
+      {
+       "kana": "ぴゃ",
+       "ro": "pya",
+       "kata": "ピャ"
+      },
+      {
+       "kana": "ぴゅ",
+       "ro": "pyu",
+       "kata": "ピュ"
+      },
+      {
+       "kana": "ぴょ",
+       "ro": "pyo",
+       "kata": "ピョ"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "How many beats in びょういん (byōin, hospital)?",
+      "fr": "Combien de temps dans びょういん (byōin, hôpital) ?"
+     },
+     "options": [
+      {
+       "en": "3",
+       "fr": "3"
+      },
+      {
+       "en": "4",
+       "fr": "4"
+      },
+      {
+       "en": "5",
+       "fr": "5"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "4: びょ・う・い・ん. The small ょ joins び, so they take one beat.",
+      "fr": "4 : びょ・う・い・ん. Le petit ょ s’accroche à び : ils comptent pour un seul temps."
+     },
+     "word": "びょういん"
+    },
+    {
+     "prompt": {
+      "en": "Which one is “kyo”?",
+      "fr": "Lequel se dit « kyo » ?"
+     },
+     "options": [
+      {
+       "ja": "きよ"
+      },
+      {
+       "ja": "きょ"
+      },
+      {
+       "ja": "きゅ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "きょ is kyo: the small ょ joins き. With a big よ, きよ is two beats: ki-yo. きゅ is kyu.",
+      "fr": "きょ se dit « kyo » : le petit ょ s’accroche à き. Avec un grand よ, きよ fait deux temps : « ki-yo ». きゅ se dit « kyou »."
+     },
+     "sound": "きょ"
+    },
+    {
+     "prompt": {
+      "en": "Which one is “sha”?",
+      "fr": "Lequel se dit « cha » ?"
+     },
+     "options": [
+      {
+       "ja": "しや"
+      },
+      {
+       "ja": "ちゃ"
+      },
+      {
+       "ja": "しゃ"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "しゃ is sha: no y. しや, with a big や, is two beats: shi-ya. ちゃ is cha.",
+      "fr": "しゃ se dit « cha » : pas de y. しや, avec un grand や, fait deux temps : « chi-ya ». ちゃ se dit « tcha »."
+     },
+     "sound": "しゃ"
+    },
+    {
+     "prompt": {
+      "en": "How do you read きょう (今日, today)?",
+      "fr": "Comment lit-on きょう (今日, aujourd’hui) ?"
+     },
+     "options": [
+      {
+       "en": "kiyō",
+       "fr": "kiyō"
+      },
+      {
+       "en": "kyō",
+       "fr": "kyō"
+      },
+      {
+       "en": "kyū",
+       "fr": "kyū"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "kyō: きょ is one beat, and う makes the o long. Two beats in all.",
+      "fr": "« kyō » : きょ fait un seul temps, et う allonge le o. Deux temps en tout."
+     },
+     "word": "きょう"
+    }
+   ]
+  }
+ ]
+}

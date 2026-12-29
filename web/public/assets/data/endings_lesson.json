@@ -1,0 +1,2486 @@
+{
+ "version": 1,
+ "order": [
+  "desu",
+  "masu",
+  "desu-masu",
+  "masen",
+  "mashita",
+  "masendeshita",
+  "things",
+  "i-words",
+  "na-words",
+  "casual"
+ ],
+ "secret": {
+  "title": {
+   "en": "Same sentence. The end decides.",
+   "fr": "Même phrase. La fin décide."
+  },
+  "sub": {
+   "en": "In English, little words like did, not and will do this. In Japanese, the end of the word does.",
+   "fr": "En anglais, ce sont de petits mots comme did, not et will. En japonais, c’est la fin du mot."
+  },
+  "pieces": [
+   {
+    "w": "雨[あめ]"
+   },
+   {
+    "p": "が"
+   },
+   {
+    "w": "降[ふ]",
+    "stem": "り",
+    "end": "ます"
+   },
+   {
+    "x": "。"
+   }
+  ],
+  "states": [
+   {
+    "when": "now",
+    "yes": true,
+    "end": "ます",
+    "meaning": {
+     "en": "It’ll rain.",
+     "fr": "Il va pleuvoir."
+    },
+    "picture": "rain"
+   },
+   {
+    "when": "now",
+    "yes": false,
+    "end": "ません",
+    "meaning": {
+     "en": "It won’t rain.",
+     "fr": "Il ne va pas pleuvoir."
+    },
+    "picture": "sun"
+   },
+   {
+    "when": "before",
+    "yes": true,
+    "end": "ました",
+    "meaning": {
+     "en": "It rained.",
+     "fr": "Il a plu."
+    },
+    "picture": "puddles"
+   },
+   {
+    "when": "before",
+    "yes": false,
+    "end": "ませんでした",
+    "meaning": {
+     "en": "It didn’t rain.",
+     "fr": "Il n’a pas plu."
+    },
+    "picture": "dry"
+   }
+  ],
+  "start": {
+   "when": "now",
+   "yes": true
+  }
+ },
+ "endings": [
+  {
+   "id": "desu",
+   "end": "です",
+   "romaji": "desu",
+   "said": "dess",
+   "when": "now",
+   "yes": true,
+   "job": {
+    "en": "is",
+    "fr": "est"
+   },
+   "tag": {
+    "en": "for things",
+    "fr": "pour les choses"
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "これ",
+      "gloss": {
+       "en": "this",
+       "fr": "ceci"
+      }
+     },
+     {
+      "p": "は"
+     },
+     {
+      "w": "本[ほん]",
+      "end": "です",
+      "gloss": {
+       "en": "is a book",
+       "fr": "est un livre"
+      }
+     },
+     {
+      "x": "。"
+     }
+    ],
+    "meaning": {
+     "en": "This is a book.",
+     "fr": "C’est un livre."
+    }
+   },
+   "story": {
+    "en": "です closes a sentence that says what something is. Think of it as “is”, said politely.",
+    "fr": "です termine une phrase qui dit ce qu’est une chose. Voyez-le comme « est », dit poliment."
+   },
+   "said_line": {
+    "en": "Its last u is whispered: dess.",
+    "fr": "Son u final est soufflé : « dess »."
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "学生[がくせい]",
+       "end": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I’m a student.",
+      "fr": "Je suis étudiant."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "今日[きょう]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "雨[あめ]",
+       "end": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It’s rainy today.",
+      "fr": "Aujourd’hui, il pleut."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "said",
+     "pieces": [
+      {
+       "w": "本[ほん]",
+       "end": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "ro": "dess"
+      },
+      {
+       "ro": "deh-soo",
+       "why": {
+        "en": "The u at the end is whispered, almost silent.",
+        "fr": "Le u final est soufflé, presque muet."
+       }
+      },
+      {
+       "ro": "day-su",
+       "why": {
+        "en": "で is a short, clean “de”, never “day”.",
+        "fr": "で est un « dé » bref et net, jamais « dèï »."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Dess: the u is whispered.",
+      "fr": "« Dess » : le u est soufflé."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "水[みず]",
+       "end": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "This is water.",
+       "fr": "C’est de l’eau."
+      },
+      {
+       "en": "This is a book.",
+       "fr": "C’est un livre.",
+       "why": {
+        "en": "A book is 本. Here it’s 水, water.",
+        "fr": "Un livre, c’est 本. Ici, c’est 水, l’eau."
+       }
+      },
+      {
+       "en": "I drink water.",
+       "fr": "Je bois de l’eau.",
+       "why": {
+        "en": "Drinking is an action: that would end in ます.",
+        "fr": "Boire est une action : la fin serait ます."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "水 is water, and です says it is.",
+      "fr": "水, c’est l’eau, et です dit que c’en est."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "今日[きょう]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "雨[あめ]",
+       "end": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "It’s rainy today.",
+       "fr": "Aujourd’hui, il pleut."
+      },
+      {
+       "en": "I like rain.",
+       "fr": "J’aime la pluie.",
+       "why": {
+        "en": "Liking would need 好き: 雨が好きです.",
+        "fr": "Aimer demanderait 好き : 雨が好きです."
+       }
+      },
+      {
+       "en": "It rained yesterday.",
+       "fr": "Hier, il a plu.",
+       "why": {
+        "en": "Yesterday is 昨日, and before would end in でした.",
+        "fr": "Hier, c’est 昨日, et avant finirait par でした."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "今日 is today, 雨 is rain, and です says it is.",
+      "fr": "今日, c’est aujourd’hui, 雨 la pluie, et です dit que c’est le cas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "masu",
+   "end": "ます",
+   "romaji": "masu",
+   "said": "mass",
+   "when": "now",
+   "yes": true,
+   "job": {
+    "en": "does, will",
+    "fr": "fait, va faire"
+   },
+   "tag": {
+    "en": "now or later",
+    "fr": "maintenant ou plus tard"
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "本[ほん]",
+      "gloss": {
+       "en": "books",
+       "fr": "des livres"
+      }
+     },
+     {
+      "p": "を"
+     },
+     {
+      "w": "読[よ]",
+      "stem": "み",
+      "end": "ます",
+      "gloss": {
+       "en": "read",
+       "fr": "lis"
+      }
+     },
+     {
+      "x": "。"
+     }
+    ],
+    "meaning": {
+     "en": "I read books.",
+     "fr": "Je lis des livres."
+    }
+   },
+   "story": {
+    "en": "ます closes a sentence about doing something: now, every day or later. The same ending says “I read” and “I’ll read”.",
+    "fr": "ます termine une phrase où l’on fait quelque chose : maintenant, chaque jour ou plus tard. La même fin dit « je lis » et « je vais lire »."
+   },
+   "said_line": {
+    "en": "Its last u is whispered: mass.",
+    "fr": "Son u final est soufflé : « mass »."
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "水[みず]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "stem": "み",
+       "end": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I drink water.",
+      "fr": "Je bois de l’eau."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "明日[あした]"
+      },
+      {
+       "x": "、"
+      },
+      {
+       "w": "学校[がっこう]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "行[い]",
+       "stem": "き",
+       "end": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I’ll go to school tomorrow.",
+      "fr": "Demain, je vais à l’école."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "said",
+     "pieces": [
+      {
+       "w": "読[よ]",
+       "stem": "み",
+       "end": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "ro": "mass"
+      },
+      {
+       "ro": "mah-soo",
+       "why": {
+        "en": "The u at the end is whispered, almost silent.",
+        "fr": "Le u final est soufflé, presque muet."
+       }
+      },
+      {
+       "ro": "mays",
+       "why": {
+        "en": "ま is a short, clean “ma”.",
+        "fr": "ま est un « ma » bref et net."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Mass: the u is whispered.",
+      "fr": "« Mass » : le u est soufflé."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "水[みず]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "stem": "み",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I drink water.",
+      "fr": "Je bois de l’eau."
+     },
+     "options": [
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "です is for what something is. Drinking is an action.",
+        "fr": "です, c’est pour ce qu’est une chose. Boire est une action."
+       }
+      },
+      {
+       "ja": "ます",
+       "ro": "masu",
+       "en": "does, will",
+       "fr": "fait, va faire",
+       "when": "now",
+       "yes": true
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Drinking is something you do: ます.",
+      "fr": "Boire, c’est faire quelque chose : ます."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "明日[あした]"
+      },
+      {
+       "x": "、"
+      },
+      {
+       "w": "学校[がっこう]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "行[い]",
+       "stem": "き",
+       "end": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "I’ll go to school tomorrow.",
+       "fr": "Demain, je vais à l’école."
+      },
+      {
+       "en": "I went to school yesterday.",
+       "fr": "Hier, je suis allé à l’école.",
+       "why": {
+        "en": "That would end in ました, and yesterday is 昨日.",
+        "fr": "La fin serait ました, et hier, c’est 昨日."
+       }
+      },
+      {
+       "en": "I like school.",
+       "fr": "J’aime l’école.",
+       "why": {
+        "en": "That would be 学校が好きです.",
+        "fr": "Ce serait 学校が好きです."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "明日 is tomorrow, and ます covers later too.",
+      "fr": "明日, c’est demain, et ます vaut aussi pour plus tard."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "パン"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "食[た]",
+       "stem": "べ",
+       "end": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "I eat bread.",
+       "fr": "Je mange du pain."
+      },
+      {
+       "en": "This is bread.",
+       "fr": "C’est du pain.",
+       "why": {
+        "en": "That would be パンです: what something is.",
+        "fr": "Ce serait パンです : ce qu’est une chose."
+       }
+      },
+      {
+       "en": "I don’t eat bread.",
+       "fr": "Je ne mange pas de pain.",
+       "why": {
+        "en": "No would end in ません.",
+        "fr": "Non finirait par ません."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "食べます: eat, now or later.",
+      "fr": "食べます : manger, maintenant ou plus tard."
+     }
+    }
+   ]
+  },
+  {
+   "id": "masen",
+   "end": "ません",
+   "romaji": "masen",
+   "when": "now",
+   "yes": false,
+   "job": {
+    "en": "doesn’t, won’t",
+    "fr": "ne fait pas, ne va pas faire"
+   },
+   "tag": {
+    "en": "no",
+    "fr": "non"
+   },
+   "flip": {
+    "from": {
+     "w": "見[み]",
+     "end": "ます"
+    },
+    "from_meaning": {
+     "en": "watch, will watch",
+     "fr": "regarde, va regarder"
+    },
+    "to": {
+     "w": "見[み]",
+     "end": "ません"
+    },
+    "to_meaning": {
+     "en": "don’t watch, won’t watch",
+     "fr": "ne regarde pas, ne va pas regarder"
+    },
+    "switch": "yes"
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "テレビ",
+      "gloss": {
+       "en": "TV",
+       "fr": "la télé"
+      }
+     },
+     {
+      "p": "を"
+     },
+     {
+      "w": "見[み]",
+      "end": "ません",
+      "gloss": {
+       "en": "don’t watch",
+       "fr": "ne regarde pas"
+      }
+     },
+     {
+      "x": "。"
+     }
+    ],
+    "meaning": {
+     "en": "I don’t watch TV.",
+     "fr": "Je ne regarde pas la télé."
+    }
+   },
+   "story": {
+    "en": "Flip yes to no, and ます becomes ません. The word doesn’t change: only the end moves.",
+    "fr": "Basculez oui vers non, et ます devient ません. Le mot ne change pas : seule la fin bouge."
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "コーヒー"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "stem": "み",
+       "end": "ません"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I don’t drink coffee.",
+      "fr": "Je ne bois pas de café."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "明日[あした]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "学校[がっこう]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "行[い]",
+       "stem": "き",
+       "end": "ません"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I won’t go to school tomorrow.",
+      "fr": "Demain, je ne vais pas à l’école."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "コーヒー"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "stem": "み",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I don’t drink coffee.",
+      "fr": "Je ne bois pas de café."
+     },
+     "options": [
+      {
+       "ja": "ます",
+       "ro": "masu",
+       "en": "does, will",
+       "fr": "fait, va faire",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "ます would say you do drink it.",
+        "fr": "ます dirait que vous en buvez."
+       }
+      },
+      {
+       "ja": "ません",
+       "ro": "masen",
+       "en": "doesn’t, won’t",
+       "fr": "ne fait pas, ne va pas faire",
+       "when": "now",
+       "yes": false
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "No: ません.",
+      "fr": "Non : ません."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "雨[あめ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "降[ふ]",
+       "stem": "り",
+       "end": "ません"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "It won’t rain.",
+       "fr": "Il ne va pas pleuvoir."
+      },
+      {
+       "en": "It’ll rain.",
+       "fr": "Il va pleuvoir.",
+       "why": {
+        "en": "That would be 降ります: yes.",
+        "fr": "Ce serait 降ります : oui."
+       }
+      },
+      {
+       "en": "It rained.",
+       "fr": "Il a plu.",
+       "why": {
+        "en": "That would be 降りました: before.",
+        "fr": "Ce serait 降りました : avant."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "ません: no, now or later.",
+      "fr": "ません : non, maintenant ou plus tard."
+     }
+    },
+    {
+     "type": "pick",
+     "prompt": {
+      "en": "Which one says “I won’t go”?",
+      "fr": "Laquelle dit « je ne vais pas y aller » ?"
+     },
+     "options": [
+      {
+       "ja": "行[い]きません",
+       "ro": "ikimasen"
+      },
+      {
+       "ja": "行[い]きます",
+       "ro": "ikimasu",
+       "why": {
+        "en": "That says “I’ll go”.",
+        "fr": "Ça dit « je vais y aller »."
+       }
+      },
+      {
+       "ja": "見[み]ません",
+       "ro": "mimasen",
+       "why": {
+        "en": "That’s “I won’t watch”: 見 is watch.",
+        "fr": "C’est « je ne vais pas regarder » : 見, c’est regarder."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "行 is go, and ません says no.",
+      "fr": "行, c’est aller, et ません dit non."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "パン"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "食[た]",
+       "stem": "べ",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I don’t eat bread.",
+      "fr": "Je ne mange pas de pain."
+     },
+     "options": [
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "です is for what something is.",
+        "fr": "です, c’est pour ce qu’est une chose."
+       }
+      },
+      {
+       "ja": "ます",
+       "ro": "masu",
+       "en": "does, will",
+       "fr": "fait, va faire",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "ます would say you do eat it.",
+        "fr": "ます dirait que vous en mangez."
+       }
+      },
+      {
+       "ja": "ません",
+       "ro": "masen",
+       "en": "doesn’t, won’t",
+       "fr": "ne fait pas, ne va pas faire",
+       "when": "now",
+       "yes": false
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "Eating is an action, and it’s no: ません.",
+      "fr": "Manger est une action, et c’est non : ません."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mashita",
+   "end": "ました",
+   "romaji": "mashita",
+   "when": "before",
+   "yes": true,
+   "job": {
+    "en": "did",
+    "fr": "a fait"
+   },
+   "tag": {
+    "en": "the past",
+    "fr": "le passé"
+   },
+   "flip": {
+    "from": {
+     "w": "見[み]",
+     "end": "ます"
+    },
+    "from_meaning": {
+     "en": "watch, will watch",
+     "fr": "regarde, va regarder"
+    },
+    "to": {
+     "w": "見[み]",
+     "end": "ました"
+    },
+    "to_meaning": {
+     "en": "watched",
+     "fr": "a regardé"
+    },
+    "switch": "when"
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "テレビ",
+      "gloss": {
+       "en": "TV",
+       "fr": "la télé"
+      }
+     },
+     {
+      "p": "を"
+     },
+     {
+      "w": "見[み]",
+      "end": "ました",
+      "gloss": {
+       "en": "watched",
+       "fr": "ai regardé"
+      }
+     },
+     {
+      "x": "。"
+     }
+    ],
+    "meaning": {
+     "en": "I watched TV.",
+     "fr": "J’ai regardé la télé."
+    }
+   },
+   "story": {
+    "en": "Flip when to before, and ます becomes ました. The word doesn’t change: only the end moves.",
+    "fr": "Basculez quand vers avant, et ます devient ました. Le mot ne change pas : seule la fin bouge."
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "水[みず]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "stem": "み",
+       "end": "ました"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I drank water.",
+      "fr": "J’ai bu de l’eau."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "学校[がっこう]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "行[い]",
+       "stem": "き",
+       "end": "ました"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I went to school.",
+      "fr": "Je suis allé à l’école."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "昨日[きのう]"
+      },
+      {
+       "x": "、"
+      },
+      {
+       "w": "本[ほん]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "読[よ]",
+       "stem": "み",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I read a book yesterday.",
+      "fr": "Hier, j’ai lu un livre."
+     },
+     "options": [
+      {
+       "ja": "ます",
+       "ro": "masu",
+       "en": "does, will",
+       "fr": "fait, va faire",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "ます is now or later. Yesterday is before.",
+        "fr": "ます, c’est maintenant ou plus tard. Hier, c’est avant."
+       }
+      },
+      {
+       "ja": "ません",
+       "ro": "masen",
+       "en": "doesn’t, won’t",
+       "fr": "ne fait pas, ne va pas faire",
+       "when": "now",
+       "yes": false,
+       "why": {
+        "en": "ません says you don’t.",
+        "fr": "ません dit que vous ne le faites pas."
+       }
+      },
+      {
+       "ja": "ました",
+       "ro": "mashita",
+       "en": "did",
+       "fr": "a fait",
+       "when": "before",
+       "yes": true
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "Yesterday is before: ました.",
+      "fr": "Hier, c’est avant : ました."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "パン"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "食[た]",
+       "stem": "べ",
+       "end": "ました"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "I ate bread.",
+       "fr": "J’ai mangé du pain."
+      },
+      {
+       "en": "I’ll eat bread.",
+       "fr": "Je vais manger du pain.",
+       "why": {
+        "en": "That would end in ます.",
+        "fr": "La fin serait ます."
+       }
+      },
+      {
+       "en": "I don’t eat bread.",
+       "fr": "Je ne mange pas de pain.",
+       "why": {
+        "en": "That would end in ません.",
+        "fr": "La fin serait ません."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "ました: it happened.",
+      "fr": "ました : c’est arrivé."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "雨[あめ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "降[ふ]",
+       "stem": "り",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It rained.",
+      "fr": "Il a plu."
+     },
+     "options": [
+      {
+       "ja": "ます",
+       "ro": "masu",
+       "en": "does, will",
+       "fr": "fait, va faire",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "ます would say it will rain.",
+        "fr": "ます dirait qu’il va pleuvoir."
+       }
+      },
+      {
+       "ja": "ました",
+       "ro": "mashita",
+       "en": "did",
+       "fr": "a fait",
+       "when": "before",
+       "yes": true
+      },
+      {
+       "ja": "ません",
+       "ro": "masen",
+       "en": "doesn’t, won’t",
+       "fr": "ne fait pas, ne va pas faire",
+       "when": "now",
+       "yes": false,
+       "why": {
+        "en": "ません would say it won’t rain.",
+        "fr": "ません dirait qu’il ne va pas pleuvoir."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "It already happened: ました.",
+      "fr": "C’est déjà arrivé : ました."
+     }
+    }
+   ]
+  },
+  {
+   "id": "masendeshita",
+   "end": "ませんでした",
+   "romaji": "masen deshita",
+   "when": "before",
+   "yes": false,
+   "job": {
+    "en": "didn’t",
+    "fr": "n’a pas fait"
+   },
+   "tag": {
+    "en": "the past, no",
+    "fr": "le passé, non"
+   },
+   "flip": {
+    "from": {
+     "w": "見[み]",
+     "end": "ます"
+    },
+    "from_meaning": {
+     "en": "watch, will watch",
+     "fr": "regarde, va regarder"
+    },
+    "to": {
+     "w": "見[み]",
+     "end": "ませんでした"
+    },
+    "to_meaning": {
+     "en": "didn’t watch",
+     "fr": "n’a pas regardé"
+    },
+    "switch": "both"
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "テレビ",
+      "gloss": {
+       "en": "TV",
+       "fr": "la télé"
+      }
+     },
+     {
+      "p": "を"
+     },
+     {
+      "w": "見[み]",
+      "end": "ませんでした",
+      "gloss": {
+       "en": "didn’t watch",
+       "fr": "n’ai pas regardé"
+      }
+     },
+     {
+      "x": "。"
+     }
+    ],
+    "meaning": {
+     "en": "I didn’t watch TV.",
+     "fr": "Je n’ai pas regardé la télé."
+    }
+   },
+   "story": {
+    "en": "Both switches at once: before and no. ません, then でした on the end: ませんでした.",
+    "fr": "Les deux interrupteurs à la fois : avant et non. ません, puis でした au bout : ませんでした."
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "水[みず]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "stem": "み",
+       "end": "ませんでした"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I didn’t drink water.",
+      "fr": "Je n’ai pas bu d’eau."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "昨日[きのう]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "雨[あめ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "降[ふ]",
+       "stem": "り",
+       "end": "ませんでした"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It didn’t rain yesterday.",
+      "fr": "Hier, il n’a pas plu."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "水[みず]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "stem": "み",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I didn’t drink water.",
+      "fr": "Je n’ai pas bu d’eau."
+     },
+     "options": [
+      {
+       "ja": "ます",
+       "ro": "masu",
+       "en": "does, will",
+       "fr": "fait, va faire",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "ます says you drink water, or will. Flip when to before, and yes to no.",
+        "fr": "ます dit que vous buvez de l’eau, ou que vous allez en boire. Basculez quand vers avant, et oui vers non."
+       }
+      },
+      {
+       "ja": "ました",
+       "ro": "mashita",
+       "en": "did",
+       "fr": "a fait",
+       "when": "before",
+       "yes": true,
+       "why": {
+        "en": "ました says you did drink it. Flip yes to no.",
+        "fr": "ました dit que vous en avez bu. Basculez oui vers non."
+       }
+      },
+      {
+       "ja": "ませんでした",
+       "ro": "masen deshita",
+       "en": "didn’t",
+       "fr": "n’a pas fait",
+       "when": "before",
+       "yes": false
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "Before, and no: ませんでした.",
+      "fr": "Avant, et non : ませんでした."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "学校[がっこう]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "行[い]",
+       "stem": "き",
+       "end": "ませんでした"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "I didn’t go to school.",
+       "fr": "Je ne suis pas allé à l’école."
+      },
+      {
+       "en": "I won’t go to school.",
+       "fr": "Je ne vais pas aller à l’école.",
+       "why": {
+        "en": "That would be 行きません: now or later.",
+        "fr": "Ce serait 行きません : maintenant ou plus tard."
+       }
+      },
+      {
+       "en": "I went to school.",
+       "fr": "Je suis allé à l’école.",
+       "why": {
+        "en": "That would be 行きました: yes.",
+        "fr": "Ce serait 行きました : oui."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "ませんでした: before, and no.",
+      "fr": "ませんでした : avant, et non."
+     }
+    },
+    {
+     "type": "pick",
+     "prompt": {
+      "en": "Which one says “it didn’t rain”?",
+      "fr": "Laquelle dit « il n’a pas plu » ?"
+     },
+     "options": [
+      {
+       "ja": "降[ふ]りました",
+       "ro": "furimashita",
+       "why": {
+        "en": "That says it rained.",
+        "fr": "Ça dit qu’il a plu."
+       }
+      },
+      {
+       "ja": "降[ふ]りません",
+       "ro": "furimasen",
+       "why": {
+        "en": "That says it won’t rain.",
+        "fr": "Ça dit qu’il ne va pas pleuvoir."
+       }
+      },
+      {
+       "ja": "降[ふ]りませんでした",
+       "ro": "furimasen deshita"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "Before, and no: 降りませんでした.",
+      "fr": "Avant, et non : 降りませんでした."
+     }
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "id": "desu-masu",
+   "after": "masu",
+   "endings": [
+    "desu",
+    "masu"
+   ],
+   "sub": {
+    "en": "A thing, or an action?",
+    "fr": "Une chose, ou une action ?"
+   },
+   "cards": [
+    {
+     "ending": "desu",
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "本[ほん]",
+       "end": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "This is a book.",
+      "fr": "C’est un livre."
+     },
+     "caption": {
+      "en": "Saying what something is: です.",
+      "fr": "Dire ce qu’est une chose : です."
+     }
+    },
+    {
+     "ending": "masu",
+     "pieces": [
+      {
+       "w": "本[ほん]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "読[よ]",
+       "stem": "み",
+       "end": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I read books.",
+      "fr": "Je lis des livres."
+     },
+     "caption": {
+      "en": "Saying what someone does: ます.",
+      "fr": "Dire ce que fait quelqu’un : ます."
+     }
+    }
+   ],
+   "rule": {
+    "en": "What something is? です. What someone does? ます.",
+    "fr": "Ce qu’est une chose ? です. Ce que fait quelqu’un ? ます."
+   },
+   "checks": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "今日[きょう]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "雨[あめ]",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It’s rainy today.",
+      "fr": "Aujourd’hui, il pleut."
+     },
+     "options": [
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true
+      },
+      {
+       "ja": "ます",
+       "ro": "masu",
+       "en": "does, will",
+       "fr": "fait, va faire",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "Here rain is a thing, not an action.",
+        "fr": "Ici, la pluie est une chose, pas une action."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Rain is a thing: です.",
+      "fr": "La pluie est une chose : です."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "雨[あめ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "降[ふ]",
+       "stem": "り",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It’s going to rain.",
+      "fr": "Il va pleuvoir."
+     },
+     "options": [
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "Falling is something rain does: an action.",
+        "fr": "Tomber, c’est ce que fait la pluie : une action."
+       }
+      },
+      {
+       "ja": "ます",
+       "ro": "masu",
+       "en": "does, will",
+       "fr": "fait, va faire",
+       "when": "now",
+       "yes": true
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Falling is an action: ます.",
+      "fr": "Tomber est une action : ます."
+     }
+    }
+   ]
+  }
+ ],
+ "families": [
+  {
+   "id": "things",
+   "title": {
+    "en": "Same switches, for things.",
+    "fr": "Les mêmes interrupteurs, pour les choses."
+   },
+   "label": {
+    "en": "things",
+    "fr": "les choses"
+   },
+   "pieces": [
+    {
+     "w": "今日[きょう]"
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "雨[あめ]",
+     "end": "です"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "states": [
+    {
+     "when": "now",
+     "yes": true,
+     "end": "です",
+     "meaning": {
+      "en": "It’s rainy today.",
+      "fr": "Aujourd’hui, il pleut."
+     },
+     "picture": "rain"
+    },
+    {
+     "when": "now",
+     "yes": false,
+     "end": "じゃないです",
+     "meaning": {
+      "en": "It isn’t rainy today.",
+      "fr": "Aujourd’hui, il ne pleut pas."
+     },
+     "picture": "sun"
+    },
+    {
+     "when": "before",
+     "yes": true,
+     "end": "でした",
+     "meaning": {
+      "en": "It was rainy today.",
+      "fr": "Aujourd’hui, il a plu."
+     },
+     "picture": "puddles"
+    },
+    {
+     "when": "before",
+     "yes": false,
+     "end": "じゃなかったです",
+     "meaning": {
+      "en": "It wasn’t rainy today.",
+      "fr": "Aujourd’hui, il n’a pas plu."
+     },
+     "picture": "dry"
+    }
+   ],
+   "start": {
+    "when": "before",
+    "yes": true
+   },
+   "note": {
+    "en": "You’ll also see じゃありません for “isn’t”: the same, just a bit more formal.",
+    "fr": "Vous verrez aussi じゃありません pour « n’est pas » : pareil, juste un peu plus soutenu."
+   },
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "昨日[きのう]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "雨[あめ]",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It was rainy yesterday.",
+      "fr": "Hier, il a plu."
+     },
+     "options": [
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "です is now. Yesterday is before.",
+        "fr": "です, c’est maintenant. Hier, c’est avant."
+       }
+      },
+      {
+       "ja": "でした",
+       "ro": "deshita",
+       "en": "was",
+       "fr": "était",
+       "when": "before",
+       "yes": true
+      },
+      {
+       "ja": "じゃないです",
+       "ro": "ja nai desu",
+       "en": "isn’t",
+       "fr": "n’est pas",
+       "when": "now",
+       "yes": false,
+       "why": {
+        "en": "じゃないです says it isn’t.",
+        "fr": "じゃないです dit que ce n’est pas le cas."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Before, and yes: でした.",
+      "fr": "Avant, et oui : でした."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "本[ほん]",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "This isn’t a book.",
+      "fr": "Ce n’est pas un livre."
+     },
+     "options": [
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "です says it is.",
+        "fr": "です dit que c’en est un."
+       }
+      },
+      {
+       "ja": "じゃないです",
+       "ro": "ja nai desu",
+       "en": "isn’t",
+       "fr": "n’est pas",
+       "when": "now",
+       "yes": false
+      },
+      {
+       "ja": "でした",
+       "ro": "deshita",
+       "en": "was",
+       "fr": "était",
+       "when": "before",
+       "yes": true,
+       "why": {
+        "en": "でした says it was.",
+        "fr": "でした dit que c’en était un."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Now, and no: じゃないです.",
+      "fr": "Maintenant, et non : じゃないです."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "田中[たなか]さん"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "先生[せんせい]",
+       "end": "じゃなかったです"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "Mr Tanaka wasn’t a teacher.",
+       "fr": "M. Tanaka n’était pas professeur."
+      },
+      {
+       "en": "Mr Tanaka is a teacher.",
+       "fr": "M. Tanaka est professeur.",
+       "why": {
+        "en": "That would end in です.",
+        "fr": "La fin serait です."
+       }
+      },
+      {
+       "en": "Mr Tanaka was a teacher.",
+       "fr": "M. Tanaka était professeur.",
+       "why": {
+        "en": "That would end in でした: yes.",
+        "fr": "La fin serait でした : oui."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "じゃなかったです: before, and no.",
+      "fr": "じゃなかったです : avant, et non."
+     }
+    }
+   ]
+  },
+  {
+   "id": "i-words",
+   "title": {
+    "en": "Describing words",
+    "fr": "Les mots qui décrivent"
+   },
+   "sub": {
+    "en": "い-words: their own end moves. です stays at the end, to keep it polite.",
+    "fr": "Mots en い : leur propre fin bouge. です reste au bout, pour la politesse."
+   },
+   "label": {
+    "en": "い-words",
+    "fr": "mots en い"
+   },
+   "caption": {
+    "en": "their own end moves",
+    "fr": "leur fin bouge"
+   },
+   "pieces": [
+    {
+     "w": "パン"
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "高[たか]",
+     "end": "い",
+     "tail": "です"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "states": [
+    {
+     "when": "now",
+     "yes": true,
+     "end": "い",
+     "meaning": {
+      "en": "Bread is expensive.",
+      "fr": "Le pain est cher."
+     }
+    },
+    {
+     "when": "now",
+     "yes": false,
+     "end": "くない",
+     "meaning": {
+      "en": "Bread isn’t expensive.",
+      "fr": "Le pain n’est pas cher."
+     }
+    },
+    {
+     "when": "before",
+     "yes": true,
+     "end": "かった",
+     "meaning": {
+      "en": "Bread was expensive.",
+      "fr": "Le pain était cher."
+     }
+    },
+    {
+     "when": "before",
+     "yes": false,
+     "end": "くなかった",
+     "meaning": {
+      "en": "Bread wasn’t expensive.",
+      "fr": "Le pain n’était pas cher."
+     }
+    }
+   ],
+   "start": {
+    "when": "now",
+    "yes": false
+   },
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "この"
+      },
+      {
+       "w": "パン"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "高[たか]",
+       "gap": true,
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "This bread isn’t expensive.",
+      "fr": "Ce pain n’est pas cher."
+     },
+     "options": [
+      {
+       "ja": "い",
+       "ro": "i",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "い says it is expensive.",
+        "fr": "い dit qu’il est cher."
+       }
+      },
+      {
+       "ja": "くない",
+       "ro": "kunai",
+       "en": "isn’t",
+       "fr": "n’est pas",
+       "when": "now",
+       "yes": false
+      },
+      {
+       "ja": "かった",
+       "ro": "katta",
+       "en": "was",
+       "fr": "était",
+       "when": "before",
+       "yes": true,
+       "why": {
+        "en": "かった says it was.",
+        "fr": "かった dit qu’il l’était."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Now, and no: くない.",
+      "fr": "Maintenant, et non : くない."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "ラーメン"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "おいし",
+       "end": "かった",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "The ramen was delicious.",
+       "fr": "Les ramens étaient délicieux."
+      },
+      {
+       "en": "The ramen is delicious.",
+       "fr": "Les ramens sont délicieux.",
+       "why": {
+        "en": "That would be おいしいです.",
+        "fr": "Ce serait おいしいです."
+       }
+      },
+      {
+       "en": "The ramen wasn’t delicious.",
+       "fr": "Les ramens n’étaient pas délicieux.",
+       "why": {
+        "en": "That would be おいしくなかったです.",
+        "fr": "Ce serait おいしくなかったです."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "かった: before, and yes.",
+      "fr": "かった : avant, et oui."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "昨日[きのう]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "寒[さむ]",
+       "gap": true,
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It was cold yesterday.",
+      "fr": "Hier, il faisait froid."
+     },
+     "options": [
+      {
+       "ja": "い",
+       "ro": "i",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "い is now. Yesterday is before.",
+        "fr": "い, c’est maintenant. Hier, c’est avant."
+       }
+      },
+      {
+       "ja": "かった",
+       "ro": "katta",
+       "en": "was",
+       "fr": "était",
+       "when": "before",
+       "yes": true
+      },
+      {
+       "ja": "くなかった",
+       "ro": "kunakatta",
+       "en": "wasn’t",
+       "fr": "n’était pas",
+       "when": "before",
+       "yes": false,
+       "why": {
+        "en": "くなかった says it wasn’t cold.",
+        "fr": "くなかった dit qu’il ne faisait pas froid."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Before, and yes: かった.",
+      "fr": "Avant, et oui : かった."
+     }
+    }
+   ]
+  },
+  {
+   "id": "na-words",
+   "title": {
+    "en": "Describing words",
+    "fr": "Les mots qui décrivent"
+   },
+   "sub": {
+    "en": "な-words: the word stays, and the end works like a thing’s.",
+    "fr": "Mots en な : le mot reste, et la fin marche comme pour une chose."
+   },
+   "label": {
+    "en": "な-words",
+    "fr": "mots en な"
+   },
+   "caption": {
+    "en": "the word stays, like things",
+    "fr": "le mot reste, comme les choses"
+   },
+   "pieces": [
+    {
+     "w": "ラーメン"
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "好[す]き",
+     "end": "です"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "states": [
+    {
+     "when": "now",
+     "yes": true,
+     "end": "です",
+     "meaning": {
+      "en": "I like ramen.",
+      "fr": "J’aime les ramens."
+     }
+    },
+    {
+     "when": "now",
+     "yes": false,
+     "end": "じゃないです",
+     "meaning": {
+      "en": "I don’t like ramen.",
+      "fr": "Je n’aime pas les ramens."
+     }
+    },
+    {
+     "when": "before",
+     "yes": true,
+     "end": "でした",
+     "meaning": {
+      "en": "I liked ramen.",
+      "fr": "J’aimais les ramens."
+     }
+    },
+    {
+     "when": "before",
+     "yes": false,
+     "end": "じゃなかったです",
+     "meaning": {
+      "en": "I didn’t like ramen.",
+      "fr": "Je n’aimais pas les ramens."
+     }
+    }
+   ],
+   "start": {
+    "when": "now",
+    "yes": false
+   },
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "すし"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "好[す]き",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I don’t like sushi.",
+      "fr": "Je n’aime pas les sushis."
+     },
+     "options": [
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "です says you like it.",
+        "fr": "です dit que vous aimez."
+       }
+      },
+      {
+       "ja": "じゃないです",
+       "ro": "ja nai desu",
+       "en": "isn’t",
+       "fr": "n’est pas",
+       "when": "now",
+       "yes": false
+      },
+      {
+       "ja": "でした",
+       "ro": "deshita",
+       "en": "was",
+       "fr": "était",
+       "when": "before",
+       "yes": true,
+       "why": {
+        "en": "でした says you liked it.",
+        "fr": "でした dit que vous aimiez."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Now, and no: じゃないです.",
+      "fr": "Maintenant, et non : じゃないです."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "町[まち]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "静[しず]か",
+       "end": "でした"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "The town was quiet.",
+       "fr": "La ville était calme."
+      },
+      {
+       "en": "The town is quiet.",
+       "fr": "La ville est calme.",
+       "why": {
+        "en": "That would end in です.",
+        "fr": "La fin serait です."
+       }
+      },
+      {
+       "en": "The town wasn’t quiet.",
+       "fr": "La ville n’était pas calme.",
+       "why": {
+        "en": "That would end in じゃなかったです.",
+        "fr": "La fin serait じゃなかったです."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "でした: before, and yes.",
+      "fr": "でした : avant, et oui."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "先生[せんせい]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "元気[げんき]",
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "The teacher was well.",
+      "fr": "Le professeur allait bien."
+     },
+     "options": [
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "when": "now",
+       "yes": true,
+       "why": {
+        "en": "です is now.",
+        "fr": "です, c’est maintenant."
+       }
+      },
+      {
+       "ja": "でした",
+       "ro": "deshita",
+       "en": "was",
+       "fr": "était",
+       "when": "before",
+       "yes": true
+      },
+      {
+       "ja": "じゃないです",
+       "ro": "ja nai desu",
+       "en": "isn’t",
+       "fr": "n’est pas",
+       "when": "now",
+       "yes": false,
+       "why": {
+        "en": "じゃないです says the teacher isn’t well.",
+        "fr": "じゃないです dit que le professeur ne va pas bien."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Before, and yes: でした.",
+      "fr": "Avant, et oui : でした."
+     }
+    }
+   ]
+  }
+ ],
+ "casual": {
+  "id": "casual",
+  "title": {
+   "en": "Two ways to say it.",
+   "fr": "Deux façons de le dire."
+  },
+  "badge": {
+   "en": "Recognise only",
+   "fr": "À reconnaître"
+  },
+  "polite": {
+   "name": {
+    "en": "Polite",
+    "fr": "Poli"
+   },
+   "body": {
+    "en": "With people you don’t know: shops, teachers, strangers.",
+    "fr": "Avec les gens que vous ne connaissez pas : magasins, profs, inconnus."
+   }
+  },
+  "casual": {
+   "name": {
+    "en": "Casual",
+    "fr": "Familier"
+   },
+   "body": {
+    "en": "With friends and family.",
+    "fr": "Entre amis et en famille."
+   }
+  },
+  "pairs": [
+   {
+    "polite": {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ます"
+    },
+    "casual": {
+     "w": "行[い]",
+     "end": "く"
+    },
+    "meaning": {
+     "en": "go",
+     "fr": "aller"
+    }
+   },
+   {
+    "polite": {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ました"
+    },
+    "casual": {
+     "w": "行[い]",
+     "end": "った"
+    },
+    "meaning": {
+     "en": "went",
+     "fr": "est allé"
+    }
+   },
+   {
+    "polite": {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ません"
+    },
+    "casual": {
+     "w": "行[い]",
+     "end": "かない"
+    },
+    "meaning": {
+     "en": "don’t go",
+     "fr": "ne va pas"
+    }
+   },
+   {
+    "polite": {
+     "end": "です"
+    },
+    "casual": {
+     "end": "だ"
+    },
+    "meaning": {
+     "en": "is",
+     "fr": "est"
+    }
+   }
+  ],
+  "insight": {
+   "en": "Friends talk like this to each other. You’re learning to talk to everyone else first.",
+   "fr": "Les amis se parlent comme ça. Vous apprenez d’abord à parler à tout le monde."
+  }
+ }
+}

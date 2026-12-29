@@ -1,0 +1,14 @@
+# Binary / large local archives
+*.ipa
+*.zip
+
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

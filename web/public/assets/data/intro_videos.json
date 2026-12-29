@@ -1,0 +1,505 @@
+{
+ "version": 1,
+ "videos": [
+  {
+   "id": "kana",
+   "title": {
+    "en": "Every sound counts",
+    "fr": "Chaque son compte"
+   },
+   "video": "kana.mp4",
+   "poster": "kana.jpg",
+   "duration": 49.9,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.65,
+     "en": "Hold one sound longer, and aunt becomes grandma.",
+     "fr": "Tenez un son un peu plus longtemps, et la tante devient grand-mère."
+    },
+    {
+     "start": 4.15,
+     "end": 7.27,
+     "en": "おばさん: aunt. おばあさん: grandma.",
+     "fr": "おばさん : tante. おばあさん : grand-mère."
+    },
+    {
+     "start": 7.72,
+     "end": 11.6,
+     "en": "Every kana gets one beat. おばあさん has five.",
+     "fr": "Chaque kana compte pour un temps. おばあさん en a cinq."
+    },
+    {
+     "start": 12.1,
+     "end": 16.49,
+     "en": "And Japanese has only five vowels: あ, い, う, え, お.",
+     "fr": "Et le japonais n’a que cinq voyelles : あ, い, う, え, お."
+    },
+    {
+     "start": 16.94,
+     "end": 21.3,
+     "en": "Keep them short and clean. え is “eh”, never “ay”.",
+     "fr": "Gardez-les courtes et nettes. え se dit « é », jamais « eï »."
+    },
+    {
+     "start": 21.65,
+     "end": 26.06,
+     "en": "So karate is “ka-ra-te”, not “kuh-rah-tee”.",
+     "fr": "Donc karaté se dit « ka-ra-té », pas « keu-ra-ti »."
+    },
+    {
+     "start": 26.56,
+     "end": 29.15,
+     "en": "A small っ is a one-beat pause.",
+     "fr": "Un petit っ, c’est une pause d’un temps."
+    },
+    {
+     "start": 29.5,
+     "end": 31.99,
+     "en": "きて: come. きって: a stamp.",
+     "fr": "きて : viens. きって : un timbre."
+    },
+    {
+     "start": 32.49,
+     "end": 35.31,
+     "en": "ふ is soft, like blowing on hot soup.",
+     "fr": "ふ est doux, comme quand on souffle sur une soupe chaude."
+    },
+    {
+     "start": 35.71,
+     "end": 39.34,
+     "en": "And ら is a light tap, between r and l.",
+     "fr": "Et ら, c’est une petite frappe de la langue, entre r et l."
+    },
+    {
+     "start": 39.89,
+     "end": 43.08,
+     "en": "Why does it matter? Every kanji reading is written in kana.",
+     "fr": "Pourquoi c’est important ? La lecture de chaque kanji s’écrit en kana."
+    },
+    {
+     "start": 43.43,
+     "end": 46.2,
+     "en": "Get the kana right, and every kanji comes out right.",
+     "fr": "Prononcez bien les kana, et chaque kanji sera juste."
+    },
+    {
+     "start": 46.75,
+     "end": 49.4,
+     "en": "Quick test: how many beats in きって?",
+     "fr": "Petit test : combien de temps dans きって ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "How many beats in きって (kitte, a stamp)?",
+      "fr": "Combien de temps dans きって (kitte, un timbre) ?"
+     },
+     "options": [
+      {
+       "en": "2",
+       "fr": "2"
+      },
+      {
+       "en": "3",
+       "fr": "3"
+      },
+      {
+       "en": "4",
+       "fr": "4"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "き・っ・て: the small っ takes a beat of its own, a short pause.",
+      "fr": "き・っ・て : le petit っ compte pour un temps, une courte pause."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentence",
+   "title": {
+    "en": "How a sentence works",
+    "fr": "Comment marche une phrase"
+   },
+   "video": "sentence.mp4",
+   "poster": "sentence.jpg",
+   "duration": 40.87,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.19,
+     "en": "In Japanese, the verb always comes last.",
+     "fr": "En japonais, le verbe vient toujours à la fin."
+    },
+    {
+     "start": 3.64,
+     "end": 6.03,
+     "en": "In English, you say: I eat sushi.",
+     "fr": "En anglais, on dit « I eat sushi » : je mange des sushis."
+    },
+    {
+     "start": 6.43,
+     "end": 9.11,
+     "en": "Japanese moves the verb to the very end.",
+     "fr": "Le japonais met le verbe tout à la fin."
+    },
+    {
+     "start": 9.56,
+     "end": 12.2,
+     "en": "わたしは すしを たべます。",
+     "fr": "わたしは すしを たべます。"
+    },
+    {
+     "start": 12.75,
+     "end": 17.01,
+     "en": "But wait. Without the English order, how do you know who eats what?",
+     "fr": "Mais alors, sans cet ordre, comment savoir qui mange quoi ?"
+    },
+    {
+     "start": 17.46,
+     "end": 19.61,
+     "en": "Little labels, called particles.",
+     "fr": "De petites étiquettes : les particules."
+    },
+    {
+     "start": 20.11,
+     "end": 23.19,
+     "en": "は points a spotlight at what we’re talking about: me.",
+     "fr": "は braque un projecteur sur ce dont on parle : moi."
+    },
+    {
+     "start": 23.64,
+     "end": 26.0,
+     "en": "を hooks what gets eaten: the sushi.",
+     "fr": "を accroche ce qui est mangé : les sushis."
+    },
+    {
+     "start": 26.5,
+     "end": 28.06,
+     "en": "And the end of the verb tells you when.",
+     "fr": "Et la fin du verbe dit quand."
+    },
+    {
+     "start": 28.46,
+     "end": 31.66,
+     "en": "たべます: I eat. たべました: I ate.",
+     "fr": "たべます : je mange. たべました : j’ai mangé."
+    },
+    {
+     "start": 32.21,
+     "end": 34.91,
+     "en": "Words, labels, and the verb last.",
+     "fr": "Des mots, des étiquettes, et le verbe à la fin."
+    },
+    {
+     "start": 35.21,
+     "end": 36.97,
+     "en": "That’s how a Japanese sentence works.",
+     "fr": "Voilà comment marche une phrase japonaise."
+    },
+    {
+     "start": 37.57,
+     "end": 40.37,
+     "en": "Quick test: which one means “I drink water”?",
+     "fr": "Petit test : laquelle veut dire « je bois de l’eau » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one means “I drink water”?",
+      "fr": "Laquelle veut dire « je bois de l’eau » ?"
+     },
+     "options": [
+      {
+       "ja": "水[みず]を飲[の]みます",
+       "ro": "mizu o nomimasu"
+      },
+      {
+       "ja": "飲[の]みます水[みず]を",
+       "ro": "nomimasu mizu o"
+      },
+      {
+       "ja": "水[みず]が飲[の]みました",
+       "ro": "mizu ga nomimashita"
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "The verb comes last (飲みます), and を hooks what you drink: the water.",
+      "fr": "Le verbe vient à la fin (飲みます), et を accroche ce qu’on boit : l’eau."
+     }
+    }
+   ]
+  },
+  {
+   "id": "particles",
+   "title": {
+    "en": "Two tiny words",
+    "fr": "Deux petits mots"
+   },
+   "video": "particles.mp4",
+   "poster": "particles.jpg",
+   "duration": 51.0,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 4.12,
+     "en": "Swap two tiny words. The whole story flips.",
+     "fr": "Échangez deux petits mots, et toute l’histoire s’inverse."
+    },
+    {
+     "start": 4.62,
+     "end": 6.9,
+     "en": "いぬが ねこを みています。",
+     "fr": "いぬが ねこを みています。"
+    },
+    {
+     "start": 7.2,
+     "end": 8.75,
+     "en": "The dog is watching the cat.",
+     "fr": "Le chien regarde le chat."
+    },
+    {
+     "start": 9.2,
+     "end": 11.31,
+     "en": "Now swap が and を.",
+     "fr": "Maintenant, échangez が et を."
+    },
+    {
+     "start": 11.76,
+     "end": 13.85,
+     "en": "いぬを ねこが みています。",
+     "fr": "いぬを ねこが みています。"
+    },
+    {
+     "start": 14.15,
+     "end": 16.26,
+     "en": "Now the cat is watching the dog!",
+     "fr": "Maintenant, c’est le chat qui regarde le chien !"
+    },
+    {
+     "start": 16.71,
+     "end": 20.06,
+     "en": "Same words, same order. Only the labels moved.",
+     "fr": "Mêmes mots, même ordre. Seules les étiquettes ont bougé."
+    },
+    {
+     "start": 20.61,
+     "end": 23.8,
+     "en": "These labels are particles, and each one has a picture.",
+     "fr": "Ces étiquettes sont des particules, et chacune a son image."
+    },
+    {
+     "start": 24.3,
+     "end": 27.03,
+     "en": "は is a spotlight: what we’re talking about.",
+     "fr": "は est un projecteur : ce dont on parle."
+    },
+    {
+     "start": 27.38,
+     "end": 29.82,
+     "en": "It’s written “ha”, but said “wa”.",
+     "fr": "Il s’écrit « ha », mais se dit « wa »."
+    },
+    {
+     "start": 30.32,
+     "end": 34.28,
+     "en": "を is a hook. It grabs what you act on, and it’s said “o”.",
+     "fr": "を est un crochet. Il attrape ce sur quoi porte l’action, et se dit « o »."
+    },
+    {
+     "start": 34.73,
+     "end": 36.76,
+     "en": "が points at who does it.",
+     "fr": "が montre qui fait l’action."
+    },
+    {
+     "start": 37.21,
+     "end": 39.44,
+     "en": "に is a pin: where you’re going.",
+     "fr": "に est une punaise sur la carte : là où l’on va."
+    },
+    {
+     "start": 39.84,
+     "end": 42.76,
+     "en": "And で is a stage: where it happens.",
+     "fr": "Et で est une scène : là où ça se passe."
+    },
+    {
+     "start": 43.31,
+     "end": 46.51,
+     "en": "Learn ten little words, and sentences start to make sense.",
+     "fr": "Apprenez dix petits mots, et les phrases prennent sens."
+    },
+    {
+     "start": 47.11,
+     "end": 50.5,
+     "en": "Quick test: “I read a book.” Which one fills the gap?",
+     "fr": "Petit test : « je lis un livre ». Laquelle complète le trou ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "“I read a book.” Which one fills the gap?",
+      "fr": "« Je lis un livre. » Laquelle complète le trou ?"
+     },
+     "sentence": "本[ほん]＿読[よ]みます",
+     "options": [
+      {
+       "ja": "が",
+       "ro": "ga"
+      },
+      {
+       "ja": "を",
+       "ro": "o"
+      },
+      {
+       "ja": "に",
+       "ro": "ni"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "を hooks what you act on: the book you read.",
+      "fr": "を accroche ce sur quoi porte l’action : le livre qu’on lit."
+     }
+    }
+   ]
+  },
+  {
+   "id": "endings",
+   "title": {
+    "en": "Read to the end",
+    "fr": "Lire jusqu’au bout"
+   },
+   "video": "endings.mp4",
+   "poster": "endings.jpg",
+   "duration": 47.87,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.6,
+     "en": "Japanese saves the most important part for last.",
+     "fr": "Le japonais garde le plus important pour la fin."
+    },
+    {
+     "start": 4.1,
+     "end": 6.11,
+     "en": "あめが ふります: it’ll rain.",
+     "fr": "あめが ふります : il va pleuvoir."
+    },
+    {
+     "start": 6.51,
+     "end": 8.57,
+     "en": "あめが ふりました: it rained.",
+     "fr": "あめが ふりました : il a plu."
+    },
+    {
+     "start": 8.97,
+     "end": 11.32,
+     "en": "あめが ふりません: it won’t rain.",
+     "fr": "あめが ふりません : il ne va pas pleuvoir."
+    },
+    {
+     "start": 11.77,
+     "end": 14.14,
+     "en": "Same sentence. Only the ending changed.",
+     "fr": "Même phrase. Seule la fin a changé."
+    },
+    {
+     "start": 14.69,
+     "end": 19.13,
+     "en": "English uses little words like did, not and will.",
+     "fr": "L’anglais ajoute de petits mots : did, not, will."
+    },
+    {
+     "start": 19.48,
+     "end": 20.98,
+     "en": "Japanese uses the ending.",
+     "fr": "Le japonais, lui, change la fin du verbe."
+    },
+    {
+     "start": 21.53,
+     "end": 24.58,
+     "en": "Think of two switches: when, and yes or no.",
+     "fr": "Pensez à deux interrupteurs : quand, et oui ou non."
+    },
+    {
+     "start": 25.08,
+     "end": 28.75,
+     "en": "ます is now or later. Flip to before: ました.",
+     "fr": "ます, c’est maintenant ou plus tard. Basculez vers avant : ました."
+    },
+    {
+     "start": 29.15,
+     "end": 30.99,
+     "en": "Flip to no: ません.",
+     "fr": "Basculez vers non : ません."
+    },
+    {
+     "start": 31.39,
+     "end": 33.96,
+     "en": "Both at once: ませんでした. It didn’t.",
+     "fr": "Les deux à la fois : ませんでした. Ça n’a pas eu lieu."
+    },
+    {
+     "start": 34.51,
+     "end": 37.89,
+     "en": "And the one you’ll hear everywhere: です. It means “is”.",
+     "fr": "Et celle que vous entendrez partout : です. Elle veut dire « est »."
+    },
+    {
+     "start": 38.29,
+     "end": 41.48,
+     "en": "Listen: it’s not “de-su”. It’s “dess”.",
+     "fr": "Écoutez : on ne dit pas « dé-sou ». On dit « dess »."
+    },
+    {
+     "start": 41.83,
+     "end": 43.85,
+     "en": "And ます is “mass”.",
+     "fr": "Et ます se dit « mass »."
+    },
+    {
+     "start": 44.45,
+     "end": 47.37,
+     "en": "Quick test: “It didn’t rain.” Which ending fits?",
+     "fr": "Petit test : « il n’a pas plu ». Quelle fin convient ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "“It didn’t rain.” Which ending fits?",
+      "fr": "« Il n’a pas plu. » Quelle fin convient ?"
+     },
+     "sentence": "雨[あめ]が降[ふ]り＿",
+     "options": [
+      {
+       "ja": "ます",
+       "ro": "masu"
+      },
+      {
+       "ja": "ました",
+       "ro": "mashita"
+      },
+      {
+       "ja": "ませんでした",
+       "ro": "masen deshita"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "Before + no: ませんでした, “didn’t”.",
+      "fr": "Avant + non : ませんでした, « ne… pas » au passé."
+     }
+    }
+   ]
+  }
+ ]
+}

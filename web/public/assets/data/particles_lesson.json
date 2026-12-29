@@ -1,0 +1,3052 @@
+{
+ "version": 1,
+ "order": [
+  "wa",
+  "no",
+  "ka",
+  "wo",
+  "ga",
+  "wa-ga",
+  "ni",
+  "de",
+  "ni-de",
+  "he",
+  "to",
+  "mo"
+ ],
+ "secret": {
+  "title": {
+   "en": "Same words.\nSwap two particles.",
+   "fr": "Mêmes mots.\nOn échange deux particules."
+  },
+  "sentences": [
+   {
+    "pieces": [
+     {
+      "w": "犬[いぬ]",
+      "gloss": {
+       "en": "dog",
+       "fr": "chien"
+      }
+     },
+     {
+      "p": "が",
+      "gloss": {
+       "en": "watcher",
+       "fr": "observateur"
+      }
+     },
+     {
+      "w": "猫[ねこ]",
+      "gloss": {
+       "en": "cat",
+       "fr": "chat"
+      }
+     },
+     {
+      "p": "を",
+      "gloss": {
+       "en": "watched",
+       "fr": "observé"
+      }
+     },
+     {
+      "w": "見[み]",
+      "tail": "ています",
+      "gloss": {
+       "en": "is watching",
+       "fr": "regarde"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "The dog is watching the cat.",
+     "fr": "Le chien regarde le chat."
+    },
+    "watcher": "dog"
+   },
+   {
+    "pieces": [
+     {
+      "w": "犬[いぬ]",
+      "gloss": {
+       "en": "dog",
+       "fr": "chien"
+      }
+     },
+     {
+      "p": "を",
+      "gloss": {
+       "en": "watched",
+       "fr": "observé"
+      }
+     },
+     {
+      "w": "猫[ねこ]",
+      "gloss": {
+       "en": "cat",
+       "fr": "chat"
+      }
+     },
+     {
+      "p": "が",
+      "gloss": {
+       "en": "watcher",
+       "fr": "observateur"
+      }
+     },
+     {
+      "w": "見[み]",
+      "tail": "ています",
+      "gloss": {
+       "en": "is watching",
+       "fr": "regarde"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "The cat is watching the dog.",
+     "fr": "Le chat regarde le chien."
+    },
+    "watcher": "cat"
+   }
+  ],
+  "insight": {
+   "en": "In English, word order tells you who did what. In Japanese, particles do.",
+   "fr": "En français, c'est l'ordre des mots qui dit qui fait quoi. En japonais, ce sont les particules."
+  }
+ },
+ "particles": [
+  {
+   "id": "wa",
+   "kana": "は",
+   "romaji": "wa",
+   "written": "ha",
+   "picture": "spotlight",
+   "job": {
+    "en": "what we're talking about",
+    "fr": "ce dont on parle"
+   },
+   "tag": {
+    "en": "the topic",
+    "fr": "le thème"
+   },
+   "story": {
+    "en": "は is a spotlight. It lights up what we're talking about, then the rest of the sentence tells you about it.",
+    "fr": "は est un projecteur. Il éclaire ce dont on parle, puis le reste de la phrase en dit quelque chose."
+   },
+   "said": {
+    "en": "Written は (ha), but said wa when it's this little word.",
+    "fr": "S'écrit は (ha), mais se dit wa quand c'est ce petit mot."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "これ",
+      "gloss": {
+       "en": "this",
+       "fr": "ceci"
+      }
+     },
+     {
+      "p": "は",
+      "gloss": {
+       "en": "spotlight",
+       "fr": "projecteur"
+      }
+     },
+     {
+      "w": "本[ほん]",
+      "tail": "です",
+      "gloss": {
+       "en": "is a book",
+       "fr": "est un livre"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "This is a book.",
+     "fr": "C'est un livre."
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "田中[たなか]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'm Tanaka.",
+      "fr": "Je suis Tanaka."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "今日[きょう]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "雨[あめ]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It's rainy today.",
+      "fr": "Aujourd'hui, il pleut."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "said",
+     "pieces": [
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "田中[たなか]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'm Tanaka.",
+      "fr": "Je suis Tanaka."
+     },
+     "options": [
+      {
+       "ro": "ha",
+       "why": {
+        "en": "That's how it's written, not how it's said here.",
+        "fr": "C'est ainsi qu'il s'écrit, pas comme il se dit ici."
+       }
+      },
+      {
+       "ro": "wa"
+      },
+      {
+       "ro": "ba",
+       "why": {
+        "en": "That's ば, with two little marks.",
+        "fr": "Ça, c'est ば, avec deux petits traits."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Right: as a particle, は is said wa.",
+      "fr": "Oui : comme particule, は se dit wa."
+     }
+    },
+    {
+     "type": "spotlight",
+     "pieces": [
+      {
+       "w": "今日[きょう]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "雨[あめ]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It's rainy today.",
+      "fr": "Aujourd'hui, il pleut."
+     },
+     "options": [
+      {
+       "ja": "今日[きょう]",
+       "ro": "kyō",
+       "en": "today",
+       "fr": "aujourd'hui"
+      },
+      {
+       "ja": "雨[あめ]",
+       "ro": "ame",
+       "en": "rain",
+       "fr": "la pluie",
+       "why": {
+        "en": "雨 is what we say about today. The spotlight is on the word just before は.",
+        "fr": "雨, c'est ce qu'on dit d'aujourd'hui. Le projecteur éclaire le mot juste avant は."
+       }
+      },
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "why": {
+        "en": "です just ends the sentence politely.",
+        "fr": "です termine simplement la phrase, poliment."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: は comes just after 今日, so today is what we're talking about.",
+      "fr": "Oui : は vient juste après 今日, donc on parle d'aujourd'hui."
+     }
+    },
+    {
+     "type": "spotlight",
+     "pieces": [
+      {
+       "w": "田中[たなか]さん"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "先生[せんせい]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "Tanaka is a teacher.",
+      "fr": "Tanaka est professeur."
+     },
+     "options": [
+      {
+       "ja": "田中[たなか]さん",
+       "ro": "Tanaka-san",
+       "en": "Tanaka",
+       "fr": "Tanaka"
+      },
+      {
+       "ja": "先生[せんせい]",
+       "ro": "sensei",
+       "en": "teacher",
+       "fr": "professeur",
+       "why": {
+        "en": "先生 is what we say about Tanaka.",
+        "fr": "先生, c'est ce qu'on dit de Tanaka."
+       }
+      },
+      {
+       "ja": "です",
+       "ro": "desu",
+       "en": "is",
+       "fr": "est",
+       "why": {
+        "en": "です just ends the sentence politely.",
+        "fr": "です termine simplement la phrase, poliment."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: the spotlight is on 田中さん, just before は.",
+      "fr": "Oui : le projecteur éclaire 田中さん, juste avant は."
+     }
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "kana": "の",
+   "romaji": "no",
+   "picture": "link",
+   "job": {
+    "en": "'s, of",
+    "fr": "de"
+   },
+   "tag": {
+    "en": "links two things",
+    "fr": "relie deux choses"
+   },
+   "story": {
+    "en": "の is a link between two things. The first one says whose, or what kind: my book (私の本).",
+    "fr": "の est un lien entre deux choses. La première dit à qui, ou de quelle sorte : mon livre (私の本)."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "私[わたし]",
+      "gloss": {
+       "en": "me",
+       "fr": "moi"
+      }
+     },
+     {
+      "p": "の",
+      "gloss": {
+       "en": "link",
+       "fr": "lien"
+      }
+     },
+     {
+      "w": "本[ほん]",
+      "gloss": {
+       "en": "book",
+       "fr": "livre"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "my book",
+     "fr": "mon livre"
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "p": "の"
+      },
+      {
+       "w": "本[ほん]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "This is my book.",
+      "fr": "C'est mon livre."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "日本[にほん]"
+      },
+      {
+       "p": "の"
+      },
+      {
+       "w": "車[くるま]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It's a Japanese car.",
+      "fr": "C'est une voiture japonaise."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "本[ほん]"
+      }
+     ],
+     "meaning": {
+      "en": "my book",
+      "fr": "mon livre"
+     },
+     "options": [
+      {
+       "ja": "の",
+       "ro": "no"
+      },
+      {
+       "ja": "は",
+       "ro": "wa",
+       "why": {
+        "en": "は lights up a topic. It doesn't join two things.",
+        "fr": "は éclaire un thème. Il ne relie pas deux choses."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: の links them. The owner comes first: my book.",
+      "fr": "Oui : の les relie. Le propriétaire vient d'abord : mon livre."
+     }
+    },
+    {
+     "type": "pick",
+     "prompt": {
+      "en": "Which one means “my teacher”?",
+      "fr": "Lequel veut dire « mon professeur » ?"
+     },
+     "options": [
+      {
+       "ja": "私[わたし]の先生[せんせい]",
+       "ro": "watashi no sensei"
+      },
+      {
+       "ja": "先生[せんせい]の私[わたし]",
+       "ro": "sensei no watashi",
+       "why": {
+        "en": "That's “the teacher's me”. The owner always comes first.",
+        "fr": "Ça donne « le moi du professeur ». Le propriétaire vient toujours d'abord."
+       }
+      },
+      {
+       "ja": "私[わたし]は先生[せんせい]",
+       "ro": "watashi wa sensei",
+       "why": {
+        "en": "That says “I'm a teacher”.",
+        "fr": "Ça veut dire « je suis professeur »."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: the owner, の, then the thing.",
+      "fr": "Oui : le propriétaire, の, puis la chose."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "田中[たなか]さん"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "車[くるま]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "This is Tanaka's car.",
+      "fr": "C'est la voiture de Tanaka."
+     },
+     "options": [
+      {
+       "ja": "の",
+       "ro": "no"
+      },
+      {
+       "ja": "は",
+       "ro": "wa",
+       "why": {
+        "en": "This sentence already has its spotlight: これは. Join Tanaka and the car with の.",
+        "fr": "Cette phrase a déjà son projecteur : これは. Reliez Tanaka et la voiture avec の."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: Tanaka's car, 田中さんの車.",
+      "fr": "Oui : la voiture de Tanaka, 田中さんの車."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ka",
+   "kana": "か",
+   "romaji": "ka",
+   "picture": "question",
+   "job": {
+    "en": "makes it a question",
+    "fr": "en fait une question"
+   },
+   "tag": {
+    "en": "the question",
+    "fr": "la question"
+   },
+   "story": {
+    "en": "か is a question mark you can say. Put it at the end and the sentence asks: 本ですか (is it a book?).",
+    "fr": "か est un point d'interrogation qui se prononce. Placé à la fin, il change la phrase en question : 本ですか (c'est un livre ?)."
+   },
+   "note": {
+    "en": "Japanese questions often end with 。 rather than ?, since か already asks.",
+    "fr": "Les questions japonaises finissent souvent par 。 plutôt que par ?, car か pose déjà la question."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "これ",
+      "gloss": {
+       "en": "this",
+       "fr": "ceci"
+      }
+     },
+     {
+      "p": "は",
+      "gloss": {
+       "en": "spotlight",
+       "fr": "projecteur"
+      }
+     },
+     {
+      "w": "本[ほん]",
+      "tail": "です",
+      "gloss": {
+       "en": "is a book",
+       "fr": "est un livre"
+      }
+     },
+     {
+      "p": "か",
+      "gloss": {
+       "en": "question",
+       "fr": "question"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "Is this a book?",
+     "fr": "C'est un livre ?"
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "田中[たなか]さん",
+       "tail": "です"
+      },
+      {
+       "p": "か"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "Are you Tanaka?",
+      "fr": "Vous êtes Tanaka ?"
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "p": "の"
+      },
+      {
+       "w": "本[ほん]",
+       "tail": "です"
+      },
+      {
+       "p": "か"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "Is this my book?",
+      "fr": "C'est mon livre ?"
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "水[みず]",
+       "tail": "です"
+      },
+      {
+       "p": "か"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "Is this water?",
+       "fr": "C'est de l'eau ?"
+      },
+      {
+       "en": "This is water.",
+       "fr": "C'est de l'eau.",
+       "why": {
+        "en": "That would end at です. か turns it into a question.",
+        "fr": "Ça, ce serait sans か. か en fait une question."
+       }
+      },
+      {
+       "en": "This water.",
+       "fr": "Cette eau.",
+       "why": {
+        "en": "That would be この水.",
+        "fr": "Ça, ce serait この水."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: か at the end asks the question.",
+      "fr": "Oui : か, à la fin, pose la question."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "本[ほん]",
+       "tail": "です"
+      },
+      {
+       "gap": true
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "Is this a book?",
+      "fr": "C'est un livre ?"
+     },
+     "options": [
+      {
+       "ja": "か",
+       "ro": "ka"
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "の joins two things, and nothing comes after it here.",
+        "fr": "の relie deux choses, et rien ne vient après ici."
+       }
+      },
+      {
+       "ja": "は",
+       "ro": "wa",
+       "why": {
+        "en": "は lights up a topic. It doesn't end a sentence.",
+        "fr": "は éclaire un thème. Il ne termine pas une phrase."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: か at the very end makes it a question.",
+      "fr": "Oui : か, tout à la fin, en fait une question."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "田中[たなか]さん"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "本[ほん]",
+       "tail": "です"
+      },
+      {
+       "p": "か"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "Is it Tanaka's book?",
+      "fr": "C'est le livre de Tanaka ?"
+     },
+     "options": [
+      {
+       "ja": "の",
+       "ro": "no"
+      },
+      {
+       "ja": "は",
+       "ro": "wa",
+       "why": {
+        "en": "That asks “Is Tanaka a book?”",
+        "fr": "Ça demande « Tanaka est un livre ? »"
+       }
+      },
+      {
+       "ja": "か",
+       "ro": "ka",
+       "why": {
+        "en": "か goes at the very end, to ask.",
+        "fr": "か se place tout à la fin, pour demander."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: Tanaka's book, 田中さんの本. か at the end asks.",
+      "fr": "Oui : le livre de Tanaka, 田中さんの本. か, à la fin, pose la question."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wo",
+   "kana": "を",
+   "romaji": "o",
+   "written": "wo",
+   "picture": "hook",
+   "job": {
+    "en": "what you act on",
+    "fr": "ce sur quoi on agit"
+   },
+   "tag": {
+    "en": "the object",
+    "fr": "l'objet"
+   },
+   "story": {
+    "en": "を is a hook. It grabs the thing your action is done to: a book (本) is what you read (読みます).",
+    "fr": "を est un hameçon. Il attrape la chose sur laquelle porte l'action : un livre (本), c'est ce qu'on lit (読みます)."
+   },
+   "said": {
+    "en": "Written を (wo), but said o.",
+    "fr": "S'écrit を (wo), mais se dit o."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "本[ほん]",
+      "gloss": {
+       "en": "a book",
+       "fr": "un livre"
+      }
+     },
+     {
+      "p": "を",
+      "gloss": {
+       "en": "hook",
+       "fr": "hameçon"
+      }
+     },
+     {
+      "w": "読[よ]",
+      "tail": "みます",
+      "gloss": {
+       "en": "read",
+       "fr": "lis"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "I read a book.",
+     "fr": "Je lis un livre."
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "水[みず]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "tail": "みます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I drink water.",
+      "fr": "Je bois de l'eau."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "雨[あめ]"
+      },
+      {
+       "p": "の"
+      },
+      {
+       "w": "日[ひ]"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "本[ほん]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "読[よ]",
+       "tail": "みます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "On rainy days, I read books.",
+      "fr": "Les jours de pluie, je lis des livres."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "said",
+     "pieces": [
+      {
+       "w": "水[みず]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "飲[の]",
+       "tail": "みます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I drink water.",
+      "fr": "Je bois de l'eau."
+     },
+     "options": [
+      {
+       "ro": "wo",
+       "why": {
+        "en": "That's how you type it on a keyboard, but it's said o.",
+        "fr": "C'est comme ça qu'on le tape au clavier, mais il se dit o."
+       }
+      },
+      {
+       "ro": "o"
+      },
+      {
+       "ro": "a",
+       "why": {
+        "en": "That's あ, another kana.",
+        "fr": "Ça, c'est あ, un autre kana."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Right: を is said o, just like お.",
+      "fr": "Oui : を se dit o, comme お."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "水[みず]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "飲[の]",
+       "tail": "みます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I drink water.",
+      "fr": "Je bois de l'eau."
+     },
+     "options": [
+      {
+       "ja": "を",
+       "ro": "o"
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "の joins two things, like 私の本 (my book). Here, water is what you drink.",
+        "fr": "の relie deux choses, comme 私の本 (mon livre). Ici, l'eau, c'est ce qu'on boit."
+       }
+      },
+      {
+       "ja": "か",
+       "ro": "ka",
+       "why": {
+        "en": "か goes at the very end, to ask.",
+        "fr": "か se place tout à la fin, pour demander."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: water (水) is what you drink. を hooks it.",
+      "fr": "Oui : l'eau (水), c'est ce qu'on boit. を l'attrape."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "p": "の"
+      },
+      {
+       "w": "本[ほん]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "読[よ]",
+       "tail": "みます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I read my book.",
+      "fr": "Je lis mon livre."
+     },
+     "options": [
+      {
+       "ja": "を",
+       "ro": "o"
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "の needs a second thing to join. 読みます is an action: hook the book with を.",
+        "fr": "の a besoin d'une deuxième chose à relier. 読みます est une action : attrapez le livre avec を."
+       }
+      },
+      {
+       "ja": "か",
+       "ro": "ka",
+       "why": {
+        "en": "か goes at the very end, to ask.",
+        "fr": "か se place tout à la fin, pour demander."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: my book is what you read.",
+      "fr": "Oui : mon livre, c'est ce qu'on lit."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ga",
+   "kana": "が",
+   "romaji": "ga",
+   "picture": "pointer",
+   "job": {
+    "en": "who or what does it",
+    "fr": "qui ou quoi fait l'action"
+   },
+   "tag": {
+    "en": "the subject",
+    "fr": "le sujet"
+   },
+   "story": {
+    "en": "が is an arrow pointing at the one who does it. In 犬が見ています, the dog (犬) is the one watching.",
+    "fr": "が est une flèche qui désigne celui qui agit. Dans 犬が見ています, c'est le chien (犬) qui regarde."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "犬[いぬ]",
+      "gloss": {
+       "en": "dog",
+       "fr": "chien"
+      }
+     },
+     {
+      "p": "が",
+      "gloss": {
+       "en": "pointing",
+       "fr": "flèche"
+      }
+     },
+     {
+      "w": "見[み]",
+      "tail": "ています",
+      "gloss": {
+       "en": "is watching",
+       "fr": "regarde"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "The dog is watching.",
+     "fr": "Le chien regarde."
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "雨[あめ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "降[ふ]",
+       "tail": "っています"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It's raining.",
+      "fr": "Il pleut."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "猫[ねこ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "います"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "There's a cat.",
+      "fr": "Il y a un chat."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "犬[いぬ]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "猫[ねこ]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "見[み]",
+       "tail": "ています"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "The dog is watching the cat.",
+      "fr": "Le chien regarde le chat."
+     },
+     "options": [
+      {
+       "ja": "が",
+       "ro": "ga"
+      },
+      {
+       "ja": "を",
+       "ro": "o",
+       "why": {
+        "en": "猫 already has を. The dog is the one watching: point at it with が.",
+        "fr": "猫 a déjà を. C'est le chien qui regarde : désignez-le avec が."
+       }
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "That says “someone is watching the dog's cat”.",
+        "fr": "Ça dit « quelqu'un regarde le chat du chien »."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: が points at the dog, the one watching.",
+      "fr": "Oui : が désigne le chien, celui qui regarde."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "猫[ねこ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "犬[いぬ]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "見[み]",
+       "tail": "ています"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "The cat is watching the dog.",
+       "fr": "Le chat regarde le chien."
+      },
+      {
+       "en": "The dog is watching the cat.",
+       "fr": "Le chien regarde le chat.",
+       "why": {
+        "en": "Look at the particles: が points at the cat (猫), so the cat is watching.",
+        "fr": "Regardez les particules : が désigne le chat (猫), c'est donc lui qui regarde."
+       }
+      },
+      {
+       "en": "The cat and the dog are watching.",
+       "fr": "Le chat et le chien regardent.",
+       "why": {
+        "en": "Only the cat (猫) has が, so only the cat is watching.",
+        "fr": "Seul le chat (猫) a が : lui seul regarde."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: が points at the cat, を hooks the dog.",
+      "fr": "Oui : が désigne le chat, を attrape le chien."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "雨[あめ]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "降[ふ]",
+       "tail": "っています"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It's raining.",
+      "fr": "Il pleut."
+     },
+     "options": [
+      {
+       "ja": "が",
+       "ro": "ga"
+      },
+      {
+       "ja": "を",
+       "ro": "o",
+       "why": {
+        "en": "Rain isn't something you act on here: it's what falls. Point at it with が.",
+        "fr": "La pluie ne subit pas l'action ici : c'est elle qui tombe. Désignez-la avec が."
+       }
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "の joins two things, like 雨の日 (a rainy day).",
+        "fr": "の relie deux choses, comme 雨の日 (un jour de pluie)."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: the rain (雨) is what falls.",
+      "fr": "Oui : c'est la pluie (雨) qui tombe."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "本[ほん]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "読[よ]",
+       "tail": "みます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I read a book.",
+      "fr": "Je lis un livre."
+     },
+     "options": [
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "With が, the book (本) would be the one doing the reading.",
+        "fr": "Avec が, ce serait le livre (本) qui lirait."
+       }
+      },
+      {
+       "ja": "を",
+       "ro": "o"
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "の joins two things, like 私の本 (my book).",
+        "fr": "の relie deux choses, comme 私の本 (mon livre)."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Right: a book (本) is what you read (読みます). を hooks it.",
+      "fr": "Oui : un livre (本), c'est ce qu'on lit (読みます). を l'attrape."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ni",
+   "kana": "に",
+   "romaji": "ni",
+   "picture": "pin",
+   "job": {
+    "en": "where to, and when",
+    "fr": "où l'on va, et quand"
+   },
+   "tag": {
+    "en": "destination, time",
+    "fr": "destination, moment"
+   },
+   "story": {
+    "en": "に is a pin on the map. It marks where you're going, and when: to school (学校に), at seven (7時に).",
+    "fr": "に est une épingle sur la carte. Elle marque où l'on va, et quand : à l'école (学校に), à sept heures (7時に)."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "学校[がっこう]",
+      "gloss": {
+       "en": "school",
+       "fr": "l'école"
+      }
+     },
+     {
+      "p": "に",
+      "gloss": {
+       "en": "pin",
+       "fr": "épingle"
+      }
+     },
+     {
+      "w": "行[い]",
+      "tail": "きます",
+      "gloss": {
+       "en": "go",
+       "fr": "vais"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "I go to school.",
+     "fr": "Je vais à l'école."
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "7時[しちじ]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "起[お]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I get up at seven.",
+      "fr": "Je me lève à sept heures."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "日本[にほん]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'm going to Japan.",
+      "fr": "Je vais au Japon."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "学校[がっこう]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I go to school.",
+      "fr": "Je vais à l'école."
+     },
+     "options": [
+      {
+       "ja": "に",
+       "ro": "ni"
+      },
+      {
+       "ja": "を",
+       "ro": "o",
+       "why": {
+        "en": "を hooks what you act on. School is where you go: pin it with に.",
+        "fr": "を attrape ce sur quoi on agit. L'école, c'est là où l'on va : épinglez-la avec に."
+       }
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "の joins two things, like 学校の先生 (a teacher at the school).",
+        "fr": "の relie deux choses, comme 学校の先生 (un professeur de l'école)."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: に pins where you're going.",
+      "fr": "Oui : に épingle là où l'on va."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "3時[さんじ]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "来[き]",
+       "tail": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'll come at three.",
+      "fr": "Je viendrai à trois heures."
+     },
+     "options": [
+      {
+       "ja": "に",
+       "ro": "ni"
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "With が, three o'clock would be the one coming!",
+        "fr": "Avec が, c'est l'heure elle-même qui viendrait !"
+       }
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "の joins two things, like 3時の電車 (the three o'clock train).",
+        "fr": "の relie deux choses, comme 3時の電車 (le train de trois heures)."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: に pins the time: at three.",
+      "fr": "Oui : に épingle l'heure : à trois heures."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "7時[しちじ]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "起[お]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "I get up at seven.",
+       "fr": "Je me lève à sept heures."
+      },
+      {
+       "en": "I get up for seven hours.",
+       "fr": "Je me lève pendant sept heures.",
+       "why": {
+        "en": "For seven hours would be 7時間. 7時に is a time on the clock: at seven.",
+        "fr": "Pendant sept heures, ce serait 7時間. 7時に, c'est une heure précise : à sept heures."
+       }
+      },
+      {
+       "en": "Seven people get up.",
+       "fr": "Sept personnes se lèvent.",
+       "why": {
+        "en": "Seven people would be 7人.",
+        "fr": "Sept personnes, ce serait 7人."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: に marks the time: at seven.",
+      "fr": "Oui : に marque l'heure : à sept heures."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "日本[にほん]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "p": "か"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "Are you going to Japan?",
+      "fr": "Vous allez au Japon ?"
+     },
+     "options": [
+      {
+       "ja": "に",
+       "ro": "ni"
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "With が, Japan would be the one going.",
+        "fr": "Avec が, ce serait le Japon qui irait quelque part."
+       }
+      },
+      {
+       "ja": "か",
+       "ro": "ka",
+       "why": {
+        "en": "か is already at the end, asking.",
+        "fr": "か est déjà à la fin, pour demander."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: に pins where you're going: Japan.",
+      "fr": "Oui : に épingle là où l'on va : le Japon."
+     }
+    }
+   ]
+  },
+  {
+   "id": "de",
+   "kana": "で",
+   "romaji": "de",
+   "picture": "stage",
+   "job": {
+    "en": "where it happens, and with what",
+    "fr": "où ça se passe, et avec quoi"
+   },
+   "tag": {
+    "en": "place of action, means",
+    "fr": "lieu de l'action, moyen"
+   },
+   "story": {
+    "en": "で is a stage. It marks where the action happens (学校で, at school) and what you use to do it (電車で, by train).",
+    "fr": "で est une scène. Il marque où l'action se passe (学校で, à l'école) et ce qu'on utilise pour la faire (電車で, en train)."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "学校[がっこう]",
+      "gloss": {
+       "en": "school",
+       "fr": "l'école"
+      }
+     },
+     {
+      "p": "で",
+      "gloss": {
+       "en": "stage",
+       "fr": "scène"
+      }
+     },
+     {
+      "w": "勉強[べんきょう]",
+      "tail": "します",
+      "gloss": {
+       "en": "study",
+       "fr": "étudie"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "I study at school.",
+     "fr": "J'étudie à l'école."
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "家[いえ]"
+      },
+      {
+       "p": "で"
+      },
+      {
+       "w": "映画[えいが]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "見[み]",
+       "tail": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I watch a movie at home.",
+      "fr": "Je regarde un film à la maison."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "電車[でんしゃ]"
+      },
+      {
+       "p": "で"
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'll go by train.",
+      "fr": "J'y vais en train."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "家[いえ]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "勉強[べんきょう]",
+       "tail": "します"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I study at home.",
+      "fr": "J'étudie à la maison."
+     },
+     "options": [
+      {
+       "ja": "で",
+       "ro": "de"
+      },
+      {
+       "ja": "に",
+       "ro": "ni",
+       "why": {
+        "en": "に pins where you go. Studying is something you do there: で.",
+        "fr": "に épingle là où l'on va. Étudier, c'est ce qu'on y fait : で."
+       }
+      },
+      {
+       "ja": "を",
+       "ro": "o",
+       "why": {
+        "en": "With を, home would be the thing you study.",
+        "fr": "Avec を, ce serait la maison qu'on étudie."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: home is the stage where you study.",
+      "fr": "Oui : la maison, c'est la scène où l'on étudie."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "バス"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I go by bus.",
+      "fr": "J'y vais en bus."
+     },
+     "options": [
+      {
+       "ja": "で",
+       "ro": "de"
+      },
+      {
+       "ja": "を",
+       "ro": "o",
+       "why": {
+        "en": "を hooks what you act on. The bus is how you go: で.",
+        "fr": "を attrape ce sur quoi on agit. Le bus, c'est comment on y va : で."
+       }
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "With が, the bus would be the one going.",
+        "fr": "Avec が, ce serait le bus qui irait."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: で says what you use: by bus.",
+      "fr": "Oui : で dit ce qu'on utilise : en bus."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "駅[えき]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "友達[ともだち]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "待[ま]",
+       "tail": "ちます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I wait for a friend at the station.",
+      "fr": "J'attends un ami à la gare."
+     },
+     "options": [
+      {
+       "ja": "で",
+       "ro": "de"
+      },
+      {
+       "ja": "に",
+       "ro": "ni",
+       "why": {
+        "en": "Waiting is something you do at the station: that's a stage, so で.",
+        "fr": "Attendre, c'est ce qu'on fait à la gare : c'est la scène, donc で."
+       }
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "With が, the station would be the one waiting.",
+        "fr": "Avec が, ce serait la gare qui attendrait."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: the station is the stage where you wait.",
+      "fr": "Oui : la gare, c'est la scène où l'on attend."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "電車[でんしゃ]"
+      },
+      {
+       "p": "で"
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "I'll go by train.",
+       "fr": "J'y vais en train."
+      },
+      {
+       "en": "The train will go.",
+       "fr": "Le train va partir.",
+       "why": {
+        "en": "That would be 電車が行きます: が points at who goes.",
+        "fr": "Ça, ce serait 電車が行きます : が désigne qui part."
+       }
+      },
+      {
+       "en": "I'll go to the train.",
+       "fr": "Je vais jusqu'au train.",
+       "why": {
+        "en": "で doesn't say where you go. It says how: by train.",
+        "fr": "で ne dit pas où l'on va. Il dit comment : en train."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: で says what you use to go.",
+      "fr": "Oui : で dit ce qu'on utilise pour y aller."
+     }
+    }
+   ]
+  },
+  {
+   "id": "he",
+   "kana": "へ",
+   "romaji": "e",
+   "written": "he",
+   "picture": "signpost",
+   "job": {
+    "en": "towards",
+    "fr": "vers"
+   },
+   "tag": {
+    "en": "direction",
+    "fr": "direction"
+   },
+   "story": {
+    "en": "へ is a signpost. It points the way you're heading: towards Japan (日本へ), towards home (家へ).",
+    "fr": "へ est un panneau. Il indique la direction : vers le Japon (日本へ), vers la maison (家へ)."
+   },
+   "said": {
+    "en": "Written へ (he), but said e.",
+    "fr": "S'écrit へ (he), mais se dit e."
+   },
+   "note": {
+    "en": "With going verbs, に works too: 日本へ行きます and 日本に行きます both mean “I'm going to Japan”.",
+    "fr": "Avec les verbes de déplacement, に marche aussi : 日本へ行きます et 日本に行きます veulent tous deux dire « je vais au Japon »."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "日本[にほん]",
+      "gloss": {
+       "en": "Japan",
+       "fr": "le Japon"
+      }
+     },
+     {
+      "p": "へ",
+      "gloss": {
+       "en": "signpost",
+       "fr": "panneau"
+      }
+     },
+     {
+      "w": "行[い]",
+      "tail": "きます",
+      "gloss": {
+       "en": "go",
+       "fr": "vais"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "I'm going to Japan.",
+     "fr": "Je vais au Japon."
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "家[いえ]"
+      },
+      {
+       "p": "へ"
+      },
+      {
+       "w": "帰[かえ]",
+       "tail": "ります"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'm going home.",
+      "fr": "Je rentre à la maison."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "東[ひがし]"
+      },
+      {
+       "p": "へ"
+      },
+      {
+       "w": "歩[ある]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I walk east.",
+      "fr": "Je marche vers l'est."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "said",
+     "pieces": [
+      {
+       "w": "家[いえ]"
+      },
+      {
+       "p": "へ"
+      },
+      {
+       "w": "帰[かえ]",
+       "tail": "ります"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'm going home.",
+      "fr": "Je rentre à la maison."
+     },
+     "options": [
+      {
+       "ro": "he",
+       "why": {
+        "en": "That's how it's written, not how it's said as a particle.",
+        "fr": "C'est ainsi qu'il s'écrit, pas comme il se dit en tant que particule."
+       }
+      },
+      {
+       "ro": "e"
+      },
+      {
+       "ro": "hi",
+       "why": {
+        "en": "That's ひ, another kana.",
+        "fr": "Ça, c'est ひ, un autre kana."
+       }
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Right: as a particle, へ is said e.",
+      "fr": "Oui : comme particule, へ se dit e."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "東[ひがし]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "歩[ある]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I walk east.",
+      "fr": "Je marche vers l'est."
+     },
+     "options": [
+      {
+       "ja": "へ",
+       "ro": "e"
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "With が, the east would be the one walking.",
+        "fr": "Avec が, ce serait l'est qui marcherait."
+       }
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "の joins two things, like 東の空 (the eastern sky).",
+        "fr": "の relie deux choses, comme 東の空 (le ciel de l'est)."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: へ points the way: east.",
+      "fr": "Oui : へ indique la direction : l'est."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "家[いえ]"
+      },
+      {
+       "p": "へ"
+      },
+      {
+       "w": "帰[かえ]",
+       "tail": "ります"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "I'm going home.",
+       "fr": "Je rentre à la maison."
+      },
+      {
+       "en": "The house is going back.",
+       "fr": "La maison rentre.",
+       "why": {
+        "en": "That would be 家が帰ります: が points at who goes.",
+        "fr": "Ça, ce serait 家が帰ります : が désigne qui rentre."
+       }
+      },
+      {
+       "en": "I'm leaving home.",
+       "fr": "Je quitte la maison.",
+       "why": {
+        "en": "へ points the way you're heading: towards home.",
+        "fr": "へ indique où l'on se dirige : vers la maison."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: へ points towards home.",
+      "fr": "Oui : へ indique la direction de la maison."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to",
+   "kana": "と",
+   "romaji": "to",
+   "picture": "plus",
+   "job": {
+    "en": "and, with",
+    "fr": "et, avec"
+   },
+   "tag": {
+    "en": "and, together",
+    "fr": "et, ensemble"
+   },
+   "story": {
+    "en": "と is a plus sign. It joins names into a list (パンとコーヒー, bread and coffee) or says who you're with (友達と, with a friend).",
+    "fr": "と est un signe plus. Il relie des noms en liste (パンとコーヒー, du pain et un café) ou dit avec qui (友達と, avec un ami)."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "パン",
+      "gloss": {
+       "en": "bread",
+       "fr": "du pain"
+      }
+     },
+     {
+      "p": "と",
+      "gloss": {
+       "en": "plus",
+       "fr": "plus"
+      }
+     },
+     {
+      "w": "コーヒー",
+      "gloss": {
+       "en": "coffee",
+       "fr": "un café"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "bread and coffee",
+     "fr": "du pain et un café"
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "友達[ともだち]"
+      },
+      {
+       "p": "と"
+      },
+      {
+       "w": "映画[えいが]"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "見[み]",
+       "tail": "ます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I watch a movie with a friend.",
+      "fr": "Je regarde un film avec un ami."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "犬[いぬ]"
+      },
+      {
+       "p": "と"
+      },
+      {
+       "w": "猫[ねこ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "います"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "There's a dog and a cat.",
+      "fr": "Il y a un chien et un chat."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "パン"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "コーヒー"
+      },
+      {
+       "p": "を"
+      },
+      {
+       "w": "買[か]",
+       "tail": "います"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I buy bread and coffee.",
+      "fr": "J'achète du pain et un café."
+     },
+     "options": [
+      {
+       "ja": "と",
+       "ro": "to"
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "That would be “the bread's coffee”.",
+        "fr": "Ça donnerait « le café du pain »."
+       }
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "With が, the bread would be the one buying!",
+        "fr": "Avec が, ce serait le pain qui achèterait !"
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: と joins bread and coffee.",
+      "fr": "Oui : と relie le pain et le café."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "友達[ともだち]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'm going with a friend.",
+      "fr": "J'y vais avec un ami."
+     },
+     "options": [
+      {
+       "ja": "と",
+       "ro": "to"
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "With が, your friend would be the one going, maybe without you.",
+        "fr": "Avec が, ce serait votre ami qui irait, peut-être sans vous."
+       }
+      },
+      {
+       "ja": "に",
+       "ro": "ni",
+       "why": {
+        "en": "に pins a place you go to, and a friend isn't a place.",
+        "fr": "に épingle un lieu où l'on va, et un ami n'est pas un lieu."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: と says who you're with.",
+      "fr": "Oui : と dit avec qui."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "犬[いぬ]"
+      },
+      {
+       "p": "と"
+      },
+      {
+       "w": "猫[ねこ]"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "います"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "There's a dog and a cat.",
+       "fr": "Il y a un chien et un chat."
+      },
+      {
+       "en": "There's the dog's cat.",
+       "fr": "Il y a le chat du chien.",
+       "why": {
+        "en": "That would be 犬の猫: の links them.",
+        "fr": "Ça, ce serait 犬の猫 : の les relie."
+       }
+      },
+      {
+       "en": "The dog is a cat.",
+       "fr": "Le chien est un chat.",
+       "why": {
+        "en": "That would be 犬は猫です.",
+        "fr": "Ça, ce serait 犬は猫です."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: と lists them: a dog and a cat.",
+      "fr": "Oui : と les énumère : un chien et un chat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mo",
+   "kana": "も",
+   "romaji": "mo",
+   "picture": "echo",
+   "job": {
+    "en": "too, also",
+    "fr": "aussi"
+   },
+   "tag": {
+    "en": "me too",
+    "fr": "moi aussi"
+   },
+   "story": {
+    "en": "も is an echo: “me too”. It takes the place of は or が and adds “also”: 私も (me too).",
+    "fr": "も est un écho : « moi aussi ». Il prend la place de は ou が et ajoute « aussi » : 私も (moi aussi)."
+   },
+   "hero": {
+    "pieces": [
+     {
+      "w": "私[わたし]",
+      "gloss": {
+       "en": "me",
+       "fr": "moi"
+      }
+     },
+     {
+      "p": "も",
+      "gloss": {
+       "en": "echo",
+       "fr": "écho"
+      }
+     },
+     {
+      "w": "行[い]",
+      "tail": "きます",
+      "gloss": {
+       "en": "go",
+       "fr": "vais"
+      }
+     }
+    ],
+    "meaning": {
+     "en": "I'm going too.",
+     "fr": "J'y vais aussi."
+    }
+   },
+   "examples": [
+    {
+     "pieces": [
+      {
+       "w": "猫[ねこ]"
+      },
+      {
+       "p": "も"
+      },
+      {
+       "w": "好[す]",
+       "tail": "きです"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I like cats too.",
+      "fr": "J'aime aussi les chats."
+     }
+    },
+    {
+     "pieces": [
+      {
+       "w": "明日[あした]"
+      },
+      {
+       "p": "も"
+      },
+      {
+       "w": "雨[あめ]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It'll rain tomorrow too.",
+      "fr": "Demain aussi, il pleuvra."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'm going too.",
+      "fr": "J'y vais aussi."
+     },
+     "options": [
+      {
+       "ja": "も",
+       "ro": "mo"
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "That says “I'm the one going”. To add “too”, use も.",
+        "fr": "Ça dit « c'est moi qui y vais ». Pour ajouter « aussi », prenez も."
+       }
+      },
+      {
+       "ja": "を",
+       "ro": "o",
+       "why": {
+        "en": "With を, you'd be what someone acts on.",
+        "fr": "Avec を, ce serait vous qui subiriez l'action."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: も adds “too”.",
+      "fr": "Oui : も ajoute « aussi »."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "明日[あした]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "雨[あめ]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "It'll rain tomorrow too.",
+      "fr": "Demain aussi, il pleuvra."
+     },
+     "options": [
+      {
+       "ja": "も",
+       "ro": "mo"
+      },
+      {
+       "ja": "の",
+       "ro": "no",
+       "why": {
+        "en": "That says “it's tomorrow's rain”.",
+        "fr": "Ça dit « c'est la pluie de demain »."
+       }
+      },
+      {
+       "ja": "を",
+       "ro": "o",
+       "why": {
+        "en": "を needs an action to hook onto.",
+        "fr": "を a besoin d'une action à laquelle s'accrocher."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: tomorrow too, like today.",
+      "fr": "Oui : demain aussi, comme aujourd'hui."
+     }
+    },
+    {
+     "type": "meaning",
+     "pieces": [
+      {
+       "w": "犬[いぬ]"
+      },
+      {
+       "p": "も"
+      },
+      {
+       "w": "好[す]",
+       "tail": "きです"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "options": [
+      {
+       "en": "I like dogs too.",
+       "fr": "J'aime aussi les chiens."
+      },
+      {
+       "en": "I like dogs.",
+       "fr": "J'aime les chiens.",
+       "why": {
+        "en": "That would be 犬が好きです. も adds “too”.",
+        "fr": "Ça, ce serait 犬が好きです. も ajoute « aussi »."
+       }
+      },
+      {
+       "en": "Dogs like me too.",
+       "fr": "Les chiens m'aiment aussi.",
+       "why": {
+        "en": "も only adds “too”. You're still the one who likes dogs.",
+        "fr": "も ajoute seulement « aussi ». C'est toujours vous qui aimez les chiens."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: も adds “too”: dogs as well.",
+      "fr": "Oui : も ajoute « aussi » : les chiens aussi."
+     }
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "id": "wa-ga",
+   "after": "ga",
+   "particles": [
+    "wa",
+    "ga"
+   ],
+   "sub": {
+    "en": "Same words, one small change.",
+    "fr": "Les mêmes mots, un seul petit changement."
+   },
+   "cards": [
+    {
+     "particle": "wa",
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "は"
+      },
+      {
+       "w": "本[ほん]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "This is a book.",
+      "fr": "C'est un livre."
+     },
+     "caption": {
+      "en": "Spotlight: telling you about this.",
+      "fr": "Projecteur : on vous parle de ceci."
+     }
+    },
+    {
+     "particle": "ga",
+     "pieces": [
+      {
+       "w": "これ"
+      },
+      {
+       "p": "が"
+      },
+      {
+       "w": "本[ほん]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "This one is the book.",
+      "fr": "C'est celui-ci, le livre."
+     },
+     "caption": {
+      "en": "Pointing: picking this one out.",
+      "fr": "Flèche : on désigne celui-ci."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Asking or answering who, which or what? Use が.",
+    "fr": "Vous demandez ou répondez qui, lequel ou quoi ? Prenez が."
+   },
+   "checks": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "だれ"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "来[き]",
+       "tail": "ました"
+      },
+      {
+       "p": "か"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "Who came?",
+      "fr": "Qui est venu ?"
+     },
+     "options": [
+      {
+       "ja": "は",
+       "ro": "wa",
+       "why": {
+        "en": "Question words like だれ (who) take が.",
+        "fr": "Les mots interrogatifs comme だれ (qui) prennent が."
+       }
+      },
+      {
+       "ja": "が",
+       "ro": "ga"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Right: asking who? takes が.",
+      "fr": "Oui : pour demander qui, on prend が."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "私[わたし]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "田中[たなか]",
+       "tail": "です"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "Meeting someone: I'm Tanaka.",
+      "fr": "En se présentant : je suis Tanaka."
+     },
+     "options": [
+      {
+       "ja": "は",
+       "ro": "wa"
+      },
+      {
+       "ja": "が",
+       "ro": "ga",
+       "why": {
+        "en": "That answers “Which of you is Tanaka?” To introduce yourself, use は.",
+        "fr": "Ça répond à « Lequel d'entre vous est Tanaka ? ». Pour vous présenter, prenez は."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: you're telling them about you, so は.",
+      "fr": "Oui : vous parlez de vous, donc は."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ni-de",
+   "after": "de",
+   "particles": [
+    "ni",
+    "de"
+   ],
+   "sub": {
+    "en": "Same place, different job.",
+    "fr": "Même lieu, rôle différent."
+   },
+   "cards": [
+    {
+     "particle": "ni",
+     "pieces": [
+      {
+       "w": "学校[がっこう]"
+      },
+      {
+       "p": "に"
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I go to school.",
+      "fr": "Je vais à l'école."
+     },
+     "caption": {
+      "en": "Pin: where you're going.",
+      "fr": "Épingle : là où l'on va."
+     }
+    },
+    {
+     "particle": "de",
+     "pieces": [
+      {
+       "w": "学校[がっこう]"
+      },
+      {
+       "p": "で"
+      },
+      {
+       "w": "勉強[べんきょう]",
+       "tail": "します"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I study at school.",
+      "fr": "J'étudie à l'école."
+     },
+     "caption": {
+      "en": "Stage: where it happens.",
+      "fr": "Scène : là où ça se passe."
+     }
+    }
+   ],
+   "rule": {
+    "en": "Going to a place? に. Doing something there? で.",
+    "fr": "Vous allez quelque part ? に. Vous y faites quelque chose ? で."
+   },
+   "checks": [
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "レストラン"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "食[た]",
+       "tail": "べます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I eat at a restaurant.",
+      "fr": "Je mange au restaurant."
+     },
+     "options": [
+      {
+       "ja": "に",
+       "ro": "ni",
+       "why": {
+        "en": "Eating is doing something there: で.",
+        "fr": "Manger, c'est faire quelque chose sur place : で."
+       }
+      },
+      {
+       "ja": "で",
+       "ro": "de"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "Right: the restaurant is where you eat.",
+      "fr": "Oui : le restaurant, c'est là où l'on mange."
+     }
+    },
+    {
+     "type": "gap",
+     "pieces": [
+      {
+       "w": "東京[とうきょう]"
+      },
+      {
+       "gap": true
+      },
+      {
+       "w": "行[い]",
+       "tail": "きます"
+      },
+      {
+       "x": "。"
+      }
+     ],
+     "meaning": {
+      "en": "I'm going to Tokyo.",
+      "fr": "Je vais à Tokyo."
+     },
+     "options": [
+      {
+       "ja": "に",
+       "ro": "ni"
+      },
+      {
+       "ja": "で",
+       "ro": "de",
+       "why": {
+        "en": "Going somewhere? Pin it with に.",
+        "fr": "Vous allez quelque part ? Épinglez-le avec に."
+       }
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "Right: Tokyo is where you're going.",
+      "fr": "Oui : Tokyo, c'est là où l'on va."
+     }
+    }
+   ]
+  }
+ ]
+}

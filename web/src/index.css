@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./assets/fonts/BricolageGrotesque-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./assets/fonts/BricolageGrotesque-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./assets/fonts/BricolageGrotesque-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Shippori Mincho";
+  src: url("./assets/fonts/ShipporiMincho-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Klee One";
+  src: url("./assets/fonts/KleeOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Klee One";
+  src: url("./assets/fonts/KleeOne-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Kaku Gothic New";
+  src: url("./assets/fonts/ZenKakuGothicNew-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Zen Kaku Gothic New";
+  src: url("./assets/fonts/ZenKakuGothicNew-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("./assets/fonts/DelaGothicOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Victorian Botanical & Art Nouveau Palette */
+  --washi-bg-light: #f4ecd8;
+  --washi-bg-dark: #161813;
+  --washi-surface-light: #fbf6ea;
+  --washi-surface-dark: #20231c;
+  --washi-elevated-light: #e5ebd9;
+  --washi-elevated-dark: #2a2e25;
+  --ink-primary-light: #34382b;
+  --ink-primary-dark: #efe7d3;
+  --ink-muted-light: #6a6d5a;
+  --ink-muted-dark: #a6a895;
+  --vermilion-light: #a63d2d;
+  --vermilion-dark: #d45d4a;
+  --indigo-light: #5c7699;
+  --indigo-dark: #85a2c7;
+  --matcha-light: #6c7f5e;
+  --matcha-dark: #8ea67e;
+  --gold-light: #e6ba53;
+  --gold-dark: #c99c3c;
+  --border-light: rgba(52, 56, 43, 0.18);
+  --border-dark: rgba(239, 231, 211, 0.16);
+
+  --bg: light-dark(var(--washi-bg-light), var(--washi-bg-dark));
+  --surface: light-dark(var(--washi-surface-light), var(--washi-surface-dark));
+  --elevated: light-dark(var(--washi-elevated-light), var(--washi-elevated-dark));
+  --ink: light-dark(var(--ink-primary-light), var(--ink-primary-dark));
+  --muted: light-dark(var(--ink-muted-light), var(--ink-muted-dark));
+  --vermilion: light-dark(var(--vermilion-light), var(--vermilion-dark));
+  --indigo: light-dark(var(--indigo-light), var(--indigo-dark));
+  --matcha: light-dark(var(--matcha-light), var(--matcha-dark));
+  --gold: light-dark(var(--gold-light), var(--gold-dark));
+  --hairline: light-dark(var(--border-light), var(--border-dark));
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "Zen Kaku Gothic New", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100%;
+}
+
+.font-display {
+  font-family: "IM Fell English", "Shippori Mincho", Georgia, serif;
+  letter-spacing: -0.01em;
+}
+.font-mincho {
+  font-family: "Shippori Mincho", serif;
+}
+.font-klee {
+  font-family: "Klee One", serif;
+}
+.font-dela {
+  font-family: "Dela Gothic One", sans-serif;
+}
+
+/* Woven linen gingham + antique parchment grain */
+.washi-grain {
+  background-image:
+    linear-gradient(to right, rgba(108, 127, 94, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(108, 127, 94, 0.045) 1px, transparent 1px),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  background-size: 16px 16px, 16px 16px, 200px 200px;
+}
+
+/* Victorian double-bordered card frame */
+.victorian-frame {
+  box-shadow:
+    inset 0 0 0 3px var(--surface),
+    inset 0 0 0 4px var(--hairline),
+    0 6px 20px rgba(52, 56, 43, 0.06);
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(22, 24, 19, 0.62);
+  backdrop-filter: blur(6px);
+}

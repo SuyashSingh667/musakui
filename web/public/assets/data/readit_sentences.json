@@ -1,0 +1,11770 @@
+{
+ "version": 1,
+ "particles": {
+  "wa": {
+   "p": "は",
+   "gloss": {
+    "en": "topic",
+    "fr": "thème"
+   }
+  },
+  "ga": {
+   "p": "が",
+   "gloss": {
+    "en": "who, what",
+    "fr": "qui, quoi"
+   }
+  },
+  "wo": {
+   "p": "を",
+   "gloss": {
+    "en": "what you act on",
+    "fr": "ce sur quoi on agit"
+   }
+  },
+  "ni": {
+   "p": "に",
+   "gloss": {
+    "en": "to, at",
+    "fr": "à, vers"
+   }
+  },
+  "de": {
+   "p": "で",
+   "gloss": {
+    "en": "at, by",
+    "fr": "à, en"
+   }
+  },
+  "he": {
+   "p": "へ",
+   "gloss": {
+    "en": "towards",
+    "fr": "vers"
+   }
+  },
+  "to": {
+   "p": "と",
+   "gloss": {
+    "en": "and, with",
+    "fr": "et, avec"
+   }
+  },
+  "mo": {
+   "p": "も",
+   "gloss": {
+    "en": "too",
+    "fr": "aussi"
+   }
+  },
+  "no": {
+   "p": "の",
+   "gloss": {
+    "en": "’s, of",
+    "fr": "de"
+   }
+  },
+  "ka": {
+   "p": "か",
+   "gloss": {
+    "en": "question",
+    "fr": "question"
+   }
+  }
+ },
+ "endings": [
+  {
+   "family": "verb",
+   "end": "ます",
+   "stop": "masu",
+   "when": "now",
+   "yes": true,
+   "job": {
+    "en": "does, will",
+    "fr": "fait, va faire"
+   }
+  },
+  {
+   "family": "verb",
+   "end": "ません",
+   "stop": "masen",
+   "when": "now",
+   "yes": false,
+   "job": {
+    "en": "doesn’t, won’t",
+    "fr": "ne fait pas, ne va pas faire"
+   }
+  },
+  {
+   "family": "verb",
+   "end": "ました",
+   "stop": "mashita",
+   "when": "before",
+   "yes": true,
+   "job": {
+    "en": "did",
+    "fr": "a fait"
+   }
+  },
+  {
+   "family": "verb",
+   "end": "ませんでした",
+   "stop": "masendeshita",
+   "when": "before",
+   "yes": false,
+   "job": {
+    "en": "didn’t",
+    "fr": "n’a pas fait"
+   }
+  },
+  {
+   "family": "thing",
+   "end": "です",
+   "stop": "desu",
+   "when": "now",
+   "yes": true,
+   "job": {
+    "en": "is",
+    "fr": "est"
+   }
+  },
+  {
+   "family": "thing",
+   "end": "じゃないです",
+   "stop": "things",
+   "when": "now",
+   "yes": false,
+   "job": {
+    "en": "isn’t",
+    "fr": "n’est pas"
+   }
+  },
+  {
+   "family": "thing",
+   "end": "でした",
+   "stop": "things",
+   "when": "before",
+   "yes": true,
+   "job": {
+    "en": "was",
+    "fr": "était"
+   }
+  },
+  {
+   "family": "thing",
+   "end": "じゃなかったです",
+   "stop": "things",
+   "when": "before",
+   "yes": false,
+   "job": {
+    "en": "wasn’t",
+    "fr": "n’était pas"
+   }
+  },
+  {
+   "family": "na",
+   "end": "です",
+   "stop": "desu",
+   "when": "now",
+   "yes": true,
+   "job": {
+    "en": "is",
+    "fr": "est"
+   }
+  },
+  {
+   "family": "na",
+   "end": "じゃないです",
+   "stop": "na-words",
+   "when": "now",
+   "yes": false,
+   "job": {
+    "en": "isn’t",
+    "fr": "n’est pas"
+   }
+  },
+  {
+   "family": "na",
+   "end": "でした",
+   "stop": "na-words",
+   "when": "before",
+   "yes": true,
+   "job": {
+    "en": "was",
+    "fr": "était"
+   }
+  },
+  {
+   "family": "na",
+   "end": "じゃなかったです",
+   "stop": "na-words",
+   "when": "before",
+   "yes": false,
+   "job": {
+    "en": "wasn’t",
+    "fr": "n’était pas"
+   }
+  },
+  {
+   "family": "i",
+   "end": "い",
+   "stop": "i-words",
+   "when": "now",
+   "yes": true,
+   "job": {
+    "en": "is",
+    "fr": "est"
+   }
+  },
+  {
+   "family": "i",
+   "end": "くない",
+   "stop": "i-words",
+   "when": "now",
+   "yes": false,
+   "job": {
+    "en": "isn’t",
+    "fr": "n’est pas"
+   }
+  },
+  {
+   "family": "i",
+   "end": "かった",
+   "stop": "i-words",
+   "when": "before",
+   "yes": true,
+   "job": {
+    "en": "was",
+    "fr": "était"
+   }
+  },
+  {
+   "family": "i",
+   "end": "くなかった",
+   "stop": "i-words",
+   "when": "before",
+   "yes": false,
+   "job": {
+    "en": "wasn’t",
+    "fr": "n’était pas"
+   }
+  }
+ ],
+ "stops": [
+  {
+   "id": "n5-1",
+   "level": "N5",
+   "number": 1,
+   "from": 1,
+   "after": 4,
+   "kanji": [
+    "日",
+    "一",
+    "国",
+    "人",
+    "年",
+    "大",
+    "十",
+    "二",
+    "本",
+    "中",
+    "長",
+    "出"
+   ],
+   "sentences": [
+    "n5-1-1",
+    "n5-1-2",
+    "n5-1-3",
+    "n5-1-4",
+    "n5-1-5",
+    "n5-1-6"
+   ]
+  },
+  {
+   "id": "n5-2",
+   "level": "N5",
+   "number": 2,
+   "from": 5,
+   "after": 8,
+   "kanji": [
+    "三",
+    "時",
+    "行",
+    "見",
+    "月",
+    "分",
+    "後",
+    "前",
+    "生",
+    "五",
+    "間",
+    "上"
+   ],
+   "sentences": [
+    "n5-2-1",
+    "n5-2-2",
+    "n5-2-3",
+    "n5-2-4",
+    "n5-2-5",
+    "n5-2-6"
+   ]
+  },
+  {
+   "id": "n5-3",
+   "level": "N5",
+   "number": 3,
+   "from": 9,
+   "after": 12,
+   "kanji": [
+    "東",
+    "四",
+    "今",
+    "金",
+    "九",
+    "入",
+    "学",
+    "高",
+    "円",
+    "子",
+    "外",
+    "八"
+   ],
+   "sentences": [
+    "n5-3-1",
+    "n5-3-2",
+    "n5-3-3",
+    "n5-3-4",
+    "n5-3-5",
+    "n5-3-6"
+   ]
+  },
+  {
+   "id": "n5-4",
+   "level": "N5",
+   "number": 4,
+   "from": 13,
+   "after": 16,
+   "kanji": [
+    "六",
+    "下",
+    "来",
+    "気",
+    "小",
+    "七",
+    "山",
+    "話",
+    "女",
+    "北",
+    "午",
+    "百"
+   ],
+   "sentences": [
+    "n5-4-1",
+    "n5-4-2",
+    "n5-4-3",
+    "n5-4-4",
+    "n5-4-5",
+    "n5-4-6"
+   ]
+  },
+  {
+   "id": "n5-5",
+   "level": "N5",
+   "number": 5,
+   "from": 17,
+   "after": 20,
+   "kanji": [
+    "書",
+    "先",
+    "名",
+    "川",
+    "千",
+    "水",
+    "半",
+    "男",
+    "西",
+    "電",
+    "校",
+    "語"
+   ],
+   "sentences": [
+    "n5-5-1",
+    "n5-5-2",
+    "n5-5-3",
+    "n5-5-4",
+    "n5-5-5",
+    "n5-5-6"
+   ]
+  },
+  {
+   "id": "n5-6",
+   "level": "N5",
+   "number": 6,
+   "from": 21,
+   "after": 24,
+   "kanji": [
+    "土",
+    "木",
+    "聞",
+    "食",
+    "車",
+    "何",
+    "南",
+    "万",
+    "毎",
+    "白",
+    "天",
+    "母"
+   ],
+   "sentences": [
+    "n5-6-1",
+    "n5-6-2",
+    "n5-6-3",
+    "n5-6-4",
+    "n5-6-5",
+    "n5-6-6"
+   ]
+  },
+  {
+   "id": "n5-7",
+   "level": "N5",
+   "number": 7,
+   "from": 25,
+   "after": 27,
+   "kanji": [
+    "火",
+    "右",
+    "読",
+    "友",
+    "左",
+    "休",
+    "父",
+    "雨"
+   ],
+   "sentences": [
+    "n5-7-1",
+    "n5-7-2",
+    "n5-7-3",
+    "n5-7-4",
+    "n5-7-5",
+    "n5-7-6"
+   ]
+  },
+  {
+   "id": "n4-1",
+   "level": "N4",
+   "number": 1,
+   "from": 1,
+   "after": 4,
+   "kanji": [
+    "会",
+    "同",
+    "事",
+    "自",
+    "社",
+    "民",
+    "発",
+    "者",
+    "地",
+    "合",
+    "市",
+    "業"
+   ],
+   "sentences": [
+    "n4-1-1",
+    "n4-1-2",
+    "n4-1-3",
+    "n4-1-4",
+    "n4-1-5",
+    "n4-1-6"
+   ]
+  },
+  {
+   "id": "n4-2",
+   "level": "N4",
+   "number": 2,
+   "from": 5,
+   "after": 8,
+   "kanji": [
+    "方",
+    "回",
+    "新",
+    "場",
+    "員",
+    "立",
+    "開",
+    "手",
+    "力",
+    "問",
+    "代",
+    "明"
+   ],
+   "sentences": [
+    "n4-2-1",
+    "n4-2-2",
+    "n4-2-3",
+    "n4-2-4",
+    "n4-2-5",
+    "n4-2-6"
+   ]
+  },
+  {
+   "id": "n4-3",
+   "level": "N4",
+   "number": 3,
+   "from": 9,
+   "after": 12,
+   "kanji": [
+    "動",
+    "京",
+    "目",
+    "通",
+    "言",
+    "理",
+    "体",
+    "田",
+    "主",
+    "題",
+    "首",
+    "意"
+   ],
+   "sentences": [
+    "n4-3-1",
+    "n4-3-2",
+    "n4-3-3",
+    "n4-3-4",
+    "n4-3-5",
+    "n4-3-6"
+   ]
+  },
+  {
+   "id": "n4-4",
+   "level": "N4",
+   "number": 4,
+   "from": 13,
+   "after": 16,
+   "kanji": [
+    "不",
+    "作",
+    "用",
+    "度",
+    "強",
+    "公",
+    "持",
+    "野",
+    "都",
+    "以",
+    "思",
+    "家"
+   ],
+   "sentences": [
+    "n4-4-1",
+    "n4-4-2",
+    "n4-4-3",
+    "n4-4-4",
+    "n4-4-5",
+    "n4-4-6"
+   ]
+  },
+  {
+   "id": "n4-5",
+   "level": "N4",
+   "number": 5,
+   "from": 17,
+   "after": 20,
+   "kanji": [
+    "世",
+    "区",
+    "多",
+    "県",
+    "進",
+    "正",
+    "安",
+    "院",
+    "心",
+    "界",
+    "産",
+    "教"
+   ],
+   "sentences": [
+    "n4-5-1",
+    "n4-5-2",
+    "n4-5-3",
+    "n4-5-4",
+    "n4-5-5",
+    "n4-5-6"
+   ]
+  },
+  {
+   "id": "n4-6",
+   "level": "N4",
+   "number": 6,
+   "from": 21,
+   "after": 24,
+   "kanji": [
+    "文",
+    "元",
+    "重",
+    "近",
+    "考",
+    "画",
+    "海",
+    "売",
+    "知",
+    "道",
+    "集",
+    "別"
+   ],
+   "sentences": [
+    "n4-6-1",
+    "n4-6-2",
+    "n4-6-3",
+    "n4-6-4",
+    "n4-6-5",
+    "n4-6-6"
+   ]
+  },
+  {
+   "id": "n4-7",
+   "level": "N4",
+   "number": 7,
+   "from": 25,
+   "after": 28,
+   "kanji": [
+    "物",
+    "引",
+    "使",
+    "所",
+    "品",
+    "計",
+    "死",
+    "特",
+    "私",
+    "始",
+    "朝",
+    "村"
+   ],
+   "sentences": [
+    "n4-7-1",
+    "n4-7-2",
+    "n4-7-3",
+    "n4-7-4",
+    "n4-7-5",
+    "n4-7-6"
+   ]
+  },
+  {
+   "id": "n4-8",
+   "level": "N4",
+   "number": 8,
+   "from": 29,
+   "after": 32,
+   "kanji": [
+    "運",
+    "終",
+    "台",
+    "広",
+    "住",
+    "真",
+    "有",
+    "口",
+    "少",
+    "町",
+    "料",
+    "工"
+   ],
+   "sentences": [
+    "n4-8-1",
+    "n4-8-2",
+    "n4-8-3",
+    "n4-8-4",
+    "n4-8-5",
+    "n4-8-6"
+   ]
+  },
+  {
+   "id": "n4-9",
+   "level": "N4",
+   "number": 9,
+   "from": 33,
+   "after": 36,
+   "kanji": [
+    "建",
+    "空",
+    "急",
+    "止",
+    "送",
+    "切",
+    "説",
+    "転",
+    "研",
+    "足",
+    "究",
+    "楽"
+   ],
+   "sentences": [
+    "n4-9-1",
+    "n4-9-2",
+    "n4-9-3",
+    "n4-9-4",
+    "n4-9-5",
+    "n4-9-6"
+   ]
+  },
+  {
+   "id": "n4-10",
+   "level": "N4",
+   "number": 10,
+   "from": 37,
+   "after": 40,
+   "kanji": [
+    "起",
+    "着",
+    "乗",
+    "店",
+    "病",
+    "声",
+    "質",
+    "待",
+    "試",
+    "族",
+    "銀",
+    "早"
+   ],
+   "sentences": [
+    "n4-10-1",
+    "n4-10-2",
+    "n4-10-3",
+    "n4-10-4",
+    "n4-10-5",
+    "n4-10-6"
+   ]
+  },
+  {
+   "id": "n4-11",
+   "level": "N4",
+   "number": 11,
+   "from": 41,
+   "after": 44,
+   "kanji": [
+    "映",
+    "親",
+    "験",
+    "働",
+    "好",
+    "英",
+    "頭",
+    "低",
+    "医",
+    "仕",
+    "去",
+    "味"
+   ],
+   "sentences": [
+    "n4-11-1",
+    "n4-11-2",
+    "n4-11-3",
+    "n4-11-4",
+    "n4-11-5",
+    "n4-11-6"
+   ]
+  },
+  {
+   "id": "n4-12",
+   "level": "N4",
+   "number": 12,
+   "from": 45,
+   "after": 48,
+   "kanji": [
+    "門",
+    "写",
+    "字",
+    "答",
+    "夜",
+    "音",
+    "注",
+    "帰",
+    "古",
+    "歌",
+    "買",
+    "光"
+   ],
+   "sentences": [
+    "n4-12-1",
+    "n4-12-2",
+    "n4-12-3",
+    "n4-12-4",
+    "n4-12-5",
+    "n4-12-6"
+   ]
+  },
+  {
+   "id": "n4-13",
+   "level": "N4",
+   "number": 13,
+   "from": 49,
+   "after": 52,
+   "kanji": [
+    "悪",
+    "図",
+    "週",
+    "室",
+    "太",
+    "歩",
+    "風",
+    "紙",
+    "黒",
+    "花",
+    "春",
+    "赤"
+   ],
+   "sentences": [
+    "n4-13-1",
+    "n4-13-2",
+    "n4-13-3",
+    "n4-13-4",
+    "n4-13-5",
+    "n4-13-6"
+   ]
+  },
+  {
+   "id": "n4-14",
+   "level": "N4",
+   "number": 14,
+   "from": 53,
+   "after": 56,
+   "kanji": [
+    "青",
+    "森",
+    "館",
+    "屋",
+    "色",
+    "走",
+    "秋",
+    "林",
+    "夏",
+    "顔",
+    "短",
+    "薬"
+   ],
+   "sentences": [
+    "n4-14-1",
+    "n4-14-2",
+    "n4-14-3",
+    "n4-14-4",
+    "n4-14-5",
+    "n4-14-6"
+   ]
+  },
+  {
+   "id": "n4-15",
+   "level": "N4",
+   "number": 15,
+   "from": 57,
+   "after": 60,
+   "kanji": [
+    "習",
+    "駅",
+    "便",
+    "洋",
+    "旅",
+    "軽",
+    "池",
+    "服",
+    "遠",
+    "夕",
+    "借",
+    "曜"
+   ],
+   "sentences": [
+    "n4-15-1",
+    "n4-15-2",
+    "n4-15-3",
+    "n4-15-4",
+    "n4-15-5",
+    "n4-15-6"
+   ]
+  },
+  {
+   "id": "n4-16",
+   "level": "N4",
+   "number": 16,
+   "from": 61,
+   "after": 64,
+   "kanji": [
+    "弱",
+    "飲",
+    "肉",
+    "貸",
+    "堂",
+    "暗",
+    "鳥",
+    "飯",
+    "勉",
+    "冬",
+    "昼",
+    "茶"
+   ],
+   "sentences": [
+    "n4-16-1",
+    "n4-16-2",
+    "n4-16-3",
+    "n4-16-4",
+    "n4-16-5",
+    "n4-16-6"
+   ]
+  },
+  {
+   "id": "n4-17",
+   "level": "N4",
+   "number": 17,
+   "from": 65,
+   "after": 68,
+   "kanji": [
+    "弟",
+    "洗",
+    "牛",
+    "魚",
+    "兄",
+    "犬",
+    "菜",
+    "暑",
+    "妹",
+    "寒",
+    "姉",
+    "漢"
+   ],
+   "sentences": [
+    "n4-17-1",
+    "n4-17-2",
+    "n4-17-3",
+    "n4-17-4",
+    "n4-17-5",
+    "n4-17-6"
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "id": "n5-1-1",
+   "text": "これは日本の本です。",
+   "pieces": [
+    {
+     "w": "これ",
+     "gloss": {
+      "en": "this",
+      "fr": "ceci"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "日本[にほん]",
+     "gloss": {
+      "en": "Japan",
+      "fr": "le Japon"
+     }
+    },
+    {
+     "p": "の"
+    },
+    {
+     "w": "本[ほん]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "book",
+      "fr": "livre"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This is a Japanese book.",
+    "fr": "C’est un livre japonais."
+   },
+   "kanji": [
+    "日",
+    "本"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "no"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "これは日本の本です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "これは日本の本じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "これは日本の本でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "これは日本の本じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-1-2",
+   "text": "日本は大きい国です。",
+   "pieces": [
+    {
+     "w": "日本[にほん]",
+     "gloss": {
+      "en": "Japan",
+      "fr": "le Japon"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "大[おお]きい",
+     "gloss": {
+      "en": "big",
+      "fr": "grand"
+     }
+    },
+    {
+     "w": "国[くに]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "country",
+      "fr": "pays"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Japan is a big country.",
+    "fr": "Le Japon est un grand pays."
+   },
+   "kanji": [
+    "日",
+    "本",
+    "大",
+    "国"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "日本は大きい国です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "日本は大きい国じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "日本は大きい国でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "日本は大きい国じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-1-3",
+   "text": "あの人は日本人ですか。",
+   "pieces": [
+    {
+     "w": "あの",
+     "gloss": {
+      "en": "that",
+      "fr": "ce, cette… là-bas"
+     }
+    },
+    {
+     "w": "人[ひと]",
+     "gloss": {
+      "en": "person",
+      "fr": "personne"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "日本人[にほんじん]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "a Japanese",
+      "fr": "Japonais"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Is that person Japanese?",
+    "fr": "Cette personne est japonaise ?"
+   },
+   "kanji": [
+    "人",
+    "日",
+    "本"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ka"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "あの人は日本人ですか。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "あの人は日本人じゃないですか。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "あの人は日本人でしたか。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "あの人は日本人じゃなかったですか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-1-4",
+   "text": "人が二人います。",
+   "pieces": [
+    {
+     "w": "人[ひと]",
+     "gloss": {
+      "en": "person",
+      "fr": "personne"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "二人[ふたり]",
+     "gloss": {
+      "en": "two people",
+      "fr": "deux personnes"
+     },
+     "special": true
+    },
+    {
+     "w": "い",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "be (alive)",
+      "fr": "être (vivant)"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "There are two people.",
+    "fr": "Il y a deux personnes."
+   },
+   "kanji": [
+    "人",
+    "二"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "人が二人います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "人が二人いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "人が二人いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "人が二人いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-1-5",
+   "text": "日本を出ました。",
+   "pieces": [
+    {
+     "w": "日本[にほん]",
+     "gloss": {
+      "en": "Japan",
+      "fr": "le Japon"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "出[で]",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "leave",
+      "fr": "partir, quitter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I left Japan.",
+    "fr": "J’ai quitté le Japon."
+   },
+   "kanji": [
+    "日",
+    "本",
+    "出"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "日本を出ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "日本を出ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "日本を出ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "日本を出ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-1-6",
+   "text": "この本は長いです。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "本[ほん]",
+     "gloss": {
+      "en": "book",
+      "fr": "livre"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "長[なが]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "long",
+      "fr": "long"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This book is long.",
+    "fr": "Ce livre est long."
+   },
+   "kanji": [
+    "本",
+    "長"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "この本は長いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "この本は長くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "この本は長かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "この本は長くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-2-1",
+   "text": "今、三時です。",
+   "pieces": [
+    {
+     "w": "今[いま]",
+     "gloss": {
+      "en": "now",
+      "fr": "maintenant"
+     }
+    },
+    {
+     "x": "、"
+    },
+    {
+     "w": "三時[さんじ]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "three o’clock",
+      "fr": "trois heures"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "It’s three o’clock now.",
+    "fr": "Il est trois heures."
+   },
+   "kanji": [
+    "今",
+    "三",
+    "時"
+   ],
+   "needs": {
+    "particles": [],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "今、三時です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "今、三時じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "今、三時でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "今、三時じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-2-2",
+   "text": "日本に行きます。",
+   "pieces": [
+    {
+     "w": "日本[にほん]",
+     "gloss": {
+      "en": "Japan",
+      "fr": "le Japon"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "go",
+      "fr": "aller"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I’m going to Japan.",
+    "fr": "Je vais au Japon."
+   },
+   "kanji": [
+    "日",
+    "本",
+    "行"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "日本に行きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "日本に行きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "日本に行きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "日本に行きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-2-3",
+   "text": "月を見ました。",
+   "pieces": [
+    {
+     "w": "月[つき]",
+     "gloss": {
+      "en": "moon",
+      "fr": "lune"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "見[み]",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "see, watch",
+      "fr": "voir, regarder"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I looked at the moon.",
+    "fr": "J’ai regardé la lune."
+   },
+   "kanji": [
+    "月",
+    "見"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "月を見ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "月を見ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "月を見ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "月を見ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-2-4",
+   "text": "五分後に出ます。",
+   "pieces": [
+    {
+     "w": "五分後[ごふんご]",
+     "gloss": {
+      "en": "five minutes later",
+      "fr": "cinq minutes plus tard"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "出[で]",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "leave",
+      "fr": "partir, quitter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I’m leaving in five minutes.",
+    "fr": "Je pars dans cinq minutes."
+   },
+   "kanji": [
+    "五",
+    "分",
+    "後",
+    "出"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "五分後に出ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "五分後に出ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "五分後に出ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "五分後に出ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-2-5",
+   "text": "テレビを一時間見ました。",
+   "pieces": [
+    {
+     "w": "テレビ",
+     "gloss": {
+      "en": "TV",
+      "fr": "télé"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "一時間[いちじかん]",
+     "gloss": {
+      "en": "one hour",
+      "fr": "une heure"
+     }
+    },
+    {
+     "w": "見[み]",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "see, watch",
+      "fr": "voir, regarder"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I watched TV for an hour.",
+    "fr": "J’ai regardé la télé pendant une heure."
+   },
+   "kanji": [
+    "一",
+    "時",
+    "間",
+    "見"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "テレビを一時間見ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "テレビを一時間見ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "テレビを一時間見ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "テレビを一時間見ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-2-6",
+   "text": "先月、日本に行きました。",
+   "pieces": [
+    {
+     "w": "先月[せんげつ]",
+     "gloss": {
+      "en": "last month",
+      "fr": "le mois dernier"
+     }
+    },
+    {
+     "x": "、"
+    },
+    {
+     "w": "日本[にほん]",
+     "gloss": {
+      "en": "Japan",
+      "fr": "le Japon"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "go",
+      "fr": "aller"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I went to Japan last month.",
+    "fr": "Je suis allé au Japon le mois dernier."
+   },
+   "kanji": [
+    "先",
+    "月",
+    "日",
+    "本",
+    "行"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "先月、日本に行きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "先月、日本に行きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "先月、日本に行きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "先月、日本に行きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-3-1",
+   "text": "今日は金曜日です。",
+   "pieces": [
+    {
+     "w": "今日[きょう]",
+     "gloss": {
+      "en": "today",
+      "fr": "aujourd’hui"
+     },
+     "special": true
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "金曜日[きんようび]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "Friday",
+      "fr": "vendredi"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Today is Friday.",
+    "fr": "Aujourd’hui, c’est vendredi."
+   },
+   "kanji": [
+    "今",
+    "日",
+    "金",
+    "曜"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "今日は金曜日です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "今日は金曜日じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "今日は金曜日でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "今日は金曜日じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-3-2",
+   "text": "東京は大きいです。",
+   "pieces": [
+    {
+     "w": "東京[とうきょう]",
+     "gloss": {
+      "en": "Tokyo",
+      "fr": "Tokyo"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "大[おお]き",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "big",
+      "fr": "grand"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Tokyo is big.",
+    "fr": "Tokyo est grand."
+   },
+   "kanji": [
+    "東",
+    "京",
+    "大"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "東京は大きいです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "東京は大きくないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "東京は大きかったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "東京は大きくなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-3-3",
+   "text": "大学に入りました。",
+   "pieces": [
+    {
+     "w": "大学[だいがく]",
+     "gloss": {
+      "en": "university",
+      "fr": "université"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "入[はい]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "go in",
+      "fr": "entrer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I got into university.",
+    "fr": "Je suis entré à l’université."
+   },
+   "kanji": [
+    "大",
+    "学",
+    "入"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "大学に入ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "大学に入りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "大学に入りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "大学に入りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-3-4",
+   "text": "この本は九百円です。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "本[ほん]",
+     "gloss": {
+      "en": "book",
+      "fr": "livre"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "九百円[きゅうひゃくえん]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "900 yen",
+      "fr": "900 yens"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This book is 900 yen.",
+    "fr": "Ce livre coûte 900 yens."
+   },
+   "kanji": [
+    "本",
+    "九",
+    "百",
+    "円"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "この本は九百円です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "この本は九百円じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "この本は九百円でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "この本は九百円じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-3-5",
+   "text": "子供が外にいます。",
+   "pieces": [
+    {
+     "w": "子供[こども]",
+     "gloss": {
+      "en": "children",
+      "fr": "enfants"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "外[そと]",
+     "gloss": {
+      "en": "outside",
+      "fr": "dehors"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "い",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "be (alive)",
+      "fr": "être (vivant)"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The children are outside.",
+    "fr": "Les enfants sont dehors."
+   },
+   "kanji": [
+    "子",
+    "供",
+    "外"
+   ],
+   "needs": {
+    "particles": [
+     "ga",
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "子供が外にいます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "子供が外にいません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "子供が外にいました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "子供が外にいませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-3-6",
+   "text": "お金がありません。",
+   "pieces": [
+    {
+     "w": "お金[かね]",
+     "gloss": {
+      "en": "money",
+      "fr": "argent"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "あり",
+     "end": "ません",
+     "family": "verb",
+     "gloss": {
+      "en": "be, have",
+      "fr": "être, avoir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I don’t have any money.",
+    "fr": "Je n’ai pas d’argent."
+   },
+   "kanji": [
+    "金"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "masen"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 1,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "お金があります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "お金がありません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "お金がありました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "お金がありませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-4-1",
+   "text": "お元気ですか。",
+   "pieces": [
+    {
+     "w": "お元気[げんき]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "well",
+      "fr": "en forme"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "How are you?",
+    "fr": "Comment allez-vous ?"
+   },
+   "kanji": [
+    "元",
+    "気"
+   ],
+   "needs": {
+    "particles": [
+     "ka"
+    ],
+    "endings": [
+     "desu"
+    ]
+   }
+  },
+  {
+   "id": "n5-4-2",
+   "text": "午後に来ます。",
+   "pieces": [
+    {
+     "w": "午後[ごご]",
+     "gloss": {
+      "en": "afternoon",
+      "fr": "après-midi"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "来[き]",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "come",
+      "fr": "venir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I’ll come in the afternoon.",
+    "fr": "Je viendrai l’après-midi."
+   },
+   "kanji": [
+    "午",
+    "後",
+    "来"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "午後に来ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "午後に来ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "午後に来ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "午後に来ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-4-3",
+   "text": "女の人と話しました。",
+   "pieces": [
+    {
+     "w": "女[おんな]の人[ひと]",
+     "gloss": {
+      "en": "woman",
+      "fr": "femme"
+     }
+    },
+    {
+     "p": "と"
+    },
+    {
+     "w": "話[はな]",
+     "stem": "し",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "talk",
+      "fr": "parler"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I talked with a woman.",
+    "fr": "J’ai parlé avec une femme."
+   },
+   "kanji": [
+    "女",
+    "人",
+    "話"
+   ],
+   "needs": {
+    "particles": [
+     "to"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "女の人と話します。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "女の人と話しません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "女の人と話しました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "女の人と話しませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-4-4",
+   "text": "小さい犬がいます。",
+   "pieces": [
+    {
+     "w": "小[ちい]さい",
+     "gloss": {
+      "en": "small",
+      "fr": "petit"
+     }
+    },
+    {
+     "w": "犬[いぬ]",
+     "gloss": {
+      "en": "dog",
+      "fr": "chien"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "い",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "be (alive)",
+      "fr": "être (vivant)"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "There’s a little dog.",
+    "fr": "Il y a un petit chien."
+   },
+   "kanji": [
+    "小",
+    "犬"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "小さい犬がいます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "小さい犬がいません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "小さい犬がいました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "小さい犬がいませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-4-5",
+   "text": "六時に起きました。",
+   "pieces": [
+    {
+     "w": "六時[ろくじ]",
+     "gloss": {
+      "en": "six o’clock",
+      "fr": "six heures"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "起[お]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "get up",
+      "fr": "se lever"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I got up at six.",
+    "fr": "Je me suis levé à six heures."
+   },
+   "kanji": [
+    "六",
+    "時",
+    "起"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "六時に起きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "六時に起きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "六時に起きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "六時に起きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-4-6",
+   "text": "山へ行きました。",
+   "pieces": [
+    {
+     "w": "山[やま]",
+     "gloss": {
+      "en": "mountain",
+      "fr": "montagne"
+     }
+    },
+    {
+     "p": "へ"
+    },
+    {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "go",
+      "fr": "aller"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I went to the mountains.",
+    "fr": "Je suis allé à la montagne."
+   },
+   "kanji": [
+    "山",
+    "行"
+   ],
+   "needs": {
+    "particles": [
+     "he"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "山へ行きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "山へ行きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "山へ行きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "山へ行きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-5-1",
+   "text": "先生の名前は何ですか。",
+   "pieces": [
+    {
+     "w": "先生[せんせい]",
+     "gloss": {
+      "en": "teacher",
+      "fr": "professeur"
+     }
+    },
+    {
+     "p": "の"
+    },
+    {
+     "w": "名前[なまえ]",
+     "gloss": {
+      "en": "name",
+      "fr": "nom"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "何[なん]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "what",
+      "fr": "quoi"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "What’s the teacher’s name?",
+    "fr": "Comment s’appelle le professeur ?"
+   },
+   "kanji": [
+    "先",
+    "生",
+    "名",
+    "前",
+    "何"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "no",
+     "ka"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "先生の名前は何ですか。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "先生の名前は何じゃないですか。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "先生の名前は何でしたか。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "先生の名前は何じゃなかったですか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-5-2",
+   "text": "水を飲みます。",
+   "pieces": [
+    {
+     "w": "水[みず]",
+     "gloss": {
+      "en": "water",
+      "fr": "eau"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "飲[の]",
+     "stem": "み",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "drink",
+      "fr": "boire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I drink water.",
+    "fr": "Je bois de l’eau."
+   },
+   "kanji": [
+    "水",
+    "飲"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "水を飲みます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "水を飲みません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "水を飲みました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "水を飲みませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-5-3",
+   "text": "日本語を書きました。",
+   "pieces": [
+    {
+     "w": "日本語[にほんご]",
+     "gloss": {
+      "en": "Japanese (language)",
+      "fr": "japonais"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "書[か]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "write",
+      "fr": "écrire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I wrote in Japanese.",
+    "fr": "J’ai écrit en japonais."
+   },
+   "kanji": [
+    "日",
+    "本",
+    "語",
+    "書"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "日本語を書きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "日本語を書きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "日本語を書きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "日本語を書きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-5-4",
+   "text": "学校は川の西にあります。",
+   "pieces": [
+    {
+     "w": "学校[がっこう]",
+     "gloss": {
+      "en": "school",
+      "fr": "école"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "川[かわ]",
+     "gloss": {
+      "en": "river",
+      "fr": "rivière"
+     }
+    },
+    {
+     "p": "の"
+    },
+    {
+     "w": "西[にし]",
+     "gloss": {
+      "en": "west",
+      "fr": "ouest"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "あり",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "be, have",
+      "fr": "être, avoir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The school is west of the river.",
+    "fr": "L’école est à l’ouest de la rivière."
+   },
+   "kanji": [
+    "学",
+    "校",
+    "川",
+    "西"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "no",
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 6,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "学校は川の西にあります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "学校は川の西にありません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "学校は川の西にありました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "学校は川の西にありませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-5-5",
+   "text": "電話をしませんでした。",
+   "pieces": [
+    {
+     "w": "電話[でんわ]",
+     "gloss": {
+      "en": "phone call",
+      "fr": "appel"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "し",
+     "end": "ませんでした",
+     "family": "verb",
+     "gloss": {
+      "en": "do",
+      "fr": "faire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I didn’t call.",
+    "fr": "Je n’ai pas appelé."
+   },
+   "kanji": [
+    "電",
+    "話"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masendeshita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 3,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "電話をします。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "電話をしません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "電話をしました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "電話をしませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-5-6",
+   "text": "男の子が二人います。",
+   "pieces": [
+    {
+     "w": "男[おとこ]の子[こ]",
+     "gloss": {
+      "en": "boy",
+      "fr": "garçon"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "二人[ふたり]",
+     "gloss": {
+      "en": "two people",
+      "fr": "deux personnes"
+     },
+     "special": true
+    },
+    {
+     "w": "い",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "be (alive)",
+      "fr": "être (vivant)"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "There are two boys.",
+    "fr": "Il y a deux garçons."
+   },
+   "kanji": [
+    "男",
+    "子",
+    "二",
+    "人"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "男の子が二人います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "男の子が二人いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "男の子が二人いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "男の子が二人いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-6-1",
+   "text": "母は先生です。",
+   "pieces": [
+    {
+     "w": "母[はは]",
+     "gloss": {
+      "en": "my mother",
+      "fr": "ma mère"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "先生[せんせい]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "teacher",
+      "fr": "professeur"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "My mother is a teacher.",
+    "fr": "Ma mère est professeure."
+   },
+   "kanji": [
+    "母",
+    "先",
+    "生"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "母は先生です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "母は先生じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "母は先生でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "母は先生じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-6-2",
+   "text": "毎日、ご飯を食べます。",
+   "pieces": [
+    {
+     "w": "毎日[まいにち]",
+     "gloss": {
+      "en": "every day",
+      "fr": "tous les jours"
+     }
+    },
+    {
+     "x": "、"
+    },
+    {
+     "w": "ご飯[はん]",
+     "gloss": {
+      "en": "rice, meal",
+      "fr": "riz, repas"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "食[た]",
+     "stem": "べ",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "eat",
+      "fr": "manger"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I eat rice every day.",
+    "fr": "Je mange du riz tous les jours."
+   },
+   "kanji": [
+    "毎",
+    "日",
+    "飯",
+    "食"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "毎日、ご飯を食べます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "毎日、ご飯を食べません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "毎日、ご飯を食べました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "毎日、ご飯を食べませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-6-3",
+   "text": "車で来ました。",
+   "pieces": [
+    {
+     "w": "車[くるま]",
+     "gloss": {
+      "en": "car",
+      "fr": "voiture"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "来[き]",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "come",
+      "fr": "venir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I came by car.",
+    "fr": "Je suis venu en voiture."
+   },
+   "kanji": [
+    "車",
+    "来"
+   ],
+   "needs": {
+    "particles": [
+     "de"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "車で来ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "車で来ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "車で来ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "車で来ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-6-4",
+   "text": "ラジオを聞きます。",
+   "pieces": [
+    {
+     "w": "ラジオ",
+     "gloss": {
+      "en": "radio",
+      "fr": "radio"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "聞[き]",
+     "stem": "き",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "listen",
+      "fr": "écouter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I listen to the radio.",
+    "fr": "J’écoute la radio."
+   },
+   "kanji": [
+    "聞"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "ラジオを聞きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "ラジオを聞きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "ラジオを聞きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "ラジオを聞きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-6-5",
+   "text": "この車は白いです。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "車[くるま]",
+     "gloss": {
+      "en": "car",
+      "fr": "voiture"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "白[しろ]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "white",
+      "fr": "blanc"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This car is white.",
+    "fr": "Cette voiture est blanche."
+   },
+   "kanji": [
+    "車",
+    "白"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "この車は白いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "この車は白くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "この車は白かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "この車は白くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-6-6",
+   "text": "土曜日に母と話しました。",
+   "pieces": [
+    {
+     "w": "土曜日[どようび]",
+     "gloss": {
+      "en": "Saturday",
+      "fr": "samedi"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "母[はは]",
+     "gloss": {
+      "en": "my mother",
+      "fr": "ma mère"
+     }
+    },
+    {
+     "p": "と"
+    },
+    {
+     "w": "話[はな]",
+     "stem": "し",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "talk",
+      "fr": "parler"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I talked with my mother on Saturday.",
+    "fr": "J’ai parlé avec ma mère samedi."
+   },
+   "kanji": [
+    "土",
+    "曜",
+    "日",
+    "母",
+    "話"
+   ],
+   "needs": {
+    "particles": [
+     "ni",
+     "to"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "土曜日に母と話します。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "土曜日に母と話しません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "土曜日に母と話しました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "土曜日に母と話しませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-7-1",
+   "text": "雨が降りました。",
+   "pieces": [
+    {
+     "w": "雨[あめ]",
+     "gloss": {
+      "en": "rain",
+      "fr": "pluie"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "降[ふ]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "fall (rain)",
+      "fr": "tomber (pluie)"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "It rained.",
+    "fr": "Il a plu."
+   },
+   "kanji": [
+    "雨",
+    "降"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "雨が降ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "雨が降りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "雨が降りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "雨が降りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-7-2",
+   "text": "父は本を読みます。",
+   "pieces": [
+    {
+     "w": "父[ちち]",
+     "gloss": {
+      "en": "my father",
+      "fr": "mon père"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "本[ほん]",
+     "gloss": {
+      "en": "book",
+      "fr": "livre"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "読[よ]",
+     "stem": "み",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "read",
+      "fr": "lire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "My father reads books.",
+    "fr": "Mon père lit des livres."
+   },
+   "kanji": [
+    "父",
+    "本",
+    "読"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "父は本を読みます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "父は本を読みません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "父は本を読みました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "父は本を読みませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-7-3",
+   "text": "友だちと東京に行きました。",
+   "pieces": [
+    {
+     "w": "友[とも]だち",
+     "gloss": {
+      "en": "friend",
+      "fr": "ami"
+     }
+    },
+    {
+     "p": "と"
+    },
+    {
+     "w": "東京[とうきょう]",
+     "gloss": {
+      "en": "Tokyo",
+      "fr": "Tokyo"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "go",
+      "fr": "aller"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I went to Tokyo with a friend.",
+    "fr": "Je suis allé à Tokyo avec un ami."
+   },
+   "kanji": [
+    "友",
+    "東",
+    "京",
+    "行"
+   ],
+   "needs": {
+    "particles": [
+     "ni",
+     "to"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "友だちと東京に行きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "友だちと東京に行きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "友だちと東京に行きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "友だちと東京に行きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-7-4",
+   "text": "火曜日は休みです。",
+   "pieces": [
+    {
+     "w": "火曜日[かようび]",
+     "gloss": {
+      "en": "Tuesday",
+      "fr": "mardi"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "休[やす]み",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "day off",
+      "fr": "jour de repos"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Tuesday is my day off.",
+    "fr": "Le mardi, c’est mon jour de repos."
+   },
+   "kanji": [
+    "火",
+    "曜",
+    "日",
+    "休"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "火曜日は休みです。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "火曜日は休みじゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "火曜日は休みでした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "火曜日は休みじゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-7-5",
+   "text": "右に曲がります。",
+   "pieces": [
+    {
+     "w": "右[みぎ]",
+     "gloss": {
+      "en": "right",
+      "fr": "droite"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "曲[ま]",
+     "stem": "がり",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "turn",
+      "fr": "tourner"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I’ll turn right.",
+    "fr": "Je tourne à droite."
+   },
+   "kanji": [
+    "右",
+    "曲"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "右に曲がります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "右に曲がりません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "右に曲がりました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "右に曲がりませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n5-7-6",
+   "text": "今日は雨じゃないです。",
+   "pieces": [
+    {
+     "w": "今日[きょう]",
+     "gloss": {
+      "en": "today",
+      "fr": "aujourd’hui"
+     },
+     "special": true
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "雨[あめ]",
+     "end": "じゃないです",
+     "family": "thing",
+     "gloss": {
+      "en": "rain",
+      "fr": "pluie"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "It’s not raining today.",
+    "fr": "Il ne pleut pas aujourd’hui."
+   },
+   "kanji": [
+    "今",
+    "日",
+    "雨"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "things"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 1,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "今日は雨です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "今日は雨じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "今日は雨でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "今日は雨じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-1-1",
+   "text": "父は会社員です。",
+   "pieces": [
+    {
+     "w": "父[ちち]",
+     "gloss": {
+      "en": "my father",
+      "fr": "mon père"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "会社員[かいしゃいん]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "office worker",
+      "fr": "employé de bureau"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "My father is an office worker.",
+    "fr": "Mon père est employé de bureau."
+   },
+   "kanji": [
+    "父",
+    "会",
+    "社",
+    "員"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "父は会社員です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "父は会社員じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "父は会社員でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "父は会社員じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-1-2",
+   "text": "これは市の地図です。",
+   "pieces": [
+    {
+     "w": "これ",
+     "gloss": {
+      "en": "this",
+      "fr": "ceci"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "市[し]",
+     "gloss": {
+      "en": "city",
+      "fr": "ville"
+     }
+    },
+    {
+     "p": "の"
+    },
+    {
+     "w": "地図[ちず]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "map",
+      "fr": "plan, carte"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This is a map of the city.",
+    "fr": "C’est un plan de la ville."
+   },
+   "kanji": [
+    "市",
+    "地",
+    "図"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "no"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "これは市の地図です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "これは市の地図じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "これは市の地図でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "これは市の地図じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-1-3",
+   "text": "駅で友だちに会いました。",
+   "pieces": [
+    {
+     "w": "駅[えき]",
+     "gloss": {
+      "en": "station",
+      "fr": "gare"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "友[とも]だち",
+     "gloss": {
+      "en": "friend",
+      "fr": "ami"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "会[あ]",
+     "stem": "い",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "meet",
+      "fr": "rencontrer, voir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I met a friend at the station.",
+    "fr": "J’ai vu un ami à la gare."
+   },
+   "kanji": [
+    "駅",
+    "友",
+    "会"
+   ],
+   "needs": {
+    "particles": [
+     "ni",
+     "de"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "駅で友だちに会います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "駅で友だちに会いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "駅で友だちに会いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "駅で友だちに会いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-1-4",
+   "text": "自分で書きました。",
+   "pieces": [
+    {
+     "w": "自分[じぶん]",
+     "gloss": {
+      "en": "oneself",
+      "fr": "soi-même"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "書[か]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "write",
+      "fr": "écrire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I wrote it myself.",
+    "fr": "Je l’ai écrit moi-même."
+   },
+   "kanji": [
+    "自",
+    "分",
+    "書"
+   ],
+   "needs": {
+    "particles": [
+     "de"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "自分で書きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "自分で書きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "自分で書きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "自分で書きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-1-5",
+   "text": "何時に出発しますか。",
+   "pieces": [
+    {
+     "w": "何時[なんじ]",
+     "gloss": {
+      "en": "what time",
+      "fr": "quelle heure"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "出発[しゅっぱつ]",
+     "gloss": {
+      "en": "departure",
+      "fr": "départ"
+     }
+    },
+    {
+     "w": "し",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "do",
+      "fr": "faire"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "What time are we leaving?",
+    "fr": "On part à quelle heure ?"
+   },
+   "kanji": [
+    "何",
+    "時",
+    "出",
+    "発"
+   ],
+   "needs": {
+    "particles": [
+     "ka",
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "何時に出発しますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "何時に出発しませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "何時に出発しましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "何時に出発しませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-1-6",
+   "text": "同じ本を買いました。",
+   "pieces": [
+    {
+     "w": "同[おな]じ",
+     "gloss": {
+      "en": "same",
+      "fr": "même"
+     }
+    },
+    {
+     "w": "本[ほん]",
+     "gloss": {
+      "en": "book",
+      "fr": "livre"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "買[か]",
+     "stem": "い",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "buy",
+      "fr": "acheter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I bought the same book.",
+    "fr": "J’ai acheté le même livre."
+   },
+   "kanji": [
+    "同",
+    "本",
+    "買"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "同じ本を買います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "同じ本を買いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "同じ本を買いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "同じ本を買いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-2-1",
+   "text": "新しい車です。",
+   "pieces": [
+    {
+     "w": "新[あたら]しい",
+     "gloss": {
+      "en": "new",
+      "fr": "nouveau"
+     }
+    },
+    {
+     "w": "車[くるま]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "car",
+      "fr": "voiture"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "It’s a new car.",
+    "fr": "C’est une nouvelle voiture."
+   },
+   "kanji": [
+    "新",
+    "車"
+   ],
+   "needs": {
+    "particles": [],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 1,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "新しい車です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "新しい車じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "新しい車でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "新しい車じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-2-2",
+   "text": "一回会いました。",
+   "pieces": [
+    {
+     "w": "一回[いっかい]",
+     "gloss": {
+      "en": "once",
+      "fr": "une fois"
+     }
+    },
+    {
+     "w": "会[あ]",
+     "stem": "い",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "meet",
+      "fr": "rencontrer, voir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "We met once.",
+    "fr": "On s’est vus une fois."
+   },
+   "kanji": [
+    "一",
+    "回",
+    "会"
+   ],
+   "needs": {
+    "particles": [],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 1,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "一回会います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "一回会いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "一回会いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "一回会いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-2-3",
+   "text": "窓を開けました。",
+   "pieces": [
+    {
+     "w": "窓[まど]",
+     "gloss": {
+      "en": "window",
+      "fr": "fenêtre"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "開[あ]",
+     "stem": "け",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "open",
+      "fr": "ouvrir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I opened the window.",
+    "fr": "J’ai ouvert la fenêtre."
+   },
+   "kanji": [
+    "窓",
+    "開"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "窓を開けます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "窓を開けません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "窓を開けました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "窓を開けませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-2-4",
+   "text": "明日は何をしますか。",
+   "pieces": [
+    {
+     "w": "明日[あした]",
+     "gloss": {
+      "en": "tomorrow",
+      "fr": "demain"
+     },
+     "special": true
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "何[なに]",
+     "gloss": {
+      "en": "what",
+      "fr": "quoi"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "し",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "do",
+      "fr": "faire"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "What are you doing tomorrow?",
+    "fr": "Qu’est-ce que tu fais demain ?"
+   },
+   "kanji": [
+    "明",
+    "日",
+    "何"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ka",
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "明日は何をしますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "明日は何をしませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "明日は何をしましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "明日は何をしませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-2-5",
+   "text": "この場所は明るいです。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "場所[ばしょ]",
+     "gloss": {
+      "en": "place",
+      "fr": "endroit"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "明[あか]る",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "bright",
+      "fr": "lumineux, clair"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This place is bright.",
+    "fr": "Cet endroit est lumineux."
+   },
+   "kanji": [
+    "場",
+    "所",
+    "明"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "この場所は明るいです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "この場所は明るくないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "この場所は明るかったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "この場所は明るくなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-2-6",
+   "text": "手を上げませんでした。",
+   "pieces": [
+    {
+     "w": "手[て]",
+     "gloss": {
+      "en": "hand",
+      "fr": "main"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "上[あ]",
+     "stem": "げ",
+     "end": "ませんでした",
+     "family": "verb",
+     "gloss": {
+      "en": "raise",
+      "fr": "lever"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I didn’t raise my hand.",
+    "fr": "Je n’ai pas levé la main."
+   },
+   "kanji": [
+    "手",
+    "上"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masendeshita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 3,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "手を上げます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "手を上げません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "手を上げました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "手を上げませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-3-1",
+   "text": "東京は日本の首都です。",
+   "pieces": [
+    {
+     "w": "東京[とうきょう]",
+     "gloss": {
+      "en": "Tokyo",
+      "fr": "Tokyo"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "日本[にほん]",
+     "gloss": {
+      "en": "Japan",
+      "fr": "le Japon"
+     }
+    },
+    {
+     "p": "の"
+    },
+    {
+     "w": "首都[しゅと]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "capital",
+      "fr": "capitale"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Tokyo is the capital of Japan.",
+    "fr": "Tokyo est la capitale du Japon."
+   },
+   "kanji": [
+    "東",
+    "京",
+    "日",
+    "本",
+    "首",
+    "都"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "no"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "東京は日本の首都です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "東京は日本の首都じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "東京は日本の首都でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "東京は日本の首都じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-3-2",
+   "text": "田中さんは先生じゃないです。",
+   "pieces": [
+    {
+     "w": "田中[たなか]さん",
+     "gloss": {
+      "en": "Tanaka (a name)",
+      "fr": "Tanaka (un nom)"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "先生[せんせい]",
+     "end": "じゃないです",
+     "family": "thing",
+     "gloss": {
+      "en": "teacher",
+      "fr": "professeur"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Tanaka isn’t a teacher.",
+    "fr": "M. Tanaka n’est pas professeur."
+   },
+   "kanji": [
+    "田",
+    "中",
+    "先",
+    "生"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "things"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 1,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "田中さんは先生です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "田中さんは先生じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "田中さんは先生でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "田中さんは先生じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-3-3",
+   "text": "何と言いましたか。",
+   "pieces": [
+    {
+     "w": "何[なん]",
+     "gloss": {
+      "en": "what",
+      "fr": "quoi"
+     }
+    },
+    {
+     "p": "と"
+    },
+    {
+     "w": "言[い]",
+     "stem": "い",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "say",
+      "fr": "dire"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "What did you say?",
+    "fr": "Qu’est-ce que tu as dit ?"
+   },
+   "kanji": [
+    "何",
+    "言"
+   ],
+   "needs": {
+    "particles": [
+     "ka",
+     "to"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "何と言いますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "何と言いませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "何と言いましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "何と言いませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-3-4",
+   "text": "この道を通ります。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "道[みち]",
+     "gloss": {
+      "en": "road",
+      "fr": "route, chemin"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "通[とお]",
+     "stem": "り",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "go along",
+      "fr": "passer par"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I take this road.",
+    "fr": "Je passe par cette route."
+   },
+   "kanji": [
+    "道",
+    "通"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "この道を通ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "この道を通りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "この道を通りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "この道を通りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-3-5",
+   "text": "この犬は目が大きいです。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "犬[いぬ]",
+     "gloss": {
+      "en": "dog",
+      "fr": "chien"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "目[め]",
+     "gloss": {
+      "en": "eyes",
+      "fr": "yeux"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "大[おお]き",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "big",
+      "fr": "grand"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This dog has big eyes.",
+    "fr": "Ce chien a de grands yeux."
+   },
+   "kanji": [
+    "犬",
+    "目",
+    "大"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 5,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "この犬は目が大きいです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "この犬は目が大きくないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "この犬は目が大きかったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "この犬は目が大きくなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-3-6",
+   "text": "意味が分かりませんでした。",
+   "pieces": [
+    {
+     "w": "意味[いみ]",
+     "gloss": {
+      "en": "meaning",
+      "fr": "sens"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "分[わ]",
+     "stem": "かり",
+     "end": "ませんでした",
+     "family": "verb",
+     "gloss": {
+      "en": "understand",
+      "fr": "comprendre"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I didn’t understand the meaning.",
+    "fr": "Je n’ai pas compris le sens."
+   },
+   "kanji": [
+    "意",
+    "味",
+    "分"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "masendeshita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 3,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "意味が分かります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "意味が分かりません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "意味が分かりました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "意味が分かりませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-4-1",
+   "text": "家で作りました。",
+   "pieces": [
+    {
+     "w": "家[いえ]",
+     "gloss": {
+      "en": "home, house",
+      "fr": "maison"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "作[つく]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "make",
+      "fr": "faire, fabriquer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I made it at home.",
+    "fr": "Je l’ai fait à la maison."
+   },
+   "kanji": [
+    "家",
+    "作"
+   ],
+   "needs": {
+    "particles": [
+     "de"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "家で作ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "家で作りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "家で作りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "家で作りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-4-2",
+   "text": "かばんを持ちましたか。",
+   "pieces": [
+    {
+     "w": "かばん",
+     "gloss": {
+      "en": "bag",
+      "fr": "sac"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "持[も]",
+     "stem": "ち",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "take, carry",
+      "fr": "prendre, porter"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Did you take your bag?",
+    "fr": "Tu as pris ton sac ?"
+   },
+   "kanji": [
+    "持"
+   ],
+   "needs": {
+    "particles": [
+     "ka",
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "かばんを持ちますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "かばんを持ちませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "かばんを持ちましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "かばんを持ちませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-4-3",
+   "text": "公園に行きました。",
+   "pieces": [
+    {
+     "w": "公園[こうえん]",
+     "gloss": {
+      "en": "park",
+      "fr": "parc"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "go",
+      "fr": "aller"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I went to the park.",
+    "fr": "Je suis allé au parc."
+   },
+   "kanji": [
+    "公",
+    "園",
+    "行"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "公園に行きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "公園に行きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "公園に行きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "公園に行きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-4-4",
+   "text": "野菜を食べます。",
+   "pieces": [
+    {
+     "w": "野菜[やさい]",
+     "gloss": {
+      "en": "vegetables",
+      "fr": "légumes"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "食[た]",
+     "stem": "べ",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "eat",
+      "fr": "manger"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I eat vegetables.",
+    "fr": "Je mange des légumes."
+   },
+   "kanji": [
+    "野",
+    "菜",
+    "食"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "野菜を食べます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "野菜を食べません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "野菜を食べました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "野菜を食べませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-4-5",
+   "text": "今日は風が強いです。",
+   "pieces": [
+    {
+     "w": "今日[きょう]",
+     "gloss": {
+      "en": "today",
+      "fr": "aujourd’hui"
+     },
+     "special": true
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "風[かぜ]",
+     "gloss": {
+      "en": "wind",
+      "fr": "vent"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "強[つよ]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "strong",
+      "fr": "fort"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The wind is strong today.",
+    "fr": "Le vent est fort aujourd’hui."
+   },
+   "kanji": [
+    "今",
+    "日",
+    "風",
+    "強"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "今日は風が強いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "今日は風が強くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "今日は風が強かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "今日は風が強くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-4-6",
+   "text": "今度、家に来ませんか。",
+   "pieces": [
+    {
+     "w": "今度[こんど]",
+     "gloss": {
+      "en": "sometime",
+      "fr": "un de ces jours"
+     }
+    },
+    {
+     "x": "、"
+    },
+    {
+     "w": "家[いえ]",
+     "gloss": {
+      "en": "home, house",
+      "fr": "maison"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "来[き]",
+     "end": "ません",
+     "family": "verb",
+     "gloss": {
+      "en": "come",
+      "fr": "venir"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Would you like to come over sometime?",
+    "fr": "Tu veux venir à la maison un de ces jours ?"
+   },
+   "kanji": [
+    "今",
+    "度",
+    "家",
+    "来"
+   ],
+   "needs": {
+    "particles": [
+     "ka",
+     "ni"
+    ],
+    "endings": [
+     "masen"
+    ]
+   }
+  },
+  {
+   "id": "n4-5-1",
+   "text": "安心しました。",
+   "pieces": [
+    {
+     "w": "安心[あんしん]",
+     "gloss": {
+      "en": "relief",
+      "fr": "soulagement"
+     }
+    },
+    {
+     "w": "し",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "do",
+      "fr": "faire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I was relieved.",
+    "fr": "J’ai été soulagé."
+   },
+   "kanji": [
+    "安",
+    "心"
+   ],
+   "needs": {
+    "particles": [],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 1,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "安心します。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "安心しません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "安心しました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "安心しませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-5-2",
+   "text": "この店は安いです。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "店[みせ]",
+     "gloss": {
+      "en": "shop",
+      "fr": "magasin"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "安[やす]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "cheap",
+      "fr": "bon marché"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This shop is cheap.",
+    "fr": "Ce magasin n’est pas cher."
+   },
+   "kanji": [
+    "店",
+    "安"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "この店は安いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "この店は安くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "この店は安かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "この店は安くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-5-3",
+   "text": "母は日本語を教えます。",
+   "pieces": [
+    {
+     "w": "母[はは]",
+     "gloss": {
+      "en": "my mother",
+      "fr": "ma mère"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "日本語[にほんご]",
+     "gloss": {
+      "en": "Japanese (language)",
+      "fr": "japonais"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "教[おし]",
+     "stem": "え",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "teach",
+      "fr": "enseigner"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "My mother teaches Japanese.",
+    "fr": "Ma mère enseigne le japonais."
+   },
+   "kanji": [
+    "母",
+    "日",
+    "本",
+    "語",
+    "教"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "母は日本語を教えます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "母は日本語を教えません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "母は日本語を教えました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "母は日本語を教えませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-5-4",
+   "text": "東京は人が多いです。",
+   "pieces": [
+    {
+     "w": "東京[とうきょう]",
+     "gloss": {
+      "en": "Tokyo",
+      "fr": "Tokyo"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "人[ひと]",
+     "gloss": {
+      "en": "person",
+      "fr": "personne"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "多[おお]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "many, a lot",
+      "fr": "nombreux"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Tokyo has a lot of people.",
+    "fr": "Il y a beaucoup de monde à Tokyo."
+   },
+   "kanji": [
+    "東",
+    "京",
+    "人",
+    "多"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "東京は人が多いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "東京は人が多くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "東京は人が多かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "東京は人が多くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-5-5",
+   "text": "世界は広いです。",
+   "pieces": [
+    {
+     "w": "世界[せかい]",
+     "gloss": {
+      "en": "world",
+      "fr": "monde"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "広[ひろ]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "wide, big",
+      "fr": "vaste, grand"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The world is big.",
+    "fr": "Le monde est vaste."
+   },
+   "kanji": [
+    "世",
+    "界",
+    "広"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "世界は広いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "世界は広くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "世界は広かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "世界は広くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-5-6",
+   "text": "先生が教室に入りました。",
+   "pieces": [
+    {
+     "w": "先生[せんせい]",
+     "gloss": {
+      "en": "teacher",
+      "fr": "professeur"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "教室[きょうしつ]",
+     "gloss": {
+      "en": "classroom",
+      "fr": "salle de classe"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "入[はい]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "go in",
+      "fr": "entrer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The teacher came into the classroom.",
+    "fr": "Le professeur est entré dans la classe."
+   },
+   "kanji": [
+    "先",
+    "生",
+    "教",
+    "室",
+    "入"
+   ],
+   "needs": {
+    "particles": [
+     "ga",
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "先生が教室に入ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "先生が教室に入りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "先生が教室に入りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "先生が教室に入りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-6-1",
+   "text": "駅は近いですか。",
+   "pieces": [
+    {
+     "w": "駅[えき]",
+     "gloss": {
+      "en": "station",
+      "fr": "gare"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "近[ちか]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "near",
+      "fr": "proche"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Is the station close?",
+    "fr": "La gare est proche ?"
+   },
+   "kanji": [
+    "駅",
+    "近"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ka"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "駅は近いですか。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "駅は近くないですか。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "駅は近かったですか。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "駅は近くなかったですか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-6-2",
+   "text": "海へ行きました。",
+   "pieces": [
+    {
+     "w": "海[うみ]",
+     "gloss": {
+      "en": "sea",
+      "fr": "mer"
+     }
+    },
+    {
+     "p": "へ"
+    },
+    {
+     "w": "行[い]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "go",
+      "fr": "aller"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I went to the sea.",
+    "fr": "Je suis allé à la mer."
+   },
+   "kanji": [
+    "海",
+    "行"
+   ],
+   "needs": {
+    "particles": [
+     "he"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "海へ行きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "海へ行きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "海へ行きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "海へ行きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-6-3",
+   "text": "この道は知りません。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "道[みち]",
+     "gloss": {
+      "en": "road",
+      "fr": "route, chemin"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "知[し]",
+     "stem": "り",
+     "end": "ません",
+     "family": "verb",
+     "gloss": {
+      "en": "know",
+      "fr": "connaître"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I don’t know this road.",
+    "fr": "Je ne connais pas cette route."
+   },
+   "kanji": [
+    "道",
+    "知"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "masen"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 1,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "この道は知ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "この道は知りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "この道は知りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "この道は知りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-6-4",
+   "text": "かばんが重いです。",
+   "pieces": [
+    {
+     "w": "かばん",
+     "gloss": {
+      "en": "bag",
+      "fr": "sac"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "重[おも]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "heavy",
+      "fr": "lourd"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "My bag is heavy.",
+    "fr": "Mon sac est lourd."
+   },
+   "kanji": [
+    "重"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "かばんが重いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "かばんが重くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "かばんが重かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "かばんが重くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-6-5",
+   "text": "映画を見ました。",
+   "pieces": [
+    {
+     "w": "映画[えいが]",
+     "gloss": {
+      "en": "film",
+      "fr": "film"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "見[み]",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "see, watch",
+      "fr": "voir, regarder"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I saw a film.",
+    "fr": "J’ai vu un film."
+   },
+   "kanji": [
+    "映",
+    "画",
+    "見"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "映画を見ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "映画を見ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "映画を見ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "映画を見ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-6-6",
+   "text": "お元気でしたか。",
+   "pieces": [
+    {
+     "w": "お元気[げんき]",
+     "end": "でした",
+     "family": "na",
+     "gloss": {
+      "en": "well",
+      "fr": "en forme"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Have you been well?",
+    "fr": "Vous allez bien ?"
+   },
+   "kanji": [
+    "元",
+    "気"
+   ],
+   "needs": {
+    "particles": [
+     "ka"
+    ],
+    "endings": [
+     "na-words"
+    ]
+   }
+  },
+  {
+   "id": "n4-7-1",
+   "text": "私は学生です。",
+   "pieces": [
+    {
+     "w": "私[わたし]",
+     "gloss": {
+      "en": "I",
+      "fr": "je"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "学生[がくせい]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "student",
+      "fr": "étudiant"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I’m a student.",
+    "fr": "Je suis étudiant."
+   },
+   "kanji": [
+    "私",
+    "学",
+    "生"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "私は学生です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "私は学生じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "私は学生でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "私は学生じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-7-2",
+   "text": "朝、何を食べましたか。",
+   "pieces": [
+    {
+     "w": "朝[あさ]",
+     "gloss": {
+      "en": "this morning",
+      "fr": "ce matin"
+     }
+    },
+    {
+     "x": "、"
+    },
+    {
+     "w": "何[なに]",
+     "gloss": {
+      "en": "what",
+      "fr": "quoi"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "食[た]",
+     "stem": "べ",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "eat",
+      "fr": "manger"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "What did you eat this morning?",
+    "fr": "Qu’est-ce que tu as mangé ce matin ?"
+   },
+   "kanji": [
+    "朝",
+    "何",
+    "食"
+   ],
+   "needs": {
+    "particles": [
+     "ka",
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "朝、何を食べますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "朝、何を食べませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "朝、何を食べましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "朝、何を食べませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-7-3",
+   "text": "この時計は高かったです。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "時計[とけい]",
+     "gloss": {
+      "en": "watch, clock",
+      "fr": "montre"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "高[たか]",
+     "end": "かった",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "expensive",
+      "fr": "cher"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This watch was expensive.",
+    "fr": "Cette montre était chère."
+   },
+   "kanji": [
+    "時",
+    "計",
+    "高"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 2,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "この時計は高いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "この時計は高くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "この時計は高かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "この時計は高くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-7-4",
+   "text": "授業は九時に始まります。",
+   "pieces": [
+    {
+     "w": "授業[じゅぎょう]",
+     "gloss": {
+      "en": "class",
+      "fr": "cours"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "九時[くじ]",
+     "gloss": {
+      "en": "nine o’clock",
+      "fr": "neuf heures"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "始[はじ]",
+     "stem": "まり",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "start",
+      "fr": "commencer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Class starts at nine.",
+    "fr": "Le cours commence à neuf heures."
+   },
+   "kanji": [
+    "授",
+    "業",
+    "九",
+    "時",
+    "始"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "授業は九時に始まります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "授業は九時に始まりません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "授業は九時に始まりました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "授業は九時に始まりませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-7-5",
+   "text": "箸を使いますか。",
+   "pieces": [
+    {
+     "w": "箸[はし]",
+     "gloss": {
+      "en": "chopsticks",
+      "fr": "baguettes"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "使[つか]",
+     "stem": "い",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "use",
+      "fr": "utiliser"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Do you use chopsticks?",
+    "fr": "Tu utilises des baguettes ?"
+   },
+   "kanji": [
+    "箸",
+    "使"
+   ],
+   "needs": {
+    "particles": [
+     "ka",
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "箸を使いますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "箸を使いませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "箸を使いましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "箸を使いませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-7-6",
+   "text": "何も買いませんでした。",
+   "pieces": [
+    {
+     "w": "何[なに]",
+     "gloss": {
+      "en": "what",
+      "fr": "quoi"
+     }
+    },
+    {
+     "p": "も"
+    },
+    {
+     "w": "買[か]",
+     "stem": "い",
+     "end": "ませんでした",
+     "family": "verb",
+     "gloss": {
+      "en": "buy",
+      "fr": "acheter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I didn’t buy anything.",
+    "fr": "Je n’ai rien acheté."
+   },
+   "kanji": [
+    "何",
+    "買"
+   ],
+   "needs": {
+    "particles": [
+     "mo"
+    ],
+    "endings": [
+     "masendeshita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 3,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "何も買います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "何も買いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "何も買いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "何も買いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-8-1",
+   "text": "少し休みます。",
+   "pieces": [
+    {
+     "w": "少[すこ]し",
+     "gloss": {
+      "en": "a little",
+      "fr": "un peu"
+     }
+    },
+    {
+     "w": "休[やす]",
+     "stem": "み",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "rest",
+      "fr": "se reposer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I’ll rest a little.",
+    "fr": "Je vais me reposer un peu."
+   },
+   "kanji": [
+    "少",
+    "休"
+   ],
+   "needs": {
+    "particles": [],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 1,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "少し休みます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "少し休みません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "少し休みました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "少し休みませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-8-2",
+   "text": "仕事が終わりました。",
+   "pieces": [
+    {
+     "w": "仕事[しごと]",
+     "gloss": {
+      "en": "work",
+      "fr": "travail"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "終[お]",
+     "stem": "わり",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "end",
+      "fr": "finir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Work is over.",
+    "fr": "Le travail est fini."
+   },
+   "kanji": [
+    "仕",
+    "事",
+    "終"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "仕事が終わります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "仕事が終わりません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "仕事が終わりました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "仕事が終わりませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-8-3",
+   "text": "この町は広くないです。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "町[まち]",
+     "gloss": {
+      "en": "town",
+      "fr": "ville"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "広[ひろ]",
+     "end": "くない",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "wide, big",
+      "fr": "vaste, grand"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "This town isn’t big.",
+    "fr": "Cette ville n’est pas grande."
+   },
+   "kanji": [
+    "町",
+    "広"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 1,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "この町は広いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "この町は広くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "この町は広かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "この町は広くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-8-4",
+   "text": "料理が好きです。",
+   "pieces": [
+    {
+     "w": "料理[りょうり]",
+     "gloss": {
+      "en": "cooking",
+      "fr": "cuisine"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "好[す]き",
+     "end": "です",
+     "family": "na",
+     "gloss": {
+      "en": "like",
+      "fr": "aimer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I like cooking.",
+    "fr": "J’aime cuisiner."
+   },
+   "kanji": [
+    "料",
+    "理",
+    "好"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "料理が好きです。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "na-words",
+      "text": "料理が好きじゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "na-words",
+      "text": "料理が好きでした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "na-words",
+      "text": "料理が好きじゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-8-5",
+   "text": "荷物を運びました。",
+   "pieces": [
+    {
+     "w": "荷物[にもつ]",
+     "gloss": {
+      "en": "luggage",
+      "fr": "bagages"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "運[はこ]",
+     "stem": "び",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "carry",
+      "fr": "porter, transporter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I carried the luggage.",
+    "fr": "J’ai porté les bagages."
+   },
+   "kanji": [
+    "荷",
+    "物",
+    "運"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "荷物を運びます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "荷物を運びません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "荷物を運びました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "荷物を運びませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-8-6",
+   "text": "工場で働きます。",
+   "pieces": [
+    {
+     "w": "工場[こうじょう]",
+     "gloss": {
+      "en": "factory",
+      "fr": "usine"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "働[はたら]",
+     "stem": "き",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "work",
+      "fr": "travailler"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I work in a factory.",
+    "fr": "Je travaille dans une usine."
+   },
+   "kanji": [
+    "工",
+    "場",
+    "働"
+   ],
+   "needs": {
+    "particles": [
+     "de"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "工場で働きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "工場で働きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "工場で働きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "工場で働きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-9-1",
+   "text": "自転車で来ました。",
+   "pieces": [
+    {
+     "w": "自転車[じてんしゃ]",
+     "gloss": {
+      "en": "bicycle",
+      "fr": "vélo"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "来[き]",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "come",
+      "fr": "venir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I came by bike.",
+    "fr": "Je suis venu à vélo."
+   },
+   "kanji": [
+    "自",
+    "転",
+    "車",
+    "来"
+   ],
+   "needs": {
+    "particles": [
+     "de"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "自転車で来ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "自転車で来ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "自転車で来ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "自転車で来ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-9-2",
+   "text": "車が止まりました。",
+   "pieces": [
+    {
+     "w": "車[くるま]",
+     "gloss": {
+      "en": "car",
+      "fr": "voiture"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "止[と]",
+     "stem": "まり",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "stop",
+      "fr": "s’arrêter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The car stopped.",
+    "fr": "La voiture s’est arrêtée."
+   },
+   "kanji": [
+    "車",
+    "止"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "車が止まります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "車が止まりません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "車が止まりました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "車が止まりませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-9-3",
+   "text": "空が青いです。",
+   "pieces": [
+    {
+     "w": "空[そら]",
+     "gloss": {
+      "en": "sky",
+      "fr": "ciel"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "青[あお]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "blue",
+      "fr": "bleu"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The sky is blue.",
+    "fr": "Le ciel est bleu."
+   },
+   "kanji": [
+    "空",
+    "青"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "空が青いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "空が青くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "空が青かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "空が青くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-9-4",
+   "text": "手紙を送りました。",
+   "pieces": [
+    {
+     "w": "手紙[てがみ]",
+     "gloss": {
+      "en": "letter",
+      "fr": "lettre"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "送[おく]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "send",
+      "fr": "envoyer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I sent a letter.",
+    "fr": "J’ai envoyé une lettre."
+   },
+   "kanji": [
+    "手",
+    "紙",
+    "送"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "手紙を送ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "手紙を送りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "手紙を送りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "手紙を送りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-9-5",
+   "text": "急に雨が降りました。",
+   "pieces": [
+    {
+     "w": "急[きゅう]",
+     "gloss": {
+      "en": "suddenly",
+      "fr": "soudain"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "雨[あめ]",
+     "gloss": {
+      "en": "rain",
+      "fr": "pluie"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "降[ふ]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "fall (rain)",
+      "fr": "tomber (pluie)"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Suddenly it rained.",
+    "fr": "Soudain, il a plu."
+   },
+   "kanji": [
+    "急",
+    "雨",
+    "降"
+   ],
+   "needs": {
+    "particles": [
+     "ga",
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "急に雨が降ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "急に雨が降りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "急に雨が降りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "急に雨が降りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-9-6",
+   "text": "旅行は楽しかったです。",
+   "pieces": [
+    {
+     "w": "旅行[りょこう]",
+     "gloss": {
+      "en": "trip",
+      "fr": "voyage"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "楽[たの]し",
+     "end": "かった",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "fun",
+      "fr": "amusant"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The trip was fun.",
+    "fr": "Le voyage était super."
+   },
+   "kanji": [
+    "旅",
+    "行",
+    "楽"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "旅行は楽しいです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "旅行は楽しくないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "旅行は楽しかったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "旅行は楽しくなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-10-1",
+   "text": "家族は四人です。",
+   "pieces": [
+    {
+     "w": "家族[かぞく]",
+     "gloss": {
+      "en": "family",
+      "fr": "famille"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "四人[よにん]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "four people",
+      "fr": "quatre personnes"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "There are four of us in my family.",
+    "fr": "Nous sommes quatre dans ma famille."
+   },
+   "kanji": [
+    "家",
+    "族",
+    "四",
+    "人"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "家族は四人です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "家族は四人じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "家族は四人でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "家族は四人じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-10-2",
+   "text": "質問があります。",
+   "pieces": [
+    {
+     "w": "質問[しつもん]",
+     "gloss": {
+      "en": "question",
+      "fr": "question"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "あり",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "be, have",
+      "fr": "être, avoir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I have a question.",
+    "fr": "J’ai une question."
+   },
+   "kanji": [
+    "質",
+    "問"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "質問があります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "質問がありません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "質問がありました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "質問がありませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-10-3",
+   "text": "毎朝六時に起きます。",
+   "pieces": [
+    {
+     "w": "毎朝[まいあさ]",
+     "gloss": {
+      "en": "every morning",
+      "fr": "chaque matin"
+     }
+    },
+    {
+     "w": "六時[ろくじ]",
+     "gloss": {
+      "en": "six o’clock",
+      "fr": "six heures"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "起[お]",
+     "stem": "き",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "get up",
+      "fr": "se lever"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I get up at six every morning.",
+    "fr": "Je me lève à six heures tous les matins."
+   },
+   "kanji": [
+    "毎",
+    "朝",
+    "六",
+    "時",
+    "起"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "毎朝六時に起きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "毎朝六時に起きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "毎朝六時に起きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "毎朝六時に起きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-10-4",
+   "text": "電車に乗りました。",
+   "pieces": [
+    {
+     "w": "電車[でんしゃ]",
+     "gloss": {
+      "en": "train",
+      "fr": "train"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "乗[の]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "ride, take",
+      "fr": "prendre"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I took the train.",
+    "fr": "J’ai pris le train."
+   },
+   "kanji": [
+    "電",
+    "車",
+    "乗"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "電車に乗ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "電車に乗りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "電車に乗りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "電車に乗りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-10-5",
+   "text": "駅で待ちます。",
+   "pieces": [
+    {
+     "w": "駅[えき]",
+     "gloss": {
+      "en": "station",
+      "fr": "gare"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "待[ま]",
+     "stem": "ち",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "wait",
+      "fr": "attendre"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I’ll wait at the station.",
+    "fr": "J’attends à la gare."
+   },
+   "kanji": [
+    "駅",
+    "待"
+   ],
+   "needs": {
+    "particles": [
+     "de"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "駅で待ちます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "駅で待ちません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "駅で待ちました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "駅で待ちませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-10-6",
+   "text": "銀行は九時に開きます。",
+   "pieces": [
+    {
+     "w": "銀行[ぎんこう]",
+     "gloss": {
+      "en": "bank",
+      "fr": "banque"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "九時[くじ]",
+     "gloss": {
+      "en": "nine o’clock",
+      "fr": "neuf heures"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "開[あ]",
+     "stem": "き",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "open",
+      "fr": "ouvrir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The bank opens at nine.",
+    "fr": "La banque ouvre à neuf heures."
+   },
+   "kanji": [
+    "銀",
+    "行",
+    "九",
+    "時",
+    "開"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "銀行は九時に開きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "銀行は九時に開きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "銀行は九時に開きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "銀行は九時に開きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-11-1",
+   "text": "父は医者です。",
+   "pieces": [
+    {
+     "w": "父[ちち]",
+     "gloss": {
+      "en": "my father",
+      "fr": "mon père"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "医者[いしゃ]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "doctor",
+      "fr": "médecin"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "My father is a doctor.",
+    "fr": "Mon père est médecin."
+   },
+   "kanji": [
+    "父",
+    "医",
+    "者"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "父は医者です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "父は医者じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "父は医者でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "父は医者じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-11-2",
+   "text": "英語が好きです。",
+   "pieces": [
+    {
+     "w": "英語[えいご]",
+     "gloss": {
+      "en": "English",
+      "fr": "anglais"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "好[す]き",
+     "end": "です",
+     "family": "na",
+     "gloss": {
+      "en": "like",
+      "fr": "aimer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I like English.",
+    "fr": "J’aime l’anglais."
+   },
+   "kanji": [
+    "英",
+    "語",
+    "好"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "英語が好きです。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "na-words",
+      "text": "英語が好きじゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "na-words",
+      "text": "英語が好きでした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "na-words",
+      "text": "英語が好きじゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-11-3",
+   "text": "去年、日本で働きました。",
+   "pieces": [
+    {
+     "w": "去年[きょねん]",
+     "gloss": {
+      "en": "last year",
+      "fr": "l’an dernier"
+     }
+    },
+    {
+     "x": "、"
+    },
+    {
+     "w": "日本[にほん]",
+     "gloss": {
+      "en": "Japan",
+      "fr": "le Japon"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "働[はたら]",
+     "stem": "き",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "work",
+      "fr": "travailler"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Last year I worked in Japan.",
+    "fr": "L’an dernier, j’ai travaillé au Japon."
+   },
+   "kanji": [
+    "去",
+    "年",
+    "日",
+    "本",
+    "働"
+   ],
+   "needs": {
+    "particles": [
+     "de"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "去年、日本で働きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "去年、日本で働きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "去年、日本で働きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "去年、日本で働きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-11-4",
+   "text": "試験は難しかったです。",
+   "pieces": [
+    {
+     "w": "試験[しけん]",
+     "gloss": {
+      "en": "exam",
+      "fr": "examen"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "難[むずか]し",
+     "end": "かった",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "difficult",
+      "fr": "difficile"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The exam was hard.",
+    "fr": "L’examen était difficile."
+   },
+   "kanji": [
+    "試",
+    "験",
+    "難"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "試験は難しいです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "試験は難しくないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "試験は難しかったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "試験は難しくなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-11-5",
+   "text": "頭が痛いです。",
+   "pieces": [
+    {
+     "w": "頭[あたま]",
+     "gloss": {
+      "en": "head",
+      "fr": "tête"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "痛[いた]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "hurt, painful",
+      "fr": "douloureux"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I have a headache.",
+    "fr": "J’ai mal à la tête."
+   },
+   "kanji": [
+    "頭",
+    "痛"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "頭が痛いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "頭が痛くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "頭が痛かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "頭が痛くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-11-6",
+   "text": "両親と映画を見ました。",
+   "pieces": [
+    {
+     "w": "両親[りょうしん]",
+     "gloss": {
+      "en": "parents",
+      "fr": "parents"
+     }
+    },
+    {
+     "p": "と"
+    },
+    {
+     "w": "映画[えいが]",
+     "gloss": {
+      "en": "film",
+      "fr": "film"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "見[み]",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "see, watch",
+      "fr": "voir, regarder"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I watched a film with my parents.",
+    "fr": "J’ai regardé un film avec mes parents."
+   },
+   "kanji": [
+    "両",
+    "親",
+    "映",
+    "画",
+    "見"
+   ],
+   "needs": {
+    "particles": [
+     "wo",
+     "to"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "両親と映画を見ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "両親と映画を見ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "両親と映画を見ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "両親と映画を見ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-12-1",
+   "text": "写真を見ますか。",
+   "pieces": [
+    {
+     "w": "写真[しゃしん]",
+     "gloss": {
+      "en": "photo",
+      "fr": "photo"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "見[み]",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "see, watch",
+      "fr": "voir, regarder"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Do you want to see the photos?",
+    "fr": "Tu veux voir les photos ?"
+   },
+   "kanji": [
+    "写",
+    "真",
+    "見"
+   ],
+   "needs": {
+    "particles": [
+     "ka",
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "写真を見ますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "写真を見ませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "写真を見ましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "写真を見ませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-12-2",
+   "text": "答えが分かりません。",
+   "pieces": [
+    {
+     "w": "答[こた]え",
+     "gloss": {
+      "en": "answer",
+      "fr": "réponse"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "分[わ]",
+     "stem": "かり",
+     "end": "ません",
+     "family": "verb",
+     "gloss": {
+      "en": "understand",
+      "fr": "comprendre"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I don’t know the answer.",
+    "fr": "Je ne connais pas la réponse."
+   },
+   "kanji": [
+    "答",
+    "分"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "masen"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 1,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "答えが分かります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "答えが分かりません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "答えが分かりました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "答えが分かりませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-12-3",
+   "text": "夜、家に帰りました。",
+   "pieces": [
+    {
+     "w": "夜[よる]",
+     "gloss": {
+      "en": "night",
+      "fr": "nuit"
+     }
+    },
+    {
+     "x": "、"
+    },
+    {
+     "w": "家[いえ]",
+     "gloss": {
+      "en": "home, house",
+      "fr": "maison"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "帰[かえ]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "go home",
+      "fr": "rentrer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I got home at night.",
+    "fr": "Je suis rentré le soir."
+   },
+   "kanji": [
+    "夜",
+    "家",
+    "帰"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "夜、家に帰ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "夜、家に帰りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "夜、家に帰りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "夜、家に帰りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-12-4",
+   "text": "古い歌を歌いました。",
+   "pieces": [
+    {
+     "w": "古[ふる]い",
+     "gloss": {
+      "en": "old",
+      "fr": "vieux"
+     }
+    },
+    {
+     "w": "歌[うた]",
+     "gloss": {
+      "en": "song",
+      "fr": "chanson"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "歌[うた]",
+     "stem": "い",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "sing",
+      "fr": "chanter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I sang an old song.",
+    "fr": "J’ai chanté une vieille chanson."
+   },
+   "kanji": [
+    "古",
+    "歌"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "古い歌を歌います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "古い歌を歌いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "古い歌を歌いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "古い歌を歌いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-12-5",
+   "text": "新しいかばんを買いました。",
+   "pieces": [
+    {
+     "w": "新[あたら]しい",
+     "gloss": {
+      "en": "new",
+      "fr": "nouveau"
+     }
+    },
+    {
+     "w": "かばん",
+     "gloss": {
+      "en": "bag",
+      "fr": "sac"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "買[か]",
+     "stem": "い",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "buy",
+      "fr": "acheter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I bought a new bag.",
+    "fr": "J’ai acheté un nouveau sac."
+   },
+   "kanji": [
+    "新",
+    "買"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "新しいかばんを買います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "新しいかばんを買いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "新しいかばんを買いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "新しいかばんを買いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-12-6",
+   "text": "門の前で待ちました。",
+   "pieces": [
+    {
+     "w": "門[もん]",
+     "gloss": {
+      "en": "gate",
+      "fr": "portail"
+     }
+    },
+    {
+     "p": "の"
+    },
+    {
+     "w": "前[まえ]",
+     "gloss": {
+      "en": "front",
+      "fr": "devant"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "待[ま]",
+     "stem": "ち",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "wait",
+      "fr": "attendre"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I waited in front of the gate.",
+    "fr": "J’ai attendu devant le portail."
+   },
+   "kanji": [
+    "門",
+    "前",
+    "待"
+   ],
+   "needs": {
+    "particles": [
+     "no",
+     "de"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "門の前で待ちます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "門の前で待ちません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "門の前で待ちました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "門の前で待ちませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-13-1",
+   "text": "毎日歩きます。",
+   "pieces": [
+    {
+     "w": "毎日[まいにち]",
+     "gloss": {
+      "en": "every day",
+      "fr": "tous les jours"
+     }
+    },
+    {
+     "w": "歩[ある]",
+     "stem": "き",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "walk",
+      "fr": "marcher"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I walk every day.",
+    "fr": "Je marche tous les jours."
+   },
+   "kanji": [
+    "毎",
+    "日",
+    "歩"
+   ],
+   "needs": {
+    "particles": [],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 1,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "毎日歩きます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "毎日歩きません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "毎日歩きました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "毎日歩きませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-13-2",
+   "text": "今週は忙しいです。",
+   "pieces": [
+    {
+     "w": "今週[こんしゅう]",
+     "gloss": {
+      "en": "this week",
+      "fr": "cette semaine"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "忙[いそが]し",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "busy",
+      "fr": "occupé"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I’m busy this week.",
+    "fr": "Je suis occupé cette semaine."
+   },
+   "kanji": [
+    "今",
+    "週",
+    "忙"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "今週は忙しいです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "今週は忙しくないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "今週は忙しかったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "今週は忙しくなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-13-3",
+   "text": "天気が悪かったです。",
+   "pieces": [
+    {
+     "w": "天気[てんき]",
+     "gloss": {
+      "en": "weather",
+      "fr": "temps (météo)"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "悪[わる]",
+     "end": "かった",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "bad",
+      "fr": "mauvais"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The weather was bad.",
+    "fr": "Il faisait mauvais."
+   },
+   "kanji": [
+    "天",
+    "気",
+    "悪"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "天気が悪いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "天気が悪くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "天気が悪かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "天気が悪くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-13-4",
+   "text": "春は花がきれいです。",
+   "pieces": [
+    {
+     "w": "春[はる]",
+     "gloss": {
+      "en": "spring",
+      "fr": "printemps"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "花[はな]",
+     "gloss": {
+      "en": "flowers",
+      "fr": "fleurs"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "きれい",
+     "end": "です",
+     "family": "na",
+     "gloss": {
+      "en": "beautiful",
+      "fr": "beau"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "In spring, the flowers are beautiful.",
+    "fr": "Au printemps, les fleurs sont belles."
+   },
+   "kanji": [
+    "春",
+    "花"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ga"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "春は花がきれいです。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "na-words",
+      "text": "春は花がきれいじゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "na-words",
+      "text": "春は花がきれいでした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "na-words",
+      "text": "春は花がきれいじゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-13-5",
+   "text": "地図を見ませんでした。",
+   "pieces": [
+    {
+     "w": "地図[ちず]",
+     "gloss": {
+      "en": "map",
+      "fr": "plan, carte"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "見[み]",
+     "end": "ませんでした",
+     "family": "verb",
+     "gloss": {
+      "en": "see, watch",
+      "fr": "voir, regarder"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I didn’t look at the map.",
+    "fr": "Je n’ai pas regardé le plan."
+   },
+   "kanji": [
+    "地",
+    "図",
+    "見"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masendeshita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 3,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "地図を見ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "地図を見ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "地図を見ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "地図を見ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-13-6",
+   "text": "赤い花を買いました。",
+   "pieces": [
+    {
+     "w": "赤[あか]い",
+     "gloss": {
+      "en": "red",
+      "fr": "rouge"
+     }
+    },
+    {
+     "w": "花[はな]",
+     "gloss": {
+      "en": "flowers",
+      "fr": "fleurs"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "買[か]",
+     "stem": "い",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "buy",
+      "fr": "acheter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I bought red flowers.",
+    "fr": "J’ai acheté des fleurs rouges."
+   },
+   "kanji": [
+    "赤",
+    "花",
+    "買"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "赤い花を買います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "赤い花を買いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "赤い花を買いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "赤い花を買いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-14-1",
+   "text": "毎朝走ります。",
+   "pieces": [
+    {
+     "w": "毎朝[まいあさ]",
+     "gloss": {
+      "en": "every morning",
+      "fr": "chaque matin"
+     }
+    },
+    {
+     "w": "走[はし]",
+     "stem": "り",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "run",
+      "fr": "courir"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I run every morning.",
+    "fr": "Je cours tous les matins."
+   },
+   "kanji": [
+    "毎",
+    "朝",
+    "走"
+   ],
+   "needs": {
+    "particles": [],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 1,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "毎朝走ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "毎朝走りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "毎朝走りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "毎朝走りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-14-2",
+   "text": "夏は暑いです。",
+   "pieces": [
+    {
+     "w": "夏[なつ]",
+     "gloss": {
+      "en": "summer",
+      "fr": "été"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "暑[あつ]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "hot",
+      "fr": "chaud"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Summers are hot.",
+    "fr": "L’été, il fait chaud."
+   },
+   "kanji": [
+    "夏",
+    "暑"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "夏は暑いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "夏は暑くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "夏は暑かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "夏は暑くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-14-3",
+   "text": "秋の森はきれいです。",
+   "pieces": [
+    {
+     "w": "秋[あき]",
+     "gloss": {
+      "en": "autumn",
+      "fr": "automne"
+     }
+    },
+    {
+     "p": "の"
+    },
+    {
+     "w": "森[もり]",
+     "gloss": {
+      "en": "forest",
+      "fr": "forêt"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "きれい",
+     "end": "です",
+     "family": "na",
+     "gloss": {
+      "en": "beautiful",
+      "fr": "beau"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The forest is beautiful in autumn.",
+    "fr": "La forêt est belle en automne."
+   },
+   "kanji": [
+    "秋",
+    "森"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "no"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "秋の森はきれいです。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "na-words",
+      "text": "秋の森はきれいじゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "na-words",
+      "text": "秋の森はきれいでした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "na-words",
+      "text": "秋の森はきれいじゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-14-4",
+   "text": "図書館で本を読みました。",
+   "pieces": [
+    {
+     "w": "図書館[としょかん]",
+     "gloss": {
+      "en": "library",
+      "fr": "bibliothèque"
+     }
+    },
+    {
+     "p": "で"
+    },
+    {
+     "w": "本[ほん]",
+     "gloss": {
+      "en": "book",
+      "fr": "livre"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "読[よ]",
+     "stem": "み",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "read",
+      "fr": "lire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I read a book at the library.",
+    "fr": "J’ai lu un livre à la bibliothèque."
+   },
+   "kanji": [
+    "図",
+    "書",
+    "館",
+    "本",
+    "読"
+   ],
+   "needs": {
+    "particles": [
+     "wo",
+     "de"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "図書館で本を読みます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "図書館で本を読みません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "図書館で本を読みました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "図書館で本を読みませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-14-5",
+   "text": "部屋が明るくないです。",
+   "pieces": [
+    {
+     "w": "部屋[へや]",
+     "gloss": {
+      "en": "room",
+      "fr": "pièce, chambre"
+     },
+     "special": true
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "明[あか]る",
+     "end": "くない",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "bright",
+      "fr": "lumineux, clair"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The room isn’t bright.",
+    "fr": "La pièce n’est pas lumineuse."
+   },
+   "kanji": [
+    "部",
+    "屋",
+    "明"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 1,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "部屋が明るいです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "部屋が明るくないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "部屋が明るかったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "部屋が明るくなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-14-6",
+   "text": "薬を飲みました。",
+   "pieces": [
+    {
+     "w": "薬[くすり]",
+     "gloss": {
+      "en": "medicine",
+      "fr": "médicament"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "飲[の]",
+     "stem": "み",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "drink",
+      "fr": "boire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I took the medicine.",
+    "fr": "J’ai pris le médicament."
+   },
+   "kanji": [
+    "薬",
+    "飲"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "薬を飲みます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "薬を飲みません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "薬を飲みました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "薬を飲みませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-15-1",
+   "text": "駅は遠くないです。",
+   "pieces": [
+    {
+     "w": "駅[えき]",
+     "gloss": {
+      "en": "station",
+      "fr": "gare"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "遠[とお]",
+     "end": "くない",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "far",
+      "fr": "loin"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "The station isn’t far.",
+    "fr": "La gare n’est pas loin."
+   },
+   "kanji": [
+    "駅",
+    "遠"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 1,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "駅は遠いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "駅は遠くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "駅は遠かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "駅は遠くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-15-2",
+   "text": "日本語を習います。",
+   "pieces": [
+    {
+     "w": "日本語[にほんご]",
+     "gloss": {
+      "en": "Japanese (language)",
+      "fr": "japonais"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "習[なら]",
+     "stem": "い",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "learn",
+      "fr": "apprendre"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I learn Japanese.",
+    "fr": "J’apprends le japonais."
+   },
+   "kanji": [
+    "日",
+    "本",
+    "語",
+    "習"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "日本語を習います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "日本語を習いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "日本語を習いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "日本語を習いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-15-3",
+   "text": "本を借りました。",
+   "pieces": [
+    {
+     "w": "本[ほん]",
+     "gloss": {
+      "en": "book",
+      "fr": "livre"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "借[か]",
+     "stem": "り",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "borrow",
+      "fr": "emprunter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I borrowed a book.",
+    "fr": "J’ai emprunté un livre."
+   },
+   "kanji": [
+    "本",
+    "借"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "本を借ります。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "本を借りません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "本を借りました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "本を借りませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-15-4",
+   "text": "日曜日に旅行しました。",
+   "pieces": [
+    {
+     "w": "日曜日[にちようび]",
+     "gloss": {
+      "en": "Sunday",
+      "fr": "dimanche"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "旅行[りょこう]",
+     "gloss": {
+      "en": "trip",
+      "fr": "voyage"
+     }
+    },
+    {
+     "w": "し",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "do",
+      "fr": "faire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I went on a trip on Sunday.",
+    "fr": "Dimanche, je suis parti en voyage."
+   },
+   "kanji": [
+    "日",
+    "曜",
+    "旅",
+    "行"
+   ],
+   "needs": {
+    "particles": [
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "日曜日に旅行します。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "日曜日に旅行しません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "日曜日に旅行しました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "日曜日に旅行しませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-15-5",
+   "text": "この服は軽いです。",
+   "pieces": [
+    {
+     "w": "この",
+     "gloss": {
+      "en": "this",
+      "fr": "ce, cette"
+     }
+    },
+    {
+     "w": "服[ふく]",
+     "gloss": {
+      "en": "clothes",
+      "fr": "vêtements"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "軽[かる]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "light",
+      "fr": "léger"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "These clothes are light.",
+    "fr": "Ces vêtements sont légers."
+   },
+   "kanji": [
+    "服",
+    "軽"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 3,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "この服は軽いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "この服は軽くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "この服は軽かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "この服は軽くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-15-6",
+   "text": "駅の近くは便利です。",
+   "pieces": [
+    {
+     "w": "駅[えき]",
+     "gloss": {
+      "en": "station",
+      "fr": "gare"
+     }
+    },
+    {
+     "p": "の"
+    },
+    {
+     "w": "近[ちか]く",
+     "gloss": {
+      "en": "nearby",
+      "fr": "les environs"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "便利[べんり]",
+     "end": "です",
+     "family": "na",
+     "gloss": {
+      "en": "convenient",
+      "fr": "pratique"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "It’s handy near the station.",
+    "fr": "Près de la gare, c’est pratique."
+   },
+   "kanji": [
+    "駅",
+    "近",
+    "便",
+    "利"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "no"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "駅の近くは便利です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "na-words",
+      "text": "駅の近くは便利じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "na-words",
+      "text": "駅の近くは便利でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "na-words",
+      "text": "駅の近くは便利じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-16-1",
+   "text": "お茶を飲みますか。",
+   "pieces": [
+    {
+     "w": "お茶[ちゃ]",
+     "gloss": {
+      "en": "tea",
+      "fr": "thé"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "飲[の]",
+     "stem": "み",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "drink",
+      "fr": "boire"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Would you like some tea?",
+    "fr": "Tu veux du thé ?"
+   },
+   "kanji": [
+    "茶",
+    "飲"
+   ],
+   "needs": {
+    "particles": [
+     "ka",
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "お茶を飲みますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "お茶を飲みませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "お茶を飲みましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "お茶を飲みませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-16-2",
+   "text": "昼ご飯を食べました。",
+   "pieces": [
+    {
+     "w": "昼[ひる]ご飯[はん]",
+     "gloss": {
+      "en": "lunch",
+      "fr": "déjeuner"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "食[た]",
+     "stem": "べ",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "eat",
+      "fr": "manger"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I had lunch.",
+    "fr": "J’ai déjeuné."
+   },
+   "kanji": [
+    "昼",
+    "飯",
+    "食"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "昼ご飯を食べます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "昼ご飯を食べません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "昼ご飯を食べました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "昼ご飯を食べませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-16-3",
+   "text": "毎日日本語を勉強します。",
+   "pieces": [
+    {
+     "w": "毎日[まいにち]",
+     "gloss": {
+      "en": "every day",
+      "fr": "tous les jours"
+     }
+    },
+    {
+     "w": "日本語[にほんご]",
+     "gloss": {
+      "en": "Japanese (language)",
+      "fr": "japonais"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "勉強[べんきょう]",
+     "gloss": {
+      "en": "study",
+      "fr": "étude"
+     }
+    },
+    {
+     "w": "し",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "do",
+      "fr": "faire"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I study Japanese every day.",
+    "fr": "J’étudie le japonais tous les jours."
+   },
+   "kanji": [
+    "毎",
+    "日",
+    "本",
+    "語",
+    "勉",
+    "強"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "毎日日本語を勉強します。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "毎日日本語を勉強しません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "毎日日本語を勉強しました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "毎日日本語を勉強しませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-16-4",
+   "text": "冬は夜が長いです。",
+   "pieces": [
+    {
+     "w": "冬[ふゆ]",
+     "gloss": {
+      "en": "winter",
+      "fr": "hiver"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "夜[よる]",
+     "gloss": {
+      "en": "night",
+      "fr": "nuit"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "長[なが]",
+     "end": "い",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "long",
+      "fr": "long"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "In winter, the nights are long.",
+    "fr": "En hiver, les nuits sont longues."
+   },
+   "kanji": [
+    "冬",
+    "夜",
+    "長"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ga"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "冬は夜が長いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "冬は夜が長くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "冬は夜が長かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "冬は夜が長くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-16-5",
+   "text": "友だちに本を貸しました。",
+   "pieces": [
+    {
+     "w": "友[とも]だち",
+     "gloss": {
+      "en": "friend",
+      "fr": "ami"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "本[ほん]",
+     "gloss": {
+      "en": "book",
+      "fr": "livre"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "貸[か]",
+     "stem": "し",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "lend",
+      "fr": "prêter"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I lent a book to a friend.",
+    "fr": "J’ai prêté un livre à un ami."
+   },
+   "kanji": [
+    "友",
+    "本",
+    "貸"
+   ],
+   "needs": {
+    "particles": [
+     "wo",
+     "ni"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "友だちに本を貸します。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "友だちに本を貸しません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "友だちに本を貸しました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "友だちに本を貸しませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-16-6",
+   "text": "食堂は何時に開きますか。",
+   "pieces": [
+    {
+     "w": "食堂[しょくどう]",
+     "gloss": {
+      "en": "dining hall",
+      "fr": "cantine"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "何時[なんじ]",
+     "gloss": {
+      "en": "what time",
+      "fr": "quelle heure"
+     }
+    },
+    {
+     "p": "に"
+    },
+    {
+     "w": "開[あ]",
+     "stem": "き",
+     "end": "ます",
+     "family": "verb",
+     "gloss": {
+      "en": "open",
+      "fr": "ouvrir"
+     }
+    },
+    {
+     "p": "か"
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "What time does the dining hall open?",
+    "fr": "La cantine ouvre à quelle heure ?"
+   },
+   "kanji": [
+    "食",
+    "堂",
+    "何",
+    "時",
+    "開"
+   ],
+   "needs": {
+    "particles": [
+     "wa",
+     "ka",
+     "ni"
+    ],
+    "endings": [
+     "masu"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 0,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "食堂は何時に開きますか。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "食堂は何時に開きませんか。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "食堂は何時に開きましたか。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "食堂は何時に開きませんでしたか。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-17-1",
+   "text": "兄は大学生です。",
+   "pieces": [
+    {
+     "w": "兄[あに]",
+     "gloss": {
+      "en": "my older brother",
+      "fr": "mon grand frère"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "大学生[だいがくせい]",
+     "end": "です",
+     "family": "thing",
+     "gloss": {
+      "en": "university student",
+      "fr": "étudiant"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "My older brother is a university student.",
+    "fr": "Mon grand frère est étudiant."
+   },
+   "kanji": [
+    "兄",
+    "大",
+    "学",
+    "生"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "兄は大学生です。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "things",
+      "text": "兄は大学生じゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "things",
+      "text": "兄は大学生でした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "things",
+      "text": "兄は大学生じゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-17-2",
+   "text": "犬が好きです。",
+   "pieces": [
+    {
+     "w": "犬[いぬ]",
+     "gloss": {
+      "en": "dog",
+      "fr": "chien"
+     }
+    },
+    {
+     "p": "が"
+    },
+    {
+     "w": "好[す]き",
+     "end": "です",
+     "family": "na",
+     "gloss": {
+      "en": "like",
+      "fr": "aimer"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I like dogs.",
+    "fr": "J’aime les chiens."
+   },
+   "kanji": [
+    "犬",
+    "好"
+   ],
+   "needs": {
+    "particles": [
+     "ga"
+    ],
+    "endings": [
+     "desu"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 0,
+    "forms": [
+     {
+      "end": "です",
+      "needs": "desu",
+      "text": "犬が好きです。"
+     },
+     {
+      "end": "じゃないです",
+      "needs": "na-words",
+      "text": "犬が好きじゃないです。"
+     },
+     {
+      "end": "でした",
+      "needs": "na-words",
+      "text": "犬が好きでした。"
+     },
+     {
+      "end": "じゃなかったです",
+      "needs": "na-words",
+      "text": "犬が好きじゃなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-17-3",
+   "text": "今日は寒かったです。",
+   "pieces": [
+    {
+     "w": "今日[きょう]",
+     "gloss": {
+      "en": "today",
+      "fr": "aujourd’hui"
+     },
+     "special": true
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "寒[さむ]",
+     "end": "かった",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "cold",
+      "fr": "froid"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "It was cold today.",
+    "fr": "Il a fait froid aujourd’hui."
+   },
+   "kanji": [
+    "今",
+    "日",
+    "寒"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "今日は寒いです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "今日は寒くないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "今日は寒かったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "今日は寒くなかったです。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-17-4",
+   "text": "手を洗いました。",
+   "pieces": [
+    {
+     "w": "手[て]",
+     "gloss": {
+      "en": "hand",
+      "fr": "main"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "洗[あら]",
+     "stem": "い",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "wash",
+      "fr": "laver"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I washed my hands.",
+    "fr": "Je me suis lavé les mains."
+   },
+   "kanji": [
+    "手",
+    "洗"
+   ],
+   "needs": {
+    "particles": [
+     "wo"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "手を洗います。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "手を洗いません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "手を洗いました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "手を洗いませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-17-5",
+   "text": "妹と魚を見ました。",
+   "pieces": [
+    {
+     "w": "妹[いもうと]",
+     "gloss": {
+      "en": "my little sister",
+      "fr": "ma petite sœur"
+     }
+    },
+    {
+     "p": "と"
+    },
+    {
+     "w": "魚[さかな]",
+     "gloss": {
+      "en": "fish",
+      "fr": "poissons"
+     }
+    },
+    {
+     "p": "を"
+    },
+    {
+     "w": "見[み]",
+     "end": "ました",
+     "family": "verb",
+     "gloss": {
+      "en": "see, watch",
+      "fr": "voir, regarder"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "I watched the fish with my little sister.",
+    "fr": "J’ai regardé les poissons avec ma petite sœur."
+   },
+   "kanji": [
+    "妹",
+    "魚",
+    "見"
+   ],
+   "needs": {
+    "particles": [
+     "wo",
+     "to"
+    ],
+    "endings": [
+     "mashita"
+    ]
+   },
+   "check": {
+    "piece": 4,
+    "right": 2,
+    "forms": [
+     {
+      "end": "ます",
+      "needs": "masu",
+      "text": "妹と魚を見ます。"
+     },
+     {
+      "end": "ません",
+      "needs": "masen",
+      "text": "妹と魚を見ません。"
+     },
+     {
+      "end": "ました",
+      "needs": "mashita",
+      "text": "妹と魚を見ました。"
+     },
+     {
+      "end": "ませんでした",
+      "needs": "masendeshita",
+      "text": "妹と魚を見ませんでした。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "n4-17-6",
+   "text": "漢字は難しくないです。",
+   "pieces": [
+    {
+     "w": "漢字[かんじ]",
+     "gloss": {
+      "en": "kanji",
+      "fr": "kanji"
+     }
+    },
+    {
+     "p": "は"
+    },
+    {
+     "w": "難[むずか]し",
+     "end": "くない",
+     "tail": "です",
+     "family": "i",
+     "gloss": {
+      "en": "difficult",
+      "fr": "difficile"
+     }
+    },
+    {
+     "x": "。"
+    }
+   ],
+   "meaning": {
+    "en": "Kanji aren’t hard.",
+    "fr": "Les kanji, ce n’est pas difficile."
+   },
+   "kanji": [
+    "漢",
+    "字",
+    "難"
+   ],
+   "needs": {
+    "particles": [
+     "wa"
+    ],
+    "endings": [
+     "i-words"
+    ]
+   },
+   "check": {
+    "piece": 2,
+    "right": 1,
+    "forms": [
+     {
+      "end": "い",
+      "needs": "i-words",
+      "text": "漢字は難しいです。"
+     },
+     {
+      "end": "くない",
+      "needs": "i-words",
+      "text": "漢字は難しくないです。"
+     },
+     {
+      "end": "かった",
+      "needs": "i-words",
+      "text": "漢字は難しかったです。"
+     },
+     {
+      "end": "くなかった",
+      "needs": "i-words",
+      "text": "漢字は難しくなかったです。"
+     }
+    ]
+   }
+  }
+ ]
+}

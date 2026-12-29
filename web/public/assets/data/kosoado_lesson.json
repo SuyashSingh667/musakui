@@ -1,0 +1,1109 @@
+{
+  "version": 2,
+  "text": {
+    "title": {
+      "en": "One pattern, 40 words",
+      "fr": "Un seul schéma, 40 mots"
+    },
+    "intro": {
+      "en": "Five short videos, one pattern, 40 everyday words. Each step adds 8 words to your table.",
+      "fr": "Cinq courtes vidéos, un seul schéma, 40 mots de tous les jours. Chaque étape ajoute 8 mots à votre tableau."
+    },
+    "pathLabel": {
+      "en": "こ・そ・あ・ど · One pattern, 40 words",
+      "fr": "こ・そ・あ・ど · Un seul schéma, 40 mots"
+    }
+  },
+  "columns": [
+    {
+      "start": "こ",
+      "en": "near me",
+      "fr": "près de moi"
+    },
+    {
+      "start": "そ",
+      "en": "near you",
+      "fr": "près de vous"
+    },
+    {
+      "start": "あ",
+      "en": "over there",
+      "fr": "là-bas"
+    },
+    {
+      "start": "ど",
+      "en": "which?",
+      "fr": "lequel ?"
+    }
+  ],
+  "rows": [
+    {
+      "id": "things",
+      "title": {
+        "en": "Things",
+        "fr": "Les choses"
+      },
+      "words": [
+        {
+          "kana": "これ",
+          "en": "this one",
+          "fr": "celui-ci"
+        },
+        {
+          "kana": "それ",
+          "en": "that one",
+          "fr": "celui-là"
+        },
+        {
+          "kana": "あれ",
+          "en": "that one over there",
+          "fr": "celui-là, là-bas"
+        },
+        {
+          "kana": "どれ",
+          "en": "which one?",
+          "fr": "lequel ?"
+        }
+      ],
+      "note": {
+        "en": "Between just two, it's どっち (politely どちら), not どれ. これ can already mean several things; in writing you'll also see これら (but never どれら).",
+        "fr": "Entre deux seulement, on dit どっち (poli : どちら), pas どれ. これ peut déjà désigner plusieurs choses ; à l'écrit, on voit aussi これら (mais jamais どれら)."
+      },
+      "example": {
+        "ja": "これは なに？",
+        "en": "What's this?",
+        "fr": "Qu'est-ce que c'est ?"
+      },
+      "step": 1
+    },
+    {
+      "id": "places",
+      "title": {
+        "en": "Places",
+        "fr": "Les lieux"
+      },
+      "words": [
+        {
+          "kana": "ここ",
+          "en": "here",
+          "fr": "ici"
+        },
+        {
+          "kana": "そこ",
+          "en": "there",
+          "fr": "là"
+        },
+        {
+          "kana": "あそこ",
+          "en": "over there",
+          "fr": "là-bas"
+        },
+        {
+          "kana": "どこ",
+          "en": "where?",
+          "fr": "où ?"
+        }
+      ],
+      "note": {
+        "en": "あそこ, not あこ: the one word that breaks the pattern.",
+        "fr": "あそこ, et non あこ : le seul mot qui sort du schéma."
+      },
+      "example": {
+        "ja": "トイレは どこですか？",
+        "en": "Where's the toilet?",
+        "fr": "Où sont les toilettes ?"
+      },
+      "step": 1
+    },
+    {
+      "id": "noun",
+      "title": {
+        "en": "This + a noun",
+        "fr": "Ce + un nom"
+      },
+      "words": [
+        {
+          "kana": "この",
+          "en": "this …",
+          "fr": "ce … -ci"
+        },
+        {
+          "kana": "その",
+          "en": "that …",
+          "fr": "ce … -là"
+        },
+        {
+          "kana": "あの",
+          "en": "that … over there",
+          "fr": "ce … là-bas"
+        },
+        {
+          "kana": "どの",
+          "en": "which …?",
+          "fr": "quel … ?"
+        }
+      ],
+      "note": {
+        "en": "Always followed by a noun: この りんご, this apple.",
+        "fr": "Toujours suivi d'un nom : この りんご, cette pomme."
+      },
+      "example": {
+        "ja": "この りんご、おいしい！",
+        "en": "This apple is delicious!",
+        "fr": "Cette pomme est délicieuse !"
+      },
+      "step": 2
+    },
+    {
+      "id": "way",
+      "title": {
+        "en": "Like this",
+        "fr": "Comme ceci"
+      },
+      "words": [
+        {
+          "kana": "こう",
+          "en": "like this",
+          "fr": "comme ceci"
+        },
+        {
+          "kana": "そう",
+          "en": "like that",
+          "fr": "comme ça"
+        },
+        {
+          "kana": "ああ",
+          "en": "like that, over there",
+          "fr": "comme ça, là-bas"
+        },
+        {
+          "kana": "どう",
+          "en": "how?",
+          "fr": "comment ?"
+        }
+      ],
+      "note": {
+        "en": "そう is the one in そうですね, “that's right”. Add やって for how it's done: こうやって, “like this”; どうやって, “how?”. And どうして means “why?”.",
+        "fr": "そう, c'est celui de そうですね, « c'est vrai ». Ajoutez やって pour la façon de faire : こうやって, « comme ceci » ; どうやって, « comment ? ». Et どうして veut dire « pourquoi ? »."
+      },
+      "example": {
+        "ja": "そうですね。",
+        "en": "That's right.",
+        "fr": "C'est vrai."
+      },
+      "step": 2
+    },
+    {
+      "id": "polite",
+      "title": {
+        "en": "Directions (polite)",
+        "fr": "Les directions (poli)"
+      },
+      "words": [
+        {
+          "kana": "こちら",
+          "en": "this way",
+          "fr": "par ici"
+        },
+        {
+          "kana": "そちら",
+          "en": "that way",
+          "fr": "par là"
+        },
+        {
+          "kana": "あちら",
+          "en": "that way, over there",
+          "fr": "par là-bas"
+        },
+        {
+          "kana": "どちら",
+          "en": "which way? which of two?",
+          "fr": "par où ? lequel des deux ?"
+        }
+      ],
+      "note": {
+        "en": "Politely, it also means a person: こちらは たなかさんです, “this is Mr Tanaka”. The polite “who?” is どなた; its old partner あなた, “over there”, now means “you”.",
+        "fr": "Poliment, il désigne aussi une personne : こちらは たなかさんです, « voici M. Tanaka ». Le « qui ? » poli, c'est どなた ; son vieux cousin あなた, « là-bas », veut aujourd'hui dire « vous »."
+      },
+      "example": {
+        "ja": "こちらへ どうぞ。",
+        "en": "This way, please.",
+        "fr": "Par ici, je vous prie."
+      },
+      "step": 3
+    },
+    {
+      "id": "casual",
+      "title": {
+        "en": "Directions (casual)",
+        "fr": "Les directions (familier)"
+      },
+      "words": [
+        {
+          "kana": "こっち",
+          "en": "this way",
+          "fr": "par ici"
+        },
+        {
+          "kana": "そっち",
+          "en": "that way",
+          "fr": "par là"
+        },
+        {
+          "kana": "あっち",
+          "en": "that way, over there",
+          "fr": "par là-bas"
+        },
+        {
+          "kana": "どっち",
+          "en": "which of the two?",
+          "fr": "lequel des deux ?"
+        }
+      ],
+      "note": {
+        "en": "The everyday form of the row above.",
+        "fr": "La forme de tous les jours de la ligne du dessus."
+      },
+      "example": {
+        "ja": "どっちが いい？",
+        "en": "Which one do you want?",
+        "fr": "Tu préfères lequel ?"
+      },
+      "step": 3
+    },
+    {
+      "id": "kind",
+      "title": {
+        "en": "This kind of, with feeling",
+        "fr": "Ce genre de, avec émotion"
+      },
+      "words": [
+        {
+          "kana": "こんな",
+          "en": "this kind of",
+          "fr": "un … comme celui-ci"
+        },
+        {
+          "kana": "そんな",
+          "en": "that kind of",
+          "fr": "un … comme celui-là"
+        },
+        {
+          "kana": "あんな",
+          "en": "that kind of, over there",
+          "fr": "un … comme celui-là, là-bas"
+        },
+        {
+          "kana": "どんな",
+          "en": "what kind of?",
+          "fr": "quel genre de ?"
+        }
+      ],
+      "note": {
+        "en": "On its own, a shocked そんな！ means “no way!”.",
+        "fr": "Tout seul, un そんな！ stupéfait veut dire « pas possible ! »."
+      },
+      "example": {
+        "ja": "どんな たべものが すき？",
+        "en": "What kind of food do you like?",
+        "fr": "Tu aimes quel genre de plats ?"
+      },
+      "step": 4
+    },
+    {
+      "id": "guys",
+      "title": {
+        "en": "Guys (rough!)",
+        "fr": "Les gars (très familier !)"
+      },
+      "words": [
+        {
+          "kana": "こいつ",
+          "en": "this guy",
+          "fr": "ce gars-ci"
+        },
+        {
+          "kana": "そいつ",
+          "en": "that guy",
+          "fr": "ce gars-là"
+        },
+        {
+          "kana": "あいつ",
+          "en": "that guy over there",
+          "fr": "ce gars, là-bas"
+        },
+        {
+          "kana": "どいつ",
+          "en": "which guy?",
+          "fr": "quel gars ?"
+        }
+      ],
+      "note": {
+        "en": "Rough: only with friends, or for a cute pet. どいつ sounds like ドイツ, Germany.",
+        "fr": "Familier, voire grossier : seulement entre amis, ou pour un animal mignon. どいつ sonne comme ドイツ, l'Allemagne."
+      },
+      "example": {
+        "ja": "こいつ、かわいい！",
+        "en": "This little guy is so cute!",
+        "fr": "Il est trop mignon, celui-là !"
+      },
+      "step": 4
+    },
+    {
+      "id": "plain",
+      "title": {
+        "en": "This kind of",
+        "fr": "Ce genre de"
+      },
+      "words": [
+        {
+          "kana": "こういう",
+          "en": "this kind of",
+          "fr": "ce genre de"
+        },
+        {
+          "kana": "そういう",
+          "en": "that kind of",
+          "fr": "ce genre-là"
+        },
+        {
+          "kana": "ああいう",
+          "en": "that kind of, over there",
+          "fr": "ce genre-là, là-bas"
+        },
+        {
+          "kana": "どういう",
+          "en": "what kind of?",
+          "fr": "quel genre de ?"
+        }
+      ],
+      "note": {
+        "en": "The neutral twin of こんな, which often adds a feeling, like surprise or a complaint.",
+        "fr": "La version neutre de こんな, qui ajoute souvent une émotion, comme la surprise ou un reproche."
+      },
+      "example": {
+        "ja": "どういう いみ？",
+        "en": "What does it mean?",
+        "fr": "Ça veut dire quoi ?"
+      },
+      "step": 5
+    },
+    {
+      "id": "much",
+      "title": {
+        "en": "This much",
+        "fr": "À ce point"
+      },
+      "words": [
+        {
+          "kana": "こんなに",
+          "en": "this much",
+          "fr": "à ce point"
+        },
+        {
+          "kana": "そんなに",
+          "en": "that much",
+          "fr": "tant que ça"
+        },
+        {
+          "kana": "あんなに",
+          "en": "that much (back then)",
+          "fr": "tellement (à l'époque)"
+        },
+        {
+          "kana": "どんなに",
+          "en": "however much",
+          "fr": "peu importe à quel point"
+        }
+      ],
+      "note": {
+        "en": "どんなに is mostly “no matter how”: どんなに がんばっても, “no matter how hard I try”.",
+        "fr": "どんなに veut surtout dire « peu importe à quel point » : どんなに がんばっても, « malgré tous mes efforts »."
+      },
+      "example": {
+        "ja": "そんなに たべるの？",
+        "en": "You're eating that much?",
+        "fr": "Tu manges autant que ça ?"
+      },
+      "step": 5
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Things and places",
+        "fr": "Les choses et les lieux"
+      },
+      "video": "part1.mp4",
+      "poster": "part1.jpg",
+      "duration": 29.0,
+      "rows": [
+        "things",
+        "places"
+      ],
+      "lines": [
+        {
+          "start": 0.2,
+          "end": 3.2,
+          "en": "Japanese has two kinds of “that”.",
+          "fr": "Le japonais a deux façons de dire « ça »."
+        },
+        {
+          "start": 3.63,
+          "end": 5.97,
+          "en": "Near me, this is これ.",
+          "fr": "Près de moi, « ceci », c'est これ."
+        },
+        {
+          "start": 6.27,
+          "end": 8.67,
+          "en": "Near you, that is それ.",
+          "fr": "Près de vous, « cela », c'est それ."
+        },
+        {
+          "start": 8.97,
+          "end": 11.7,
+          "en": "Far from us both, that is あれ.",
+          "fr": "Loin de nous deux, c'est あれ."
+        },
+        {
+          "start": 12.07,
+          "end": 13.87,
+          "en": "And which one? どれ.",
+          "fr": "Et lequel ? どれ."
+        },
+        {
+          "start": 14.37,
+          "end": 17.1,
+          "en": "Notice the pattern? Ko, so, a, do.",
+          "fr": "Vous voyez le schéma ? Ko, so, a, do."
+        },
+        {
+          "start": 17.53,
+          "end": 20.43,
+          "en": "Now swap the ending, and you get places.",
+          "fr": "Changez la fin, et vous obtenez des lieux."
+        },
+        {
+          "start": 20.73,
+          "end": 26.23,
+          "en": "ここ here, そこ there, あそこ over there, and どこ: where?",
+          "fr": "ここ ici, そこ là, あそこ là-bas, et どこ : où ?"
+        },
+        {
+          "start": 26.7,
+          "end": 28.43,
+          "en": "Eight words, one pattern.",
+          "fr": "Huit mots, un seul schéma."
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": {
+            "en": "Your friend is holding something. To ask “what's that?”, which word do you start with?",
+            "fr": "Votre ami tient quelque chose. Pour demander « c'est quoi, ça ? », par quel mot commencez-vous ?"
+          },
+          "options": [
+            {
+              "ja": "それ",
+              "ro": "sore"
+            },
+            {
+              "ja": "これ",
+              "ro": "kore"
+            },
+            {
+              "ja": "あれ",
+              "ro": "are"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "そ: it's near your friend. それは なに？ (sore wa nani)",
+            "fr": "そ : c'est près de votre ami. それは なに？ (sore wa nani)"
+          }
+        },
+        {
+          "prompt": {
+            "en": "You're looking for the station. Which word means “where?”",
+            "fr": "Vous cherchez la gare. Quel mot veut dire « où ? »"
+          },
+          "options": [
+            {
+              "ja": "ここ",
+              "ro": "koko"
+            },
+            {
+              "ja": "あそこ",
+              "ro": "asoko"
+            },
+            {
+              "ja": "どこ",
+              "ro": "doko"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "ど asks the question: えきは どこですか？ (eki wa doko desu ka), “where's the station?”",
+            "fr": "ど pose la question : えきは どこですか？ (eki wa doko desu ka), « où est la gare ? »"
+          }
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "This apple, like this",
+        "fr": "Cette pomme, comme ceci"
+      },
+      "video": "part2.mp4",
+      "poster": "part2.jpg",
+      "duration": 37.53,
+      "rows": [
+        "noun",
+        "way"
+      ],
+      "lines": [
+        {
+          "start": 0.2,
+          "end": 5.47,
+          "en": "If you know これ, それ, あれ, どれ, you already know eight more words.",
+          "fr": "Si vous connaissez これ, それ, あれ, どれ, vous connaissez déjà huit mots de plus."
+        },
+        {
+          "start": 5.93,
+          "end": 9.63,
+          "en": "Swap the れ for の, and name the thing.",
+          "fr": "Remplacez le れ par の, et nommez la chose."
+        },
+        {
+          "start": 10.17,
+          "end": 11.93,
+          "en": "この りんご: this apple.",
+          "fr": "この りんご : cette pomme."
+        },
+        {
+          "start": 12.23,
+          "end": 14.67,
+          "en": "その りんご: that apple, near you.",
+          "fr": "その りんご : cette pomme, près de vous."
+        },
+        {
+          "start": 14.97,
+          "end": 17.33,
+          "en": "あの りんご: that apple over there.",
+          "fr": "あの りんご : cette pomme, là-bas."
+        },
+        {
+          "start": 17.67,
+          "end": 19.87,
+          "en": "And どの りんご? Which apple?",
+          "fr": "Et どの りんご ? Quelle pomme ?"
+        },
+        {
+          "start": 20.37,
+          "end": 22.73,
+          "en": "Now stretch the first sound.",
+          "fr": "Maintenant, allongez le premier son."
+        },
+        {
+          "start": 23.03,
+          "end": 24.5,
+          "en": "こう: like this.",
+          "fr": "こう : comme ceci."
+        },
+        {
+          "start": 24.77,
+          "end": 26.27,
+          "en": "そう: like that.",
+          "fr": "そう : comme ça."
+        },
+        {
+          "start": 26.5,
+          "end": 28.53,
+          "en": "ああ: like that, over there.",
+          "fr": "ああ : comme ça, là-bas."
+        },
+        {
+          "start": 28.83,
+          "end": 30.4,
+          "en": "And どう: how?",
+          "fr": "Et どう : comment ?"
+        },
+        {
+          "start": 30.83,
+          "end": 34.1,
+          "en": "Yes, that's the そう in そうですね.",
+          "fr": "Oui, c'est le そう de そうですね."
+        },
+        {
+          "start": 34.6,
+          "end": 37.1,
+          "en": "Quick test: how do you say “which apple”?",
+          "fr": "Petit test : comment dire « quelle pomme » ?"
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": {
+            "en": "How do you say “which apple”?",
+            "fr": "Comment dire « quelle pomme » ?"
+          },
+          "options": [
+            {
+              "ja": "この りんご",
+              "ro": "kono ringo"
+            },
+            {
+              "ja": "どの りんご",
+              "ro": "dono ringo"
+            },
+            {
+              "ja": "あの りんご",
+              "ro": "ano ringo"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "ど asks which one: どの りんご？ (dono ringo)",
+            "fr": "ど pose la question : どの りんご？ (dono ringo)"
+          }
+        },
+        {
+          "prompt": {
+            "en": "Your teacher says it's hot today. You agree: “___ ですね” (“that's right”). Which word fits?",
+            "fr": "Votre professeur dit qu'il fait chaud aujourd'hui. Vous êtes d'accord : « ___ ですね » (« c'est vrai »). Quel mot convient ?"
+          },
+          "options": [
+            {
+              "ja": "そう",
+              "ro": "sō"
+            },
+            {
+              "ja": "こう",
+              "ro": "kō"
+            },
+            {
+              "ja": "どう",
+              "ro": "dō"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "そうですね (sō desu ne): “that's right”. You'll hear it all day in Japan.",
+            "fr": "そうですね (sō desu ne) : « c'est vrai ». Vous l'entendrez toute la journée au Japon."
+          }
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "This way",
+        "fr": "Par ici"
+      },
+      "video": "part3.mp4",
+      "poster": "part3.jpg",
+      "duration": 38.3,
+      "rows": [
+        "polite",
+        "casual"
+      ],
+      "lines": [
+        {
+          "start": 0.2,
+          "end": 5.97,
+          "en": "If you know これ, それ, あれ, どれ, you already know eight more words.",
+          "fr": "Si vous connaissez これ, それ, あれ, どれ, vous connaissez déjà huit mots de plus."
+        },
+        {
+          "start": 6.43,
+          "end": 9.9,
+          "en": "Swap the れ for ちら, and point the way.",
+          "fr": "Remplacez le れ par ちら, et indiquez la direction."
+        },
+        {
+          "start": 10.4,
+          "end": 11.9,
+          "en": "こちら: this way.",
+          "fr": "こちら : par ici."
+        },
+        {
+          "start": 12.2,
+          "end": 14.13,
+          "en": "そちら: that way, near you.",
+          "fr": "そちら : par là, près de vous."
+        },
+        {
+          "start": 14.43,
+          "end": 16.37,
+          "en": "あちら: that way, over there.",
+          "fr": "あちら : par là-bas."
+        },
+        {
+          "start": 16.7,
+          "end": 18.5,
+          "en": "And どちら? Which way?",
+          "fr": "Et どちら ? Par où ?"
+        },
+        {
+          "start": 19.0,
+          "end": 22.9,
+          "en": "At a restaurant, staff will say こちらへどうぞ: this way, please.",
+          "fr": "Au restaurant, on vous dira こちらへどうぞ : par ici, je vous prie."
+        },
+        {
+          "start": 23.4,
+          "end": 26.53,
+          "en": "Now make it casual: こちら becomes こっち.",
+          "fr": "En version familière, こちら devient こっち."
+        },
+        {
+          "start": 26.83,
+          "end": 29.8,
+          "en": "Then そっち, あっち, and どっち.",
+          "fr": "Puis そっち, あっち et どっち."
+        },
+        {
+          "start": 30.3,
+          "end": 34.13,
+          "en": "And when you choose between two, it's not どれ. It's どっち.",
+          "fr": "Et pour choisir entre deux, ce n'est pas どれ. C'est どっち."
+        },
+        {
+          "start": 34.63,
+          "end": 37.87,
+          "en": "Quick test: coffee or tea? How do you ask “which one”?",
+          "fr": "Petit test : café ou thé ? Comment demander « lequel » ?"
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": {
+            "en": "Coffee or tea? How do you ask “which one?”",
+            "fr": "Café ou thé ? Comment demander « lequel ? »"
+          },
+          "options": [
+            {
+              "ja": "どれ",
+              "ro": "dore"
+            },
+            {
+              "ja": "どっち",
+              "ro": "dotchi"
+            },
+            {
+              "ja": "あっち",
+              "ro": "atchi"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "Between just two, it's どっち: コーヒーと おちゃ、どっち？ (kōhī to ocha, dotchi)",
+            "fr": "Entre deux seulement, c'est どっち : コーヒーと おちゃ、どっち？ (kōhī to ocha, dotchi)"
+          }
+        },
+        {
+          "prompt": {
+            "en": "At a restaurant, the staff say こちらへ どうぞ. What does it mean?",
+            "fr": "Au restaurant, on vous dit こちらへ どうぞ. Qu'est-ce que ça veut dire ?"
+          },
+          "options": [
+            {
+              "en": "Which way is it?",
+              "fr": "C'est par où ?"
+            },
+            {
+              "en": "Over there, please.",
+              "fr": "Là-bas, je vous prie."
+            },
+            {
+              "en": "This way, please.",
+              "fr": "Par ici, je vous prie."
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "こ is near the speaker: こちら is the polite “this way”.",
+            "fr": "こ, c'est près de celui qui parle : こちら est le « par ici » poli."
+          }
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "What kind, and that guy",
+        "fr": "Quel genre, et ce gars-là"
+      },
+      "video": "part4.mp4",
+      "poster": "part4.jpg",
+      "duration": 44.6,
+      "rows": [
+        "kind",
+        "guys"
+      ],
+      "lines": [
+        {
+          "start": 0.2,
+          "end": 5.53,
+          "en": "If you know これ, それ, あれ, どれ, you already know eight more words.",
+          "fr": "Si vous connaissez これ, それ, あれ, どれ, vous connaissez déjà huit mots de plus."
+        },
+        {
+          "start": 5.97,
+          "end": 9.83,
+          "en": "Swap the れ for んな, and say what kind.",
+          "fr": "Remplacez le れ par んな, et dites de quel genre."
+        },
+        {
+          "start": 10.33,
+          "end": 12.67,
+          "en": "こんな りんご: an apple like this.",
+          "fr": "こんな りんご : une pomme comme celle-ci."
+        },
+        {
+          "start": 12.97,
+          "end": 15.93,
+          "en": "そんな りんご: an apple like that, near you.",
+          "fr": "そんな りんご : une pomme comme celle-là, près de vous."
+        },
+        {
+          "start": 16.23,
+          "end": 19.1,
+          "en": "あんな りんご: an apple like that, over there.",
+          "fr": "あんな りんご : une pomme comme celle-là, là-bas."
+        },
+        {
+          "start": 19.43,
+          "end": 22.03,
+          "en": "And どんな りんご? What kind of apple?",
+          "fr": "Et どんな りんご ? Quel genre de pomme ?"
+        },
+        {
+          "start": 22.53,
+          "end": 26.13,
+          "en": "In anime, a shocked そんな！ means: no way!",
+          "fr": "Dans les animés, un そんな！ stupéfait veut dire : pas possible !"
+        },
+        {
+          "start": 26.63,
+          "end": 30.67,
+          "en": "Now swap in いつ, and you get people. Careful, it's rough.",
+          "fr": "Mettez いつ à la place, et vous obtenez des gens. Attention, c'est très familier."
+        },
+        {
+          "start": 31.03,
+          "end": 35.7,
+          "en": "こいつ, this guy. そいつ, that guy. あいつ, that guy over there.",
+          "fr": "こいつ, ce gars-ci. そいつ, ce gars-là. あいつ, ce gars, là-bas."
+        },
+        {
+          "start": 36.1,
+          "end": 40.17,
+          "en": "And どいつ? Which guy? It sounds just like ドイツ: Germany.",
+          "fr": "Et どいつ ? Quel gars ? Ça sonne exactement comme ドイツ : l'Allemagne."
+        },
+        {
+          "start": 40.67,
+          "end": 44.17,
+          "en": "Quick test: how do you ask “what kind of food do you like?”",
+          "fr": "Petit test : comment demander « tu aimes quel genre de plats ? »"
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": {
+            "en": "To ask “what kind of food do you like?”, which word do you start with?",
+            "fr": "Pour demander « tu aimes quel genre de plats ? », par quel mot commencez-vous ?"
+          },
+          "options": [
+            {
+              "ja": "こんな",
+              "ro": "konna"
+            },
+            {
+              "ja": "どんな",
+              "ro": "donna"
+            },
+            {
+              "ja": "あいつ",
+              "ro": "aitsu"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "ど asks: どんな たべものが すき？ (donna tabemono ga suki)",
+            "fr": "ど pose la question : どんな たべものが すき？ (donna tabemono ga suki)"
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which one is too rough to say about your teacher?",
+            "fr": "Lequel est trop familier pour parler de votre professeur ?"
+          },
+          "options": [
+            {
+              "ja": "あの せんせい",
+              "ro": "ano sensei",
+              "en": "that teacher",
+              "fr": "ce professeur"
+            },
+            {
+              "ja": "あちら",
+              "ro": "achira",
+              "en": "that person, polite",
+              "fr": "cette personne-là, poli"
+            },
+            {
+              "ja": "あいつ",
+              "ro": "aitsu",
+              "en": "that guy",
+              "fr": "ce gars-là"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "あいつ is very rough: keep the いつ words for close friends, or a cute pet. あの せんせい is fine, and あちら is the polite one.",
+            "fr": "あいつ est très familier : gardez les mots en いつ pour vos amis proches, ou un animal mignon. あの せんせい convient très bien, et あちら est la version polie."
+          }
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "This kind of, this much",
+        "fr": "Ce genre de, à ce point"
+      },
+      "video": "part5.mp4",
+      "poster": "part5.jpg",
+      "duration": 44.93,
+      "rows": [
+        "plain",
+        "much"
+      ],
+      "lines": [
+        {
+          "start": 0.2,
+          "end": 5.3,
+          "en": "If you know こう, そう, ああ, どう, you already know eight more words.",
+          "fr": "Si vous connaissez こう, そう, ああ, どう, vous connaissez déjà huit mots de plus."
+        },
+        {
+          "start": 5.73,
+          "end": 8.5,
+          "en": "Just add いう, and say what kind.",
+          "fr": "Ajoutez simplement いう, et dites de quel genre."
+        },
+        {
+          "start": 9.0,
+          "end": 11.57,
+          "en": "こういう りんご: an apple like this.",
+          "fr": "こういう りんご : une pomme comme celle-ci."
+        },
+        {
+          "start": 11.93,
+          "end": 16.17,
+          "en": "Wait, isn't that こんな? Almost. こんな comes with feelings.",
+          "fr": "Attendez, ce n'est pas こんな ? Presque. こんな ajoute une émotion."
+        },
+        {
+          "start": 16.47,
+          "end": 18.83,
+          "en": "こういう stays calm: just the facts.",
+          "fr": "こういう reste neutre : juste les faits."
+        },
+        {
+          "start": 19.33,
+          "end": 23.57,
+          "en": "You'll hear these every day. そういう ことか！ Ah, so that's it!",
+          "fr": "Vous les entendrez tous les jours. そういう ことか！ Ah, c'est donc ça !"
+        },
+        {
+          "start": 23.93,
+          "end": 26.23,
+          "en": "And どういう いみ？ What does it mean?",
+          "fr": "Et どういう いみ？ Ça veut dire quoi ?"
+        },
+        {
+          "start": 26.73,
+          "end": 29.17,
+          "en": "Now take こんな, and add に.",
+          "fr": "Maintenant, prenez こんな, et ajoutez に."
+        },
+        {
+          "start": 29.6,
+          "end": 33.4,
+          "en": "こんなに: this much. そんなに: that much.",
+          "fr": "こんなに : à ce point. そんなに : tant que ça."
+        },
+        {
+          "start": 33.73,
+          "end": 38.7,
+          "en": "あんなに: so much, back then. And どんなに: no matter how much.",
+          "fr": "あんなに : tellement, à l'époque. Et どんなに : peu importe à quel point."
+        },
+        {
+          "start": 39.2,
+          "end": 44.3,
+          "en": "Quick test: your friend's plate is piled sky-high. How do you say “you're eating that much?”",
+          "fr": "Petit test : l'assiette de votre ami déborde. Comment dire « tu manges autant que ça ? »"
+        }
+      ],
+      "quiz": [
+        {
+          "prompt": {
+            "en": "Your friend's plate is piled sky-high. To say “you're eating that much?”, which word do you start with?",
+            "fr": "L'assiette de votre ami déborde. Pour dire « tu manges autant que ça ? », par quel mot commencez-vous ?"
+          },
+          "options": [
+            {
+              "ja": "こういう",
+              "ro": "kō iu"
+            },
+            {
+              "ja": "そんなに",
+              "ro": "sonna ni"
+            },
+            {
+              "ja": "どんなに",
+              "ro": "donna ni"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "そ: the plate is near your friend. そんなに たべるの？ (sonna ni taberu no)",
+            "fr": "そ : l'assiette est près de votre ami. そんなに たべるの？ (sonna ni taberu no)"
+          }
+        },
+        {
+          "prompt": {
+            "en": "Your friend explains something, and it finally clicks. What do you say?",
+            "fr": "Votre ami vous explique quelque chose, et vous comprenez enfin. Que dites-vous ?"
+          },
+          "options": [
+            {
+              "ja": "そういう ことか！",
+              "ro": "sō iu koto ka"
+            },
+            {
+              "ja": "どういう いみ？",
+              "ro": "dō iu imi"
+            },
+            {
+              "ja": "こんなに！",
+              "ro": "konna ni"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "そういう ことか！ “Ah, so that's it!” And どういう いみ？ asks “what does it mean?”",
+            "fr": "そういう ことか！ « Ah, c'est donc ça ! » Et どういう いみ？ demande « ça veut dire quoi ? »"
+          }
+        }
+      ]
+    }
+  ]
+}

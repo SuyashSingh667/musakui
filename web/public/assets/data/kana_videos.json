@@ -1,0 +1,2229 @@
+{
+ "version": 1,
+ "line": {
+  "hiragana": [
+   "kana-h01",
+   "kana-h02",
+   "kana-h03",
+   "kana-h04",
+   "kana-h05",
+   "kana-h06",
+   "kana-h07",
+   "kana-h08",
+   "kana-h09",
+   "kana-h10"
+  ],
+  "katakana": [
+   "kana-k01",
+   "kana-k02",
+   "kana-k03",
+   "kana-k04",
+   "kana-k05",
+   "kana-k06",
+   "kana-k07",
+   "kana-k08",
+   "kana-k09",
+   "kana-k10"
+  ],
+  "recap": "kana-all-46"
+ },
+ "lessons": {
+  "dakuten": "kana-dakuten",
+  "yoon": "kana-yoon"
+ },
+ "videos": [
+  {
+   "id": "kana-h01",
+   "title": {
+    "en": "The vowels",
+    "fr": "Les voyelles"
+   },
+   "script": "hiragana",
+   "row": "あいうえお",
+   "tip": {
+    "en": "five short vowels",
+    "fr": "cinq voyelles courtes"
+   },
+   "video": "kana-h01.mp4",
+   "poster": "kana-h01.jpg",
+   "duration": 17.43,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.41,
+     "en": "First, the five vowels. Keep each one short.",
+     "fr": "D’abord, les cinq voyelles. Gardez-les toutes courtes."
+    },
+    {
+     "start": 4.01,
+     "end": 4.41,
+     "en": "あ",
+     "fr": "あ"
+    },
+    {
+     "start": 5.03,
+     "end": 5.43,
+     "en": "い",
+     "fr": "い"
+    },
+    {
+     "start": 6.05,
+     "end": 6.48,
+     "en": "う",
+     "fr": "う"
+    },
+    {
+     "start": 7.1,
+     "end": 8.71,
+     "en": "え: eh, never ay.",
+     "fr": "え : « é », jamais « eï »."
+    },
+    {
+     "start": 9.26,
+     "end": 9.63,
+     "en": "お",
+     "fr": "お"
+    },
+    {
+     "start": 10.25,
+     "end": 13.77,
+     "en": "All together: あ, い, う, え, お.",
+     "fr": "Tous ensemble : あ, い, う, え, お."
+    },
+    {
+     "start": 14.52,
+     "end": 16.93,
+     "en": "Quick test: which one is “e”?",
+     "fr": "Petit test : lequel se dit « é » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “e”?",
+      "fr": "Lequel se dit « é » ?"
+     },
+     "options": [
+      {
+       "ja": "お"
+      },
+      {
+       "ja": "え"
+      },
+      {
+       "ja": "あ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "え is e, said “eh”. お is o, あ is a.",
+      "fr": "え se dit « é ». お se dit « o », あ se dit « a »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h02",
+   "title": {
+    "en": "The か row",
+    "fr": "La ligne か"
+   },
+   "script": "hiragana",
+   "row": "かきくけこ",
+   "tip": {
+    "en": "k + a i u e o",
+    "fr": "k + a i u e o"
+   },
+   "video": "kana-h02.mp4",
+   "poster": "kana-h02.jpg",
+   "duration": 15.92,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 2.7,
+     "en": "The か row: a k before each vowel.",
+     "fr": "La ligne か : un k devant chaque voyelle."
+    },
+    {
+     "start": 3.3,
+     "end": 3.76,
+     "en": "か",
+     "fr": "か"
+    },
+    {
+     "start": 4.38,
+     "end": 4.85,
+     "en": "き",
+     "fr": "き"
+    },
+    {
+     "start": 5.47,
+     "end": 5.93,
+     "en": "く",
+     "fr": "く"
+    },
+    {
+     "start": 6.55,
+     "end": 7.02,
+     "en": "け",
+     "fr": "け"
+    },
+    {
+     "start": 7.64,
+     "end": 8.06,
+     "en": "こ",
+     "fr": "こ"
+    },
+    {
+     "start": 8.68,
+     "end": 12.25,
+     "en": "All together: か, き, く, け, こ.",
+     "fr": "Tous ensemble : か, き, く, け, こ."
+    },
+    {
+     "start": 13.0,
+     "end": 15.42,
+     "en": "Quick test: which one is “ki”?",
+     "fr": "Petit test : lequel se dit « ki » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “ki”?",
+      "fr": "Lequel se dit « ki » ?"
+     },
+     "options": [
+      {
+       "ja": "き"
+      },
+      {
+       "ja": "か"
+      },
+      {
+       "ja": "こ"
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "き is ki. か is ka, こ is ko.",
+      "fr": "き se dit « ki ». か se dit « ka », こ se dit « ko »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h03",
+   "title": {
+    "en": "The さ row",
+    "fr": "La ligne さ"
+   },
+   "script": "hiragana",
+   "row": "さしすせそ",
+   "tip": {
+    "en": "し is shi",
+    "fr": "し se dit « chi »"
+   },
+   "video": "kana-h03.mp4",
+   "poster": "kana-h03.jpg",
+   "duration": 18.25,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 2.67,
+     "en": "The さ row: an s before each vowel.",
+     "fr": "La ligne さ : un s devant chaque voyelle."
+    },
+    {
+     "start": 3.27,
+     "end": 3.84,
+     "en": "さ",
+     "fr": "さ"
+    },
+    {
+     "start": 4.46,
+     "end": 6.79,
+     "en": "し is shi, like she.",
+     "fr": "し se dit « chi », comme dans « chic »."
+    },
+    {
+     "start": 7.34,
+     "end": 7.91,
+     "en": "す",
+     "fr": "す"
+    },
+    {
+     "start": 8.53,
+     "end": 9.1,
+     "en": "せ",
+     "fr": "せ"
+    },
+    {
+     "start": 9.72,
+     "end": 10.22,
+     "en": "そ",
+     "fr": "そ"
+    },
+    {
+     "start": 10.84,
+     "end": 14.88,
+     "en": "All together: さ, し, す, せ, そ.",
+     "fr": "Tous ensemble : さ, し, す, せ, そ."
+    },
+    {
+     "start": 15.63,
+     "end": 17.75,
+     "en": "Quick test: which one is “shi”?",
+     "fr": "Petit test : lequel se dit « chi » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “shi”?",
+      "fr": "Lequel se dit « chi » ?"
+     },
+     "options": [
+      {
+       "ja": "す"
+      },
+      {
+       "ja": "さ"
+      },
+      {
+       "ja": "し"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "し is shi. す is su, さ is sa.",
+      "fr": "し se dit « chi ». す se dit « sou », さ se dit « sa »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h04",
+   "title": {
+    "en": "The た row",
+    "fr": "La ligne た"
+   },
+   "script": "hiragana",
+   "row": "たちつてと",
+   "tip": {
+    "en": "ち chi · つ tsu",
+    "fr": "ち « tchi » · つ « tsou »"
+   },
+   "video": "kana-h04.mp4",
+   "poster": "kana-h04.jpg",
+   "duration": 24.39,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.89,
+     "en": "The た row: a t before each vowel, with two surprises.",
+     "fr": "La ligne た : un t devant chaque voyelle, avec deux surprises."
+    },
+    {
+     "start": 4.49,
+     "end": 4.97,
+     "en": "た",
+     "fr": "た"
+    },
+    {
+     "start": 5.59,
+     "end": 8.25,
+     "en": "ち is chi, like cheese.",
+     "fr": "ち se dit « tchi »."
+    },
+    {
+     "start": 8.8,
+     "end": 10.65,
+     "en": "It faces the other way from さ.",
+     "fr": "Il regarde dans l’autre sens que さ."
+    },
+    {
+     "start": 11.35,
+     "end": 14.91,
+     "en": "つ is tsu, like the ts in cats.",
+     "fr": "つ se dit « tsou »."
+    },
+    {
+     "start": 15.46,
+     "end": 15.89,
+     "en": "て",
+     "fr": "て"
+    },
+    {
+     "start": 16.51,
+     "end": 16.91,
+     "en": "と",
+     "fr": "と"
+    },
+    {
+     "start": 17.53,
+     "end": 21.1,
+     "en": "All together: た, ち, つ, て, と.",
+     "fr": "Tous ensemble : た, ち, つ, て, と."
+    },
+    {
+     "start": 21.85,
+     "end": 23.89,
+     "en": "Quick test: which one is “chi”?",
+     "fr": "Petit test : lequel se dit « tchi » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “chi”?",
+      "fr": "Lequel se dit « tchi » ?"
+     },
+     "options": [
+      {
+       "ja": "さ"
+      },
+      {
+       "ja": "ち"
+      },
+      {
+       "ja": "た"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "ち is chi. さ (sa) faces the other way; た is ta.",
+      "fr": "ち se dit « tchi ». さ (« sa ») regarde dans l’autre sens ; た se dit « ta »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h05",
+   "title": {
+    "en": "The な row",
+    "fr": "La ligne な"
+   },
+   "script": "hiragana",
+   "row": "なにぬねの",
+   "tip": {
+    "en": "ぬ ends in a loop",
+    "fr": "ぬ finit par une boucle"
+   },
+   "video": "kana-h05.mp4",
+   "poster": "kana-h05.jpg",
+   "duration": 16.85,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 2.71,
+     "en": "The な row: an n before each vowel.",
+     "fr": "La ligne な : un n devant chaque voyelle."
+    },
+    {
+     "start": 3.31,
+     "end": 3.82,
+     "en": "な",
+     "fr": "な"
+    },
+    {
+     "start": 4.44,
+     "end": 4.92,
+     "en": "に",
+     "fr": "に"
+    },
+    {
+     "start": 5.54,
+     "end": 7.24,
+     "en": "ぬ ends in a little loop.",
+     "fr": "ぬ finit par une petite boucle."
+    },
+    {
+     "start": 7.79,
+     "end": 8.23,
+     "en": "ね",
+     "fr": "ね"
+    },
+    {
+     "start": 8.85,
+     "end": 9.3,
+     "en": "の",
+     "fr": "の"
+    },
+    {
+     "start": 9.92,
+     "end": 13.49,
+     "en": "All together: な, に, ぬ, ね, の.",
+     "fr": "Tous ensemble : な, に, ぬ, ね, の."
+    },
+    {
+     "start": 14.24,
+     "end": 16.35,
+     "en": "Quick test: which one is “nu”?",
+     "fr": "Petit test : lequel se dit « nou » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “nu”?",
+      "fr": "Lequel se dit « nou » ?"
+     },
+     "options": [
+      {
+       "ja": "ぬ"
+      },
+      {
+       "ja": "ね"
+      },
+      {
+       "ja": "の"
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "ぬ is nu: it ends in a little loop. ね is ne, の is no.",
+      "fr": "ぬ se dit « nou » : il finit par une petite boucle. ね se dit « né », の se dit « no »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h06",
+   "title": {
+    "en": "The は row",
+    "fr": "La ligne は"
+   },
+   "script": "hiragana",
+   "row": "はひふへほ",
+   "tip": {
+    "en": "ふ is soft",
+    "fr": "ふ est doux"
+   },
+   "video": "kana-h06.mp4",
+   "poster": "kana-h06.jpg",
+   "duration": 20.31,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.1,
+     "en": "The は row: an h before each vowel.",
+     "fr": "La ligne は : un h devant chaque voyelle."
+    },
+    {
+     "start": 3.7,
+     "end": 4.22,
+     "en": "は",
+     "fr": "は"
+    },
+    {
+     "start": 4.84,
+     "end": 5.31,
+     "en": "ひ",
+     "fr": "ひ"
+    },
+    {
+     "start": 5.93,
+     "end": 8.99,
+     "en": "ふ is soft: your lips barely touch.",
+     "fr": "ふ est doux : vos lèvres se touchent à peine."
+    },
+    {
+     "start": 9.54,
+     "end": 10.0,
+     "en": "へ",
+     "fr": "へ"
+    },
+    {
+     "start": 10.62,
+     "end": 13.09,
+     "en": "ほ is は with a lid on top.",
+     "fr": "ほ, c’est は avec un couvercle."
+    },
+    {
+     "start": 13.79,
+     "end": 17.16,
+     "en": "All together: は, ひ, ふ, へ, ほ.",
+     "fr": "Tous ensemble : は, ひ, ふ, へ, ほ."
+    },
+    {
+     "start": 17.91,
+     "end": 19.81,
+     "en": "Quick test: which one is “ho”?",
+     "fr": "Petit test : lequel se dit « ho » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “ho”?",
+      "fr": "Lequel se dit « ho » ?"
+     },
+     "options": [
+      {
+       "ja": "は"
+      },
+      {
+       "ja": "ほ"
+      },
+      {
+       "ja": "ふ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "ほ is ho: は with a lid on top. ふ is fu.",
+      "fr": "ほ se dit « ho » : は avec un couvercle. ふ se dit « fou »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h07",
+   "title": {
+    "en": "The ま row",
+    "fr": "La ligne ま"
+   },
+   "script": "hiragana",
+   "row": "まみむめも",
+   "tip": {
+    "en": "め has no loop",
+    "fr": "め n’a pas de boucle"
+   },
+   "video": "kana-h07.mp4",
+   "poster": "kana-h07.jpg",
+   "duration": 17.44,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 2.9,
+     "en": "The ま row: an m before each vowel.",
+     "fr": "La ligne ま : un m devant chaque voyelle."
+    },
+    {
+     "start": 3.5,
+     "end": 4.0,
+     "en": "ま",
+     "fr": "ま"
+    },
+    {
+     "start": 4.62,
+     "end": 5.06,
+     "en": "み",
+     "fr": "み"
+    },
+    {
+     "start": 5.68,
+     "end": 6.13,
+     "en": "む",
+     "fr": "む"
+    },
+    {
+     "start": 6.75,
+     "end": 9.43,
+     "en": "め is like ぬ, but with no loop.",
+     "fr": "め ressemble à ぬ, mais sans boucle."
+    },
+    {
+     "start": 10.13,
+     "end": 10.5,
+     "en": "も",
+     "fr": "も"
+    },
+    {
+     "start": 11.12,
+     "end": 14.41,
+     "en": "All together: ま, み, む, め, も.",
+     "fr": "Tous ensemble : ま, み, む, め, も."
+    },
+    {
+     "start": 15.16,
+     "end": 16.94,
+     "en": "Quick test: which one is “me”?",
+     "fr": "Petit test : lequel se dit « mé » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “me”?",
+      "fr": "Lequel se dit « mé » ?"
+     },
+     "options": [
+      {
+       "ja": "ぬ"
+      },
+      {
+       "ja": "ね"
+      },
+      {
+       "ja": "め"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "め is me: like ぬ, but with no loop. ね is ne.",
+      "fr": "め se dit « mé » : comme ぬ, mais sans boucle. ね se dit « né »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h08",
+   "title": {
+    "en": "The や row",
+    "fr": "La ligne や"
+   },
+   "script": "hiragana",
+   "row": "やゆよ",
+   "tip": {
+    "en": "just three",
+    "fr": "trois seulement"
+   },
+   "video": "kana-h08.mp4",
+   "poster": "kana-h08.jpg",
+   "duration": 11.18,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 1.98,
+     "en": "The や row has just three.",
+     "fr": "La ligne や n’en a que trois."
+    },
+    {
+     "start": 2.58,
+     "end": 3.04,
+     "en": "や",
+     "fr": "や"
+    },
+    {
+     "start": 3.66,
+     "end": 4.09,
+     "en": "ゆ",
+     "fr": "ゆ"
+    },
+    {
+     "start": 4.71,
+     "end": 5.11,
+     "en": "よ",
+     "fr": "よ"
+    },
+    {
+     "start": 5.73,
+     "end": 8.01,
+     "en": "All together: や, ゆ, よ.",
+     "fr": "Tous ensemble : や, ゆ, よ."
+    },
+    {
+     "start": 8.76,
+     "end": 10.68,
+     "en": "Quick test: which one is “yu”?",
+     "fr": "Petit test : lequel se dit « you » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “yu”?",
+      "fr": "Lequel se dit « you » ?"
+     },
+     "options": [
+      {
+       "ja": "ゆ"
+      },
+      {
+       "ja": "や"
+      },
+      {
+       "ja": "よ"
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "ゆ is yu. や is ya, よ is yo.",
+      "fr": "ゆ se dit « you ». や se dit « ya », よ se dit « yo »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h09",
+   "title": {
+    "en": "The ら row",
+    "fr": "La ligne ら"
+   },
+   "script": "hiragana",
+   "row": "らりるれろ",
+   "tip": {
+    "en": "a light tap",
+    "fr": "une petite frappe"
+   },
+   "video": "kana-h09.mp4",
+   "poster": "kana-h09.jpg",
+   "duration": 19.75,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 4.4,
+     "en": "The ら row: a light tap of the tongue, between r and l.",
+     "fr": "La ligne ら : une petite frappe de la langue, entre r et l."
+    },
+    {
+     "start": 5.0,
+     "end": 5.44,
+     "en": "ら",
+     "fr": "ら"
+    },
+    {
+     "start": 6.06,
+     "end": 6.47,
+     "en": "り",
+     "fr": "り"
+    },
+    {
+     "start": 7.09,
+     "end": 7.5,
+     "en": "る",
+     "fr": "る"
+    },
+    {
+     "start": 8.12,
+     "end": 8.52,
+     "en": "れ",
+     "fr": "れ"
+    },
+    {
+     "start": 9.14,
+     "end": 9.54,
+     "en": "ろ",
+     "fr": "ろ"
+    },
+    {
+     "start": 10.16,
+     "end": 12.79,
+     "en": "る ends in a loop, ろ doesn’t.",
+     "fr": "る finit par une boucle, ろ non."
+    },
+    {
+     "start": 13.49,
+     "end": 16.7,
+     "en": "All together: ら, り, る, れ, ろ.",
+     "fr": "Tous ensemble : ら, り, る, れ, ろ."
+    },
+    {
+     "start": 17.45,
+     "end": 19.25,
+     "en": "Quick test: which one is “ru”?",
+     "fr": "Petit test : lequel se dit « rou » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “ru”?",
+      "fr": "Lequel se dit « rou » ?"
+     },
+     "options": [
+      {
+       "ja": "ろ"
+      },
+      {
+       "ja": "る"
+      },
+      {
+       "ja": "ら"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "る is ru: it ends in a loop. ろ (ro) doesn’t; ら is ra.",
+      "fr": "る se dit « rou » : il finit par une boucle. ろ (« ro ») non ; ら se dit « ra »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-h10",
+   "title": {
+    "en": "The last three",
+    "fr": "Les trois derniers"
+   },
+   "script": "hiragana",
+   "row": "わをん",
+   "tip": {
+    "en": "を is said o",
+    "fr": "を se dit o"
+   },
+   "video": "kana-h10.mp4",
+   "poster": "kana-h10.jpg",
+   "duration": 22.23,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.09,
+     "en": "The last three: わ, を and ん.",
+     "fr": "Les trois derniers : わ, を et ん."
+    },
+    {
+     "start": 3.69,
+     "end": 4.1,
+     "en": "わ",
+     "fr": "わ"
+    },
+    {
+     "start": 4.72,
+     "end": 7.62,
+     "en": "を is spelled wo, but it’s said お.",
+     "fr": "を s’écrit « wo », mais se dit お."
+    },
+    {
+     "start": 8.17,
+     "end": 10.34,
+     "en": "ん is a hum, all on its own.",
+     "fr": "ん, c’est juste un « nnn », tout seul."
+    },
+    {
+     "start": 10.89,
+     "end": 13.14,
+     "en": "All together: わ, を, ん.",
+     "fr": "Tous ensemble : わ, を, ん."
+    },
+    {
+     "start": 13.89,
+     "end": 19.22,
+     "en": "Look-alikes: わ curls in, ね ends in a loop, and れ kicks out.",
+     "fr": "Les sosies : わ s’enroule, ね finit par une boucle, et れ lance la jambe."
+    },
+    {
+     "start": 19.92,
+     "end": 21.73,
+     "en": "Quick test: which one is “wa”?",
+     "fr": "Petit test : lequel se dit « wa » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “wa”?",
+      "fr": "Lequel se dit « wa » ?"
+     },
+     "options": [
+      {
+       "ja": "ね"
+      },
+      {
+       "ja": "れ"
+      },
+      {
+       "ja": "わ"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "わ is wa: it curls in. ね (ne) ends in a loop, れ (re) kicks out.",
+      "fr": "わ se dit « wa » : il s’enroule. ね (« né ») finit par une boucle, れ (« ré ») lance la jambe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k01",
+   "title": {
+    "en": "The vowels",
+    "fr": "Les voyelles"
+   },
+   "script": "katakana",
+   "row": "アイウエオ",
+   "tip": {
+    "en": "same sounds, sharper shapes",
+    "fr": "les mêmes sons, plus anguleux"
+   },
+   "video": "kana-k01.mp4",
+   "poster": "kana-k01.jpg",
+   "duration": 15.57,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.72,
+     "en": "Katakana: the same sounds, in sharper shapes.",
+     "fr": "Les katakana : les mêmes sons, en formes plus anguleuses."
+    },
+    {
+     "start": 4.32,
+     "end": 4.64,
+     "en": "ア",
+     "fr": "ア"
+    },
+    {
+     "start": 5.26,
+     "end": 5.6,
+     "en": "イ",
+     "fr": "イ"
+    },
+    {
+     "start": 6.22,
+     "end": 6.57,
+     "en": "ウ",
+     "fr": "ウ"
+    },
+    {
+     "start": 7.19,
+     "end": 7.55,
+     "en": "エ",
+     "fr": "エ"
+    },
+    {
+     "start": 8.17,
+     "end": 8.52,
+     "en": "オ",
+     "fr": "オ"
+    },
+    {
+     "start": 9.14,
+     "end": 12.45,
+     "en": "All together: ア, イ, ウ, エ, オ.",
+     "fr": "Tous ensemble : ア, イ, ウ, エ, オ."
+    },
+    {
+     "start": 13.2,
+     "end": 15.07,
+     "en": "Quick test: which one is “u”?",
+     "fr": "Petit test : lequel se dit « ou » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “u”?",
+      "fr": "Lequel se dit « ou » ?"
+     },
+     "options": [
+      {
+       "ja": "ア"
+      },
+      {
+       "ja": "ウ"
+      },
+      {
+       "ja": "オ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "ウ is u. ア is a, オ is o.",
+      "fr": "ウ se dit « ou ». ア se dit « a », オ se dit « o »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k02",
+   "title": {
+    "en": "The カ row",
+    "fr": "La ligne カ"
+   },
+   "script": "katakana",
+   "row": "カキクケコ",
+   "tip": {
+    "en": "カ looks like か",
+    "fr": "カ ressemble à か"
+   },
+   "video": "kana-k02.mp4",
+   "poster": "kana-k02.jpg",
+   "duration": 17.18,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 4.92,
+     "en": "The カ row. カ and キ look a lot like か and き.",
+     "fr": "La ligne カ. カ et キ ressemblent beaucoup à か et き."
+    },
+    {
+     "start": 5.47,
+     "end": 5.87,
+     "en": "カ",
+     "fr": "カ"
+    },
+    {
+     "start": 6.49,
+     "end": 6.91,
+     "en": "キ",
+     "fr": "キ"
+    },
+    {
+     "start": 7.53,
+     "end": 7.94,
+     "en": "ク",
+     "fr": "ク"
+    },
+    {
+     "start": 8.56,
+     "end": 8.96,
+     "en": "ケ",
+     "fr": "ケ"
+    },
+    {
+     "start": 9.58,
+     "end": 10.0,
+     "en": "コ",
+     "fr": "コ"
+    },
+    {
+     "start": 10.62,
+     "end": 14.01,
+     "en": "All together: カ, キ, ク, ケ, コ.",
+     "fr": "Tous ensemble : カ, キ, ク, ケ, コ."
+    },
+    {
+     "start": 14.76,
+     "end": 16.68,
+     "en": "Quick test: which one is “ke”?",
+     "fr": "Petit test : lequel se dit « ké » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “ke”?",
+      "fr": "Lequel se dit « ké » ?"
+     },
+     "options": [
+      {
+       "ja": "ケ"
+      },
+      {
+       "ja": "ク"
+      },
+      {
+       "ja": "コ"
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "ケ is ke. ク is ku, コ is ko.",
+      "fr": "ケ se dit « ké ». ク se dit « kou », コ se dit « ko »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k03",
+   "title": {
+    "en": "The サ row",
+    "fr": "La ligne サ"
+   },
+   "script": "katakana",
+   "row": "サシスセソ",
+   "tip": {
+    "en": "シ: dots on the side",
+    "fr": "シ : points sur le côté"
+   },
+   "video": "kana-k03.mp4",
+   "poster": "kana-k03.jpg",
+   "duration": 18.64,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 1.16,
+     "en": "The サ row.",
+     "fr": "La ligne サ."
+    },
+    {
+     "start": 1.76,
+     "end": 2.28,
+     "en": "サ",
+     "fr": "サ"
+    },
+    {
+     "start": 2.9,
+     "end": 5.48,
+     "en": "シ: its two dots sit on the side.",
+     "fr": "シ : ses deux points sont sur le côté."
+    },
+    {
+     "start": 6.03,
+     "end": 6.58,
+     "en": "ス",
+     "fr": "ス"
+    },
+    {
+     "start": 7.2,
+     "end": 7.65,
+     "en": "セ",
+     "fr": "セ"
+    },
+    {
+     "start": 8.27,
+     "end": 11.23,
+     "en": "ソ: its long stroke falls from the top.",
+     "fr": "ソ : son long trait descend du haut."
+    },
+    {
+     "start": 11.78,
+     "end": 15.63,
+     "en": "All together: サ, シ, ス, セ, ソ.",
+     "fr": "Tous ensemble : サ, シ, ス, セ, ソ."
+    },
+    {
+     "start": 16.38,
+     "end": 18.14,
+     "en": "Quick test: which one is “shi”?",
+     "fr": "Petit test : lequel se dit « chi » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “shi”?",
+      "fr": "Lequel se dit « chi » ?"
+     },
+     "options": [
+      {
+       "ja": "ソ"
+      },
+      {
+       "ja": "ス"
+      },
+      {
+       "ja": "シ"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "シ is shi: its two dots sit on the side. ソ is so, ス is su.",
+      "fr": "シ se dit « chi » : ses deux points sont sur le côté. ソ se dit « so », ス se dit « sou »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k04",
+   "title": {
+    "en": "The タ row",
+    "fr": "La ligne タ"
+   },
+   "script": "katakana",
+   "row": "タチツテト",
+   "tip": {
+    "en": "ツ: dots on top",
+    "fr": "ツ : points en haut"
+   },
+   "video": "kana-k04.mp4",
+   "poster": "kana-k04.jpg",
+   "duration": 19.8,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 1.15,
+     "en": "The タ row.",
+     "fr": "La ligne タ."
+    },
+    {
+     "start": 1.75,
+     "end": 4.77,
+     "en": "タ is ク with one more stroke inside.",
+     "fr": "タ, c’est ク avec un trait de plus à l’intérieur."
+    },
+    {
+     "start": 5.47,
+     "end": 5.91,
+     "en": "チ",
+     "fr": "チ"
+    },
+    {
+     "start": 6.53,
+     "end": 10.54,
+     "en": "ツ: its dots sit on top. シ’s sit on the side.",
+     "fr": "ツ : ses points sont en haut. Ceux de シ sont sur le côté."
+    },
+    {
+     "start": 11.24,
+     "end": 11.64,
+     "en": "テ",
+     "fr": "テ"
+    },
+    {
+     "start": 12.26,
+     "end": 12.59,
+     "en": "ト",
+     "fr": "ト"
+    },
+    {
+     "start": 13.21,
+     "end": 16.6,
+     "en": "All together: タ, チ, ツ, テ, ト.",
+     "fr": "Tous ensemble : タ, チ, ツ, テ, ト."
+    },
+    {
+     "start": 17.35,
+     "end": 19.3,
+     "en": "Quick test: which one is “tsu”?",
+     "fr": "Petit test : lequel se dit « tsou » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “tsu”?",
+      "fr": "Lequel se dit « tsou » ?"
+     },
+     "options": [
+      {
+       "ja": "シ"
+      },
+      {
+       "ja": "ツ"
+      },
+      {
+       "ja": "ソ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "ツ is tsu: its dots sit on top. シ (shi) has them on the side, ソ is so.",
+      "fr": "ツ se dit « tsou » : ses points sont en haut. シ (« chi ») les a sur le côté, ソ se dit « so »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k05",
+   "title": {
+    "en": "The ナ row",
+    "fr": "La ligne ナ"
+   },
+   "script": "katakana",
+   "row": "ナニヌネノ",
+   "tip": {
+    "en": "ニ, like 二",
+    "fr": "ニ, comme 二"
+   },
+   "video": "kana-k05.mp4",
+   "poster": "kana-k05.jpg",
+   "duration": 17.13,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 1.2,
+     "en": "The ナ row.",
+     "fr": "La ligne ナ."
+    },
+    {
+     "start": 1.8,
+     "end": 2.28,
+     "en": "ナ",
+     "fr": "ナ"
+    },
+    {
+     "start": 2.9,
+     "end": 5.73,
+     "en": "ニ: two lines, like the kanji for two.",
+     "fr": "ニ : deux traits, comme le kanji de « deux »."
+    },
+    {
+     "start": 6.28,
+     "end": 6.71,
+     "en": "ヌ",
+     "fr": "ヌ"
+    },
+    {
+     "start": 7.33,
+     "end": 7.74,
+     "en": "ネ",
+     "fr": "ネ"
+    },
+    {
+     "start": 8.36,
+     "end": 9.98,
+     "en": "ノ: just one stroke.",
+     "fr": "ノ : un seul trait."
+    },
+    {
+     "start": 10.53,
+     "end": 14.11,
+     "en": "All together: ナ, ニ, ヌ, ネ, ノ.",
+     "fr": "Tous ensemble : ナ, ニ, ヌ, ネ, ノ."
+    },
+    {
+     "start": 14.86,
+     "end": 16.63,
+     "en": "Quick test: which one is “nu”?",
+     "fr": "Petit test : lequel se dit « nou » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “nu”?",
+      "fr": "Lequel se dit « nou » ?"
+     },
+     "options": [
+      {
+       "ja": "ヌ"
+      },
+      {
+       "ja": "ス"
+      },
+      {
+       "ja": "ナ"
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "ヌ is nu. ス is su, ナ is na.",
+      "fr": "ヌ se dit « nou ». ス se dit « sou », ナ se dit « na »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k06",
+   "title": {
+    "en": "The ハ row",
+    "fr": "La ligne ハ"
+   },
+   "script": "katakana",
+   "row": "ハヒフヘホ",
+   "tip": {
+    "en": "ヘ = へ",
+    "fr": "ヘ = へ"
+   },
+   "video": "kana-k06.mp4",
+   "poster": "kana-k06.jpg",
+   "duration": 20.7,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 1.27,
+     "en": "The ハ row.",
+     "fr": "La ligne ハ."
+    },
+    {
+     "start": 1.87,
+     "end": 4.08,
+     "en": "ハ: like the kanji for eight.",
+     "fr": "ハ : comme le kanji de « huit »."
+    },
+    {
+     "start": 4.63,
+     "end": 5.16,
+     "en": "ヒ",
+     "fr": "ヒ"
+    },
+    {
+     "start": 5.78,
+     "end": 9.21,
+     "en": "フ: soft again, lips barely touching.",
+     "fr": "フ : doux, là aussi, les lèvres se touchent à peine."
+    },
+    {
+     "start": 9.76,
+     "end": 11.34,
+     "en": "ヘ: the same as へ.",
+     "fr": "ヘ : le même que へ."
+    },
+    {
+     "start": 11.89,
+     "end": 12.32,
+     "en": "ホ",
+     "fr": "ホ"
+    },
+    {
+     "start": 12.94,
+     "end": 16.79,
+     "en": "All together: ハ, ヒ, フ, ヘ, ホ.",
+     "fr": "Tous ensemble : ハ, ヒ, フ, ヘ, ホ."
+    },
+    {
+     "start": 17.54,
+     "end": 20.2,
+     "en": "Quick test: which one is “fu”?",
+     "fr": "Petit test : lequel se dit « fou » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “fu”?",
+      "fr": "Lequel se dit « fou » ?"
+     },
+     "options": [
+      {
+       "ja": "ヒ"
+      },
+      {
+       "ja": "ホ"
+      },
+      {
+       "ja": "フ"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "フ is fu. ヒ is hi, ホ is ho.",
+      "fr": "フ se dit « fou ». ヒ se dit « hi », ホ se dit « ho »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k07",
+   "title": {
+    "en": "The マ row",
+    "fr": "La ligne マ"
+   },
+   "script": "katakana",
+   "row": "マミムメモ",
+   "tip": {
+    "en": "モ is almost も",
+    "fr": "モ, presque も"
+   },
+   "video": "kana-k07.mp4",
+   "poster": "kana-k07.jpg",
+   "duration": 18.7,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 1.36,
+     "en": "The マ row.",
+     "fr": "La ligne マ."
+    },
+    {
+     "start": 1.96,
+     "end": 2.53,
+     "en": "マ",
+     "fr": "マ"
+    },
+    {
+     "start": 3.15,
+     "end": 5.14,
+     "en": "ミ: three little strokes.",
+     "fr": "ミ : trois petits traits."
+    },
+    {
+     "start": 5.69,
+     "end": 6.27,
+     "en": "ム",
+     "fr": "ム"
+    },
+    {
+     "start": 6.89,
+     "end": 7.45,
+     "en": "メ",
+     "fr": "メ"
+    },
+    {
+     "start": 8.07,
+     "end": 10.05,
+     "en": "モ: almost like も.",
+     "fr": "モ : presque comme も."
+    },
+    {
+     "start": 10.6,
+     "end": 14.81,
+     "en": "All together: マ, ミ, ム, メ, モ.",
+     "fr": "Tous ensemble : マ, ミ, ム, メ, モ."
+    },
+    {
+     "start": 15.56,
+     "end": 18.2,
+     "en": "Quick test: which one is “mu”?",
+     "fr": "Petit test : lequel se dit « mou » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “mu”?",
+      "fr": "Lequel se dit « mou » ?"
+     },
+     "options": [
+      {
+       "ja": "マ"
+      },
+      {
+       "ja": "ム"
+      },
+      {
+       "ja": "メ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "ム is mu. マ is ma, メ is me.",
+      "fr": "ム se dit « mou ». マ se dit « ma », メ se dit « mé »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k08",
+   "title": {
+    "en": "The ヤ row",
+    "fr": "La ligne ヤ"
+   },
+   "script": "katakana",
+   "row": "ヤユヨ",
+   "tip": {
+    "en": "ユ sticks out",
+    "fr": "ユ dépasse"
+   },
+   "video": "kana-k08.mp4",
+   "poster": "kana-k08.jpg",
+   "duration": 15.81,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 2.41,
+     "en": "The ヤ row: just three again.",
+     "fr": "La ligne ヤ : encore trois seulement."
+    },
+    {
+     "start": 3.01,
+     "end": 3.56,
+     "en": "ヤ",
+     "fr": "ヤ"
+    },
+    {
+     "start": 4.18,
+     "end": 7.75,
+     "en": "ユ: its bottom line sticks out. コ’s doesn’t.",
+     "fr": "ユ : son trait du bas dépasse. Celui de コ, non."
+    },
+    {
+     "start": 8.45,
+     "end": 8.98,
+     "en": "ヨ",
+     "fr": "ヨ"
+    },
+    {
+     "start": 9.6,
+     "end": 12.18,
+     "en": "All together: ヤ, ユ, ヨ.",
+     "fr": "Tous ensemble : ヤ, ユ, ヨ."
+    },
+    {
+     "start": 12.93,
+     "end": 15.31,
+     "en": "Quick test: which one is “yu”?",
+     "fr": "Petit test : lequel se dit « you » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “yu”?",
+      "fr": "Lequel se dit « you » ?"
+     },
+     "options": [
+      {
+       "ja": "ユ"
+      },
+      {
+       "ja": "コ"
+      },
+      {
+       "ja": "ヨ"
+      }
+     ],
+     "answer": 0,
+     "explain": {
+      "en": "ユ is yu: its bottom line sticks out. コ is ko, ヨ is yo.",
+      "fr": "ユ se dit « you » : son trait du bas dépasse. コ se dit « ko », ヨ se dit « yo »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k09",
+   "title": {
+    "en": "The ラ row",
+    "fr": "La ligne ラ"
+   },
+   "script": "katakana",
+   "row": "ラリルレロ",
+   "tip": {
+    "en": "ロ, like 口",
+    "fr": "ロ, comme 口"
+   },
+   "video": "kana-k09.mp4",
+   "poster": "kana-k09.jpg",
+   "duration": 19.91,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 2.6,
+     "en": "The ラ row: the same light tap.",
+     "fr": "La ligne ラ : la même petite frappe."
+    },
+    {
+     "start": 3.2,
+     "end": 3.64,
+     "en": "ラ",
+     "fr": "ラ"
+    },
+    {
+     "start": 4.26,
+     "end": 6.19,
+     "en": "リ: almost like り.",
+     "fr": "リ : presque comme り."
+    },
+    {
+     "start": 6.74,
+     "end": 7.19,
+     "en": "ル",
+     "fr": "ル"
+    },
+    {
+     "start": 7.81,
+     "end": 8.31,
+     "en": "レ",
+     "fr": "レ"
+    },
+    {
+     "start": 8.93,
+     "end": 11.91,
+     "en": "ロ: a square, like the kanji for mouth.",
+     "fr": "ロ : un carré, comme le kanji de « bouche »."
+    },
+    {
+     "start": 12.46,
+     "end": 16.28,
+     "en": "All together: ラ, リ, ル, レ, ロ.",
+     "fr": "Tous ensemble : ラ, リ, ル, レ, ロ."
+    },
+    {
+     "start": 17.03,
+     "end": 19.41,
+     "en": "Quick test: which one is “ru”?",
+     "fr": "Petit test : lequel se dit « rou » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “ru”?",
+      "fr": "Lequel se dit « rou » ?"
+     },
+     "options": [
+      {
+       "ja": "レ"
+      },
+      {
+       "ja": "リ"
+      },
+      {
+       "ja": "ル"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "ル is ru. レ is re, リ is ri.",
+      "fr": "ル se dit « rou ». レ se dit « ré », リ se dit « ri »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-k10",
+   "title": {
+    "en": "The last three",
+    "fr": "Les trois derniers"
+   },
+   "script": "katakana",
+   "row": "ワヲン",
+   "tip": {
+    "en": "ン climbs from below",
+    "fr": "ン monte depuis le bas"
+   },
+   "video": "kana-k10.mp4",
+   "poster": "kana-k10.jpg",
+   "duration": 26.48,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 3.4,
+     "en": "The last three: ワ, ヲ and ン.",
+     "fr": "Les trois derniers : ワ, ヲ et ン."
+    },
+    {
+     "start": 4.0,
+     "end": 6.68,
+     "en": "ワ is ウ without its top.",
+     "fr": "ワ, c’est ウ sans son petit trait du haut."
+    },
+    {
+     "start": 7.38,
+     "end": 8.98,
+     "en": "ヲ: said お.",
+     "fr": "ヲ : se dit お."
+    },
+    {
+     "start": 9.53,
+     "end": 14.35,
+     "en": "ン: its long stroke climbs from below. ソ’s falls from the top.",
+     "fr": "ン : son long trait monte depuis le bas. Celui de ソ descend du haut."
+    },
+    {
+     "start": 15.05,
+     "end": 17.58,
+     "en": "All together: ワ, ヲ, ン.",
+     "fr": "Tous ensemble : ワ, ヲ, ン."
+    },
+    {
+     "start": 18.33,
+     "end": 23.04,
+     "en": "One more mark: a dash makes a sound long, like ラーメン.",
+     "fr": "Un dernier signe : un tiret allonge le son, comme dans ラーメン."
+    },
+    {
+     "start": 23.74,
+     "end": 25.98,
+     "en": "Quick test: which one is “n”?",
+     "fr": "Petit test : lequel se dit « n » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “n”?",
+      "fr": "Lequel se dit « n » ?"
+     },
+     "options": [
+      {
+       "ja": "ソ"
+      },
+      {
+       "ja": "ン"
+      },
+      {
+       "ja": "シ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "ン is n: its long stroke climbs from below. ソ (so) falls from the top, シ is shi.",
+      "fr": "ン se dit « n » : son long trait monte depuis le bas. ソ (« so ») descend du haut, シ se dit « chi »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-all-46",
+   "title": {
+    "en": "All 46, out loud",
+    "fr": "Les 46, à voix haute"
+   },
+   "video": "kana-all-46.mp4",
+   "poster": "kana-all-46.jpg",
+   "duration": 70.22,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 4.55,
+     "en": "Hiragana and katakana: two scripts, one set of sounds.",
+     "fr": "Hiragana et katakana : deux écritures, les mêmes sons."
+    },
+    {
+     "start": 5.05,
+     "end": 7.94,
+     "en": "あ and ア both say あ.",
+     "fr": "あ et ア se disent tous les deux あ."
+    },
+    {
+     "start": 8.49,
+     "end": 11.69,
+     "en": "Here are all 46 kana. Say each row with me.",
+     "fr": "Voici les 46 kana. Dites chaque ligne avec moi."
+    },
+    {
+     "start": 12.29,
+     "end": 14.96,
+     "en": "あ, い, う, え, お.",
+     "fr": "あ, い, う, え, お."
+    },
+    {
+     "start": 15.56,
+     "end": 18.4,
+     "en": "か, き, く, け, こ.",
+     "fr": "か, き, く, け, こ."
+    },
+    {
+     "start": 19.0,
+     "end": 22.38,
+     "en": "さ, し, す, せ, そ.",
+     "fr": "さ, し, す, せ, そ."
+    },
+    {
+     "start": 22.98,
+     "end": 25.81,
+     "en": "た, ち, つ, て, と.",
+     "fr": "た, ち, つ, て, と."
+    },
+    {
+     "start": 26.41,
+     "end": 29.34,
+     "en": "な, に, ぬ, ね, の.",
+     "fr": "な, に, ぬ, ね, の."
+    },
+    {
+     "start": 29.94,
+     "end": 32.77,
+     "en": "は, ひ, ふ, へ, ほ.",
+     "fr": "は, ひ, ふ, へ, ほ."
+    },
+    {
+     "start": 33.37,
+     "end": 36.28,
+     "en": "ま, み, む, め, も.",
+     "fr": "ま, み, む, め, も."
+    },
+    {
+     "start": 36.88,
+     "end": 38.52,
+     "en": "や, ゆ, よ.",
+     "fr": "や, ゆ, よ."
+    },
+    {
+     "start": 39.12,
+     "end": 41.84,
+     "en": "ら, り, る, れ, ろ.",
+     "fr": "ら, り, る, れ, ろ."
+    },
+    {
+     "start": 42.44,
+     "end": 43.95,
+     "en": "わ, を, ん.",
+     "fr": "わ, を, ん."
+    },
+    {
+     "start": 44.55,
+     "end": 47.34,
+     "en": "を is spelled wo, but it’s said お.",
+     "fr": "を s’écrit « wo », mais se dit お."
+    },
+    {
+     "start": 47.74,
+     "end": 49.39,
+     "en": "And ん is just a hum.",
+     "fr": "Et ん, c’est juste un « nnn »."
+    },
+    {
+     "start": 49.99,
+     "end": 54.58,
+     "en": "Watch the look-alikes. シ has its dots on the side, ツ on top.",
+     "fr": "Attention aux sosies. シ a ses points sur le côté, ツ en haut."
+    },
+    {
+     "start": 55.13,
+     "end": 58.54,
+     "en": "ソ falls from the top, ン climbs from below.",
+     "fr": "ソ descend du haut, ン monte depuis le bas."
+    },
+    {
+     "start": 59.09,
+     "end": 61.82,
+     "en": "さ and ち face opposite ways.",
+     "fr": "さ et ち regardent dans des sens opposés."
+    },
+    {
+     "start": 62.37,
+     "end": 66.36,
+     "en": "ぬ and る end in a loop. め and ろ don’t.",
+     "fr": "ぬ et る finissent par une boucle. め et ろ, non."
+    },
+    {
+     "start": 66.96,
+     "end": 69.72,
+     "en": "Quick test: which katakana is つ?",
+     "fr": "Petit test : quel katakana est つ ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which katakana is つ (tsu)?",
+      "fr": "Quel katakana est つ (tsou) ?"
+     },
+     "options": [
+      {
+       "ja": "シ"
+      },
+      {
+       "ja": "ツ"
+      },
+      {
+       "ja": "ソ"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "ツ is tsu: its dots sit on top. シ (shi) has them on the side, ソ is so.",
+      "fr": "ツ se dit « tsou » : ses points sont en haut. シ (« chi ») les a sur le côté, ソ se dit « so »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-dakuten",
+   "title": {
+    "en": "Two dots and a circle",
+    "fr": "Deux points et un rond"
+   },
+   "video": "kana-dakuten.mp4",
+   "poster": "kana-dakuten.jpg",
+   "duration": 52.4,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 4.64,
+     "en": "Two tiny dots turn the weather into electricity.",
+     "fr": "Deux petits points changent la météo en électricité."
+    },
+    {
+     "start": 5.09,
+     "end": 8.4,
+     "en": "てんき: weather. でんき: electricity.",
+     "fr": "てんき : la météo. でんき : l’électricité."
+    },
+    {
+     "start": 8.95,
+     "end": 13.72,
+     "en": "The dots make the sound buzz. Touch your throat: か, が.",
+     "fr": "Les points font vibrer le son. Touchez votre gorge : か, が."
+    },
+    {
+     "start": 14.27,
+     "end": 17.54,
+     "en": "が, ぎ, ぐ, げ, ご.",
+     "fr": "が, ぎ, ぐ, げ, ご."
+    },
+    {
+     "start": 18.09,
+     "end": 21.5,
+     "en": "ざ, じ, ず, ぜ, ぞ.",
+     "fr": "ざ, じ, ず, ぜ, ぞ."
+    },
+    {
+     "start": 22.05,
+     "end": 25.25,
+     "en": "だ, ぢ, づ, で, ど.",
+     "fr": "だ, ぢ, づ, で, ど."
+    },
+    {
+     "start": 25.75,
+     "end": 30.87,
+     "en": "ぢ and づ sound just like じ and ず, and you’ll rarely see them.",
+     "fr": "ぢ et づ se disent comme じ et ず, et on les voit rarement."
+    },
+    {
+     "start": 31.42,
+     "end": 34.57,
+     "en": "ば, び, ぶ, べ, ぼ.",
+     "fr": "ば, び, ぶ, べ, ぼ."
+    },
+    {
+     "start": 35.12,
+     "end": 38.8,
+     "en": "And a little circle turns は into ぱ.",
+     "fr": "Et un petit rond change は en ぱ."
+    },
+    {
+     "start": 39.3,
+     "end": 41.89,
+     "en": "ぱ, ぴ, ぷ, ぺ, ぽ.",
+     "fr": "ぱ, ぴ, ぷ, ぺ, ぽ."
+    },
+    {
+     "start": 42.44,
+     "end": 45.26,
+     "en": "Katakana works the same way: カ, ガ.",
+     "fr": "Les katakana marchent pareil : カ, ガ."
+    },
+    {
+     "start": 45.81,
+     "end": 49.15,
+     "en": "So now you can read だいがく: university.",
+     "fr": "Vous pouvez donc lire だいがく : l’université."
+    },
+    {
+     "start": 49.7,
+     "end": 51.9,
+     "en": "Quick test: which one is “pa”?",
+     "fr": "Petit test : lequel se dit « pa » ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "Which one is “pa”?",
+      "fr": "Lequel se dit « pa » ?"
+     },
+     "options": [
+      {
+       "ja": "ば"
+      },
+      {
+       "ja": "は"
+      },
+      {
+       "ja": "ぱ"
+      }
+     ],
+     "answer": 2,
+     "explain": {
+      "en": "ぱ is pa: the little circle turns h into p. ば (ba) has the two dots, は is ha.",
+      "fr": "ぱ se dit « pa » : le petit rond change h en p. ば (« ba ») a les deux points, は se dit « ha »."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kana-yoon",
+   "title": {
+    "en": "Two kana, one beat",
+    "fr": "Deux kana, un seul temps"
+   },
+   "video": "kana-yoon.mp4",
+   "poster": "kana-yoon.jpg",
+   "duration": 52.62,
+   "lines": [
+    {
+     "start": 0.2,
+     "end": 4.04,
+     "en": "One small ょ turns a hair salon into a hospital.",
+     "fr": "Un petit ょ change le salon de coiffure en hôpital."
+    },
+    {
+     "start": 4.49,
+     "end": 8.13,
+     "en": "びよういん: hair salon. びょういん: hospital.",
+     "fr": "びよういん : salon de coiffure. びょういん : hôpital."
+    },
+    {
+     "start": 8.68,
+     "end": 14.54,
+     "en": "Small ゃ, ゅ and ょ join the kana before them: two kana, one beat.",
+     "fr": "Les petits ゃ, ゅ et ょ s’accrochent au kana d’avant : deux kana, un seul temps."
+    },
+    {
+     "start": 15.09,
+     "end": 17.61,
+     "en": "き and a small ゃ make きゃ.",
+     "fr": "き et un petit ゃ font きゃ."
+    },
+    {
+     "start": 18.16,
+     "end": 19.6,
+     "en": "きゃ, きゅ, きょ.",
+     "fr": "きゃ, きゅ, きょ."
+    },
+    {
+     "start": 20.1,
+     "end": 21.79,
+     "en": "しゃ, しゅ, しょ.",
+     "fr": "しゃ, しゅ, しょ."
+    },
+    {
+     "start": 22.29,
+     "end": 23.78,
+     "en": "ちゃ, ちゅ, ちょ.",
+     "fr": "ちゃ, ちゅ, ちょ."
+    },
+    {
+     "start": 24.28,
+     "end": 25.8,
+     "en": "にゃ, にゅ, にょ.",
+     "fr": "にゃ, にゅ, にょ."
+    },
+    {
+     "start": 26.3,
+     "end": 27.89,
+     "en": "ひゃ, ひゅ, ひょ.",
+     "fr": "ひゃ, ひゅ, ひょ."
+    },
+    {
+     "start": 28.39,
+     "end": 30.0,
+     "en": "みゃ, みゅ, みょ.",
+     "fr": "みゃ, みゅ, みょ."
+    },
+    {
+     "start": 30.5,
+     "end": 32.02,
+     "en": "りゃ, りゅ, りょ.",
+     "fr": "りゃ, りゅ, りょ."
+    },
+    {
+     "start": 32.52,
+     "end": 34.14,
+     "en": "ぎゃ, ぎゅ, ぎょ.",
+     "fr": "ぎゃ, ぎゅ, ぎょ."
+    },
+    {
+     "start": 34.64,
+     "end": 36.26,
+     "en": "じゃ, じゅ, じょ.",
+     "fr": "じゃ, じゅ, じょ."
+    },
+    {
+     "start": 36.76,
+     "end": 38.41,
+     "en": "びゃ, びゅ, びょ.",
+     "fr": "びゃ, びゅ, びょ."
+    },
+    {
+     "start": 38.91,
+     "end": 40.46,
+     "en": "ぴゃ, ぴゅ, ぴょ.",
+     "fr": "ぴゃ, ぴゅ, ぴょ."
+    },
+    {
+     "start": 40.96,
+     "end": 44.27,
+     "en": "Katakana works the same way: キャ, シュ, チョ.",
+     "fr": "Les katakana marchent pareil : キャ, シュ, チョ."
+    },
+    {
+     "start": 44.82,
+     "end": 48.82,
+     "en": "So きょう, today, is just two beats: きょ, う.",
+     "fr": "Donc きょう, aujourd’hui, ne compte que deux temps : きょ, う."
+    },
+    {
+     "start": 49.37,
+     "end": 52.12,
+     "en": "Quick test: how many beats in びょういん?",
+     "fr": "Petit test : combien de temps dans びょういん ?"
+    }
+   ],
+   "quiz": [
+    {
+     "prompt": {
+      "en": "How many beats in びょういん (byōin, hospital)?",
+      "fr": "Combien de temps dans びょういん (byōin, hôpital) ?"
+     },
+     "options": [
+      {
+       "en": "3",
+       "fr": "3"
+      },
+      {
+       "en": "4",
+       "fr": "4"
+      },
+      {
+       "en": "5",
+       "fr": "5"
+      }
+     ],
+     "answer": 1,
+     "explain": {
+      "en": "4: びょ・う・い・ん. The small ょ joins び, so they take one beat.",
+      "fr": "4 : びょ・う・い・ん. Le petit ょ s’accroche à び : ils comptent pour un seul temps."
+     }
+    }
+   ]
+  }
+ ]
+}
