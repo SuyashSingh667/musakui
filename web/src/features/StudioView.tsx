@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Volume2, ChevronLeft, ChevronRight, CheckCircle2, Eye, Brain } from 'lucide-react';
 import type { GradeRating, JlptLevel, KanaEntry, KanjiEntry, UserProgress } from '../types/chirami';
 import type { LoadedDatasets } from '../data/stores';
@@ -177,9 +177,19 @@ export function StudioView({
             </span>
             <button
               type="button"
-              onClick={() => stepKanji(1)}
-              className="p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] hover:bg-[var(--elevated)] cursor-pointer"
+              disabled={!justCompleted}
+              onClick={() => justCompleted && stepKanji(1)}
+              className={`p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] transition ${
+                justCompleted
+                  ? 'hover:bg-[var(--elevated)] cursor-pointer'
+                  : 'opacity-40 cursor-not-allowed'
+              }`}
               aria-label="Next kanji"
+              title={
+                justCompleted
+                  ? 'Next kanji'
+                  : 'Complete all strokes in order first'
+              }
             >
               <ChevronRight className="w-4 h-4" />
             </button>
@@ -199,9 +209,19 @@ export function StudioView({
             </span>
             <button
               type="button"
-              onClick={() => stepKana(1)}
-              className="p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] hover:bg-[var(--elevated)] cursor-pointer"
+              disabled={!justCompleted}
+              onClick={() => justCompleted && stepKana(1)}
+              className={`p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] transition ${
+                justCompleted
+                  ? 'hover:bg-[var(--elevated)] cursor-pointer'
+                  : 'opacity-40 cursor-not-allowed'
+              }`}
               aria-label="Next kana"
+              title={
+                justCompleted
+                  ? 'Next kana'
+                  : 'Complete all strokes in order first'
+              }
             >
               <ChevronRight className="w-4 h-4" />
             </button>
@@ -435,18 +455,17 @@ export function StudioView({
               }}
             />
 
-            <AnimatePresence>
-              {justCompleted && (
-                <motion.div
-                  initial={{ opacity: 0, y: 6 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0 }}
-                  className="text-xs font-semibold text-[var(--matcha)]"
-                >
+            <div className="text-xs font-semibold">
+              {justCompleted ? (
+                <span className="text-[var(--matcha)]">
                   Strokes complete! Rate your recall below:
-                </motion.div>
+                </span>
+              ) : (
+                <span className="text-[var(--muted)]">
+                  Complete all {activeKanji.paths.length} strokes in order to continue
+                </span>
               )}
-            </AnimatePresence>
+            </div>
 
             <div className="w-full grid grid-cols-4 gap-2">
               {(
@@ -460,11 +479,17 @@ export function StudioView({
                 <button
                   key={btn.id}
                   type="button"
+                  disabled={!justCompleted}
                   onClick={() => {
+                    if (!justCompleted) return;
                     onGradeCard(activeKanji.c, btn.id);
                     stepKanji(1);
                   }}
-                  className={`rounded-2xl border bg-[var(--bg)]/60 hover:bg-[var(--elevated)] py-2.5 px-2 text-center transition cursor-pointer ${btn.cls}`}
+                  className={`rounded-2xl border bg-[var(--bg)]/60 py-2.5 px-2 text-center transition ${btn.cls} ${
+                    justCompleted
+                      ? 'hover:bg-[var(--elevated)] cursor-pointer'
+                      : 'opacity-45 cursor-not-allowed'
+                  }`}
                 >
                   <div className="text-xs font-bold">{btn.label}</div>
                   <div className="text-[11px] opacity-75">{btn.sub}</div>
@@ -550,8 +575,23 @@ export function StudioView({
                 initialShowGuide={!recallMode}
                 colorCoded={isStudyColorMode}
                 onStrokeSuccess={onStrokeDrawn}
-                onComplete={() => setRevealed(true)}
+                onComplete={() => {
+                  setJustCompleted(true);
+                  setRevealed(true);
+                }}
               />
+
+              <div className="text-xs font-semibold">
+                {justCompleted ? (
+                  <span className="text-[var(--matcha)]">
+                    Strokes complete! Rate your recall below:
+                  </span>
+                ) : (
+                  <span className="text-[var(--muted)]">
+                    Complete all {activeKana.paths.length} strokes in order to continue
+                  </span>
+                )}
+              </div>
 
               <div className="w-full grid grid-cols-4 gap-2">
                 {(
@@ -565,11 +605,17 @@ export function StudioView({
                   <button
                     key={btn.id}
                     type="button"
+                    disabled={!justCompleted}
                     onClick={() => {
+                      if (!justCompleted) return;
                       onGradeCard(`kana:${activeKana.c}`, btn.id);
                       stepKana(1);
                     }}
-                    className={`rounded-2xl border bg-[var(--bg)]/60 hover:bg-[var(--elevated)] py-2.5 px-2 text-center transition cursor-pointer ${btn.cls}`}
+                    className={`rounded-2xl border bg-[var(--bg)]/60 py-2.5 px-2 text-center transition ${btn.cls} ${
+                      justCompleted
+                        ? 'hover:bg-[var(--elevated)] cursor-pointer'
+                        : 'opacity-45 cursor-not-allowed'
+                    }`}
                   >
                     <div className="text-xs font-bold">{btn.label}</div>
                     <div className="text-[11px] opacity-75">{btn.sub}</div>
