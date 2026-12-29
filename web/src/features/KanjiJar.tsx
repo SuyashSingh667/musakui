@@ -31,8 +31,8 @@ function packPile(kanjiList: KanjiEntry[], width: number, height: number): Place
 
   const spacingX = r * 2 + 1;
   const spacingY = r * Math.sqrt(3) + 1;
-  const bottomY = height - r - 6;
-  const colsPerRow = Math.max(1, Math.floor((width - 8) / spacingX));
+  const bottomY = height - r - 8;
+  const colsPerRow = Math.max(1, Math.floor((width - 6) / spacingX));
 
   let cursor = 0;
   let row = 0;
@@ -70,8 +70,8 @@ export function KanjiJar({
   const totalCount = learnedKanji.length;
   const { textClass } = getBallRadius(totalCount);
 
-  const innerW = 246;
-  const innerH = 264;
+  const innerW = 196;
+  const innerH = 248;
   const pileRef = useRef<HTMLDivElement | null>(null);
   const [pointer, setPointer] = useState<{ x: number; y: number } | null>(null);
 
@@ -206,11 +206,11 @@ export function KanjiJar({
             });
           }}
           onPointerLeave={() => setPointer(null)}
-          className="relative z-20 mx-auto"
+          className="relative z-20 mx-auto overflow-hidden rounded-b-[44px]"
           style={{
             width: innerW,
             height: innerH,
-            marginTop: 98,
+            marginTop: 102,
           }}
         >
           {totalCount === 0 ? (
@@ -242,6 +242,8 @@ export function KanjiJar({
                   pushRotate = (dx / dist) * strength * 1.1;
                 }
               }
+              pushX = Math.max(b.r + 2 - b.x, Math.min(innerW - b.r - 2 - b.x, pushX));
+              pushY = Math.max(b.r + 2 - b.y, Math.min(innerH - b.r - 2 - b.y, pushY));
 
               return (
                 <motion.button

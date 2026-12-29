@@ -75,9 +75,11 @@ export function TodayView({
             animate={{ opacity: 1, y: 0 }}
             className="text-center space-y-3 pt-1"
           >
-            <DebossedSeal />
+            <div className="hidden sm:block">
+              <DebossedSeal />
+            </div>
 
-            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[var(--vermilion)] pt-1">
+            <div className="hidden sm:inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[var(--vermilion)] pt-1">
               <Sparkles className="w-3.5 h-3.5" />
               <span>{greetingEn}</span>
               <span className="font-klee text-sm normal-case text-[var(--muted)]">
