@@ -214,13 +214,20 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
 
         if (r < maxRowIdx) {
           const nextY = rowYs[r + 1];
-          const dy = Math.max(20, nextY - y);
-          const cornerR = Math.min(isMobile ? 22 : 36, dy / 2);
-          const approachX = reversed ? endX + cornerR : endX - cornerR;
-          d += ` L ${approachX} ${y}`;
-          d += ` Q ${endX} ${y}, ${endX} ${y + cornerR}`;
-          d += ` L ${endX} ${nextY - cornerR}`;
-          d += ` Q ${endX} ${nextY}, ${approachX} ${nextY}`;
+          if (isMobile) {
+            const dy = Math.max(20, nextY - y);
+            const cornerR = Math.min(22, dy / 2);
+            const approachX = reversed ? endX + cornerR : endX - cornerR;
+            d += ` L ${approachX} ${y}`;
+            d += ` Q ${endX} ${y}, ${endX} ${y + cornerR}`;
+            d += ` L ${endX} ${nextY - cornerR}`;
+            d += ` Q ${endX} ${nextY}, ${approachX} ${nextY}`;
+          } else {
+            const radius = Math.max(10, (nextY - y) / 2);
+            const sweep = reversed ? 0 : 1;
+            d += ` L ${endX} ${y}`;
+            d += ` A ${radius} ${radius} 0 0 ${sweep} ${endX} ${nextY}`;
+          }
         } else {
           d += ` L ${endX} ${y}`;
         }
