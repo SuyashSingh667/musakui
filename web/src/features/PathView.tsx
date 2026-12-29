@@ -190,10 +190,10 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
       padX + colW * 2.5 + gap * 2,
     ];
     const leftTurnX = isMobile
-      ? Math.max(8, colCenters[0] - 26)
+      ? 10
       : Math.max(24, colCenters[0] - 48);
     const rightTurnX = isMobile
-      ? Math.min(width - 8, colCenters[2] + 26)
+      ? width - 10
       : Math.min(width - 24, colCenters[2] + 48);
 
     const buildPath = (maxRowIdx: number, endColX?: number) => {
@@ -209,13 +209,18 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
         }
 
         const endX = reversed ? leftTurnX : rightTurnX;
-        d += ` L ${endX} ${y}`;
 
         if (r < maxRowIdx) {
           const nextY = rowYs[r + 1];
-          const radius = Math.max(10, (nextY - y) / 2);
-          const sweep = reversed ? 0 : 1;
-          d += ` A ${radius} ${radius} 0 0 ${sweep} ${endX} ${nextY}`;
+          const dy = Math.max(20, nextY - y);
+          const cornerR = Math.min(isMobile ? 22 : 36, dy / 2);
+          const approachX = reversed ? endX + cornerR : endX - cornerR;
+          d += ` L ${approachX} ${y}`;
+          d += ` Q ${endX} ${y}, ${endX} ${y + cornerR}`;
+          d += ` L ${endX} ${nextY - cornerR}`;
+          d += ` Q ${endX} ${nextY}, ${approachX} ${nextY}`;
+        } else {
+          d += ` L ${endX} ${y}`;
         }
       }
       return d;
