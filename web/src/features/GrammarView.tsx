@@ -146,7 +146,7 @@ export function GrammarView({ data }: GrammarViewProps) {
       {/* PARTICLES DIVISION (kept as-is) */}
       {division === 'particles' && (
         <div className="space-y-6">
-          <div className="inline-flex flex-wrap justify-center max-w-full rounded-full border border-[var(--hairline)] bg-[var(--surface)] p-1 gap-0.5">
+          <div className="flex flex-wrap gap-2 sm:inline-flex sm:rounded-full sm:border sm:border-[var(--hairline)] sm:bg-[var(--surface)] sm:p-1 sm:gap-0.5">
             {(
               [
                 { id: 'particles', label: 'Particles' },
@@ -159,10 +159,10 @@ export function GrammarView({ data }: GrammarViewProps) {
                 key={tab.id}
                 type="button"
                 onClick={() => setSection(tab.id)}
-                className={`px-4 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
+                className={`px-3.5 sm:px-4 py-1.5 rounded-full text-xs font-semibold border sm:border-0 transition cursor-pointer ${
                   section === tab.id
-                    ? 'bg-[var(--ink)] text-[var(--bg)]'
-                    : 'text-[var(--muted)] hover:text-[var(--ink)]'
+                    ? 'border-[var(--ink)] bg-[var(--ink)] text-[var(--bg)]'
+                    : 'border-[var(--hairline)] bg-[var(--surface)] sm:bg-transparent text-[var(--muted)] hover:text-[var(--ink)]'
                 }`}
               >
                 {tab.label}
