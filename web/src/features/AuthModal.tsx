@@ -27,11 +27,23 @@ function friendlyAuthError(err: unknown): string {
   if (code === 'auth/invalid-credential' || code === 'auth/wrong-password') {
     return 'Incorrect email or password.';
   }
+  if (code === 'auth/invalid-email') {
+    return 'Please enter a valid email address.';
+  }
   if (code === 'auth/email-already-in-use') {
     return 'An account with this email already exists. Try signing in.';
   }
   if (code === 'auth/weak-password') {
     return 'Password should be at least 6 characters.';
+  }
+  if (code === 'auth/operation-not-allowed') {
+    return 'Email/password sign-in is not enabled in Firebase Console.';
+  }
+  if (code === 'auth/too-many-requests') {
+    return 'Too many attempts. Please wait a moment and try again.';
+  }
+  if (code === 'auth/network-request-failed') {
+    return 'Network error. Check your internet connection and try again.';
   }
   if (code === 'auth/unauthorized-domain') {
     return 'This domain is not authorized in Firebase Console yet.';
@@ -108,16 +120,25 @@ export function AuthModal({
 
   const handleEmailSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!email.trim() || !password) return;
+    const cleanEmail = email.trim();
+    if (!cleanEmail || !cleanEmail.includes('@')) {
+      setError('Please enter a valid email address.');
+      return;
+    }
+    if (password.length < 6) {
+      setError('Password must be at least 6 characters.');
+      return;
+    }
     setBusy(true);
     setError(null);
     try {
       if (mode === 'signin') {
-        await signInWithEmailAndPassword(auth, email.trim(), password);
+        await signInWithEmailAndPassword(auth, cleanEmail, password);
       } else {
-        await createUserWithEmailAndPassword(auth, email.trim(), password);
+        await createUserWithEmailAndPassword(auth, cleanEmail, password);
       }
       setPassword('');
+      dialogRef.current?.close();
       onClose();
     } catch (err) {
       setError(friendlyAuthError(err));
@@ -259,10 +280,43 @@ export function AuthModal({
               <div className="flex-1 h-px bg-[var(--hairline)]" />
             </div>
 
-            <form onSubmit={handleEmailSubmit} className="space-y-3">
+            <div className="grid grid-cols-2 rounded-xl border border-[var(--hairline)] bg-[var(--bg)]/50 p-1 text-xs font-bold">
+              <button
+                type="button"
+                onClick={() => {
+                  setMode('signin');
+                  setError(null);
+                }}
+                className={`py-1.5 rounded-lg transition cursor-pointer ${
+                  mode === 'signin'
+                    ? 'bg-[var(--surface)] text-[var(--ink)] shadow-sm'
+                    : 'text-[var(--muted)] hover:text-[var(--ink)]'
+                }`}
+              >
+                Sign In
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMode('signup');
+                  setError(null);
+                }}
+                className={`py-1.5 rounded-lg transition cursor-pointer ${
+                  mode === 'signup'
+                    ? 'bg-[var(--surface)] text-[var(--ink)] shadow-sm'
+                    : 'text-[var(--muted)] hover:text-[var(--ink)]'
+                }`}
+              >
+                Create Account
+              </button>
+            </div>
+
+            <form onSubmit={handleEmailSubmit} noValidate className="space-y-3">
               <input
                 type="email"
-                required
+                autoCapitalize="none"
+                autoCorrect="off"
+                autoComplete="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Email address"
@@ -270,8 +324,7 @@ export function AuthModal({
               />
               <input
                 type="password"
-                required
-                minLength={6}
+                autoComplete={mode === 'signup' ? 'new-password' : 'current-password'}
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Password (min 6 characters)"
@@ -296,38 +349,6 @@ export function AuthModal({
                     : 'Create Account'}
               </button>
             </form>
-
-            <div className="text-center text-xs text-[var(--muted)]">
-              {mode === 'signin' ? (
-                <>
-                  New here?{' '}
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setMode('signup');
-                      setError(null);
-                    }}
-                    className="font-bold text-[var(--ink)] underline cursor-pointer"
-                  >
-                    Create an account
-                  </button>
-                </>
-              ) : (
-                <>
-                  Already have an account?{' '}
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setMode('signin');
-                      setError(null);
-                    }}
-                    className="font-bold text-[var(--ink)] underline cursor-pointer"
-                  >
-                    Sign in
-                  </button>
-                </>
-              )}
-            </div>
           </div>
         )}
       </div>
