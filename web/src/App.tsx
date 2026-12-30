@@ -136,6 +136,7 @@ export default function App() {
           const entry = data?.kanjiByChar.get(c.id);
           return {
             c: c.id,
+            l: entry?.level ?? 'N5',
             m: entry?.meanings.en?.slice(0, 2).join(', ') ?? '',
             r: entry?.on?.[0] ?? entry?.kun?.[0] ?? '',
             q: c.nextQuizAt ?? 0,

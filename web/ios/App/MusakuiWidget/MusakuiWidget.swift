@@ -8,6 +8,7 @@ private let repeatSeconds: TimeInterval = 10 * 60
 
 struct PracticedKanjiCard: Codable, Equatable {
     let c: String
+    let l: String?
     let m: String
     let r: String
     let q: Double?
@@ -275,7 +276,7 @@ struct MusakuiProvider: TimelineProvider {
             date: Date(),
             learnedCount: 14,
             streakDays: 3,
-            activeCard: PracticedKanjiCard(c: "会", m: "meeting, meet", r: "カイ", q: 0),
+            activeCard: PracticedKanjiCard(c: "会", l: "N4", m: "meeting, meet", r: "カイ", q: 0),
             revealed: false,
             totalPracticed: 14
         )
@@ -350,7 +351,7 @@ struct MusakuiWidgetEntryView: View {
     var entry: MusakuiEntry
     @Environment(\.widgetFamily) var family
 
-    private let bgColor = Color(red: 0.937, green: 0.929, blue: 0.976)
+    private let bgColor = Color(red: 0.992, green: 0.855, blue: 0.325)
     private let surfaceColor = Color.white
     private let inkColor = Color(red: 0.102, green: 0.086, blue: 0.188)
     private let mutedColor = Color(red: 0.392, green: 0.376, blue: 0.478)
@@ -404,10 +405,13 @@ struct MusakuiWidgetEntryView: View {
     private var smallView: some View {
         VStack(spacing: 6) {
             HStack {
-                Text("REVIEW")
+                Text(entry.activeCard?.l ?? "REVIEW")
                     .font(.system(size: 9, weight: .heavy))
                     .tracking(1.1)
-                    .foregroundStyle(vermilion)
+                    .padding(.horizontal, 6)
+                    .padding(.vertical, 2)
+                    .background(vermilion, in: Capsule())
+                    .foregroundStyle(.white)
                 Spacer()
                 Text("🔥 \(entry.streakDays)d")
                     .font(.system(size: 10, weight: .bold))
@@ -494,16 +498,27 @@ struct MusakuiWidgetEntryView: View {
         Group {
             if let card = entry.activeCard {
                 HStack(spacing: 14) {
-                    VStack(spacing: 4) {
+                    ZStack(alignment: .topLeading) {
                         Text(card.c)
-                            .font(.system(size: 52, weight: .bold, design: .serif))
+                            .font(.system(size: 50, weight: .bold, design: .serif))
                             .foregroundStyle(inkColor)
+                            .frame(width: 96, height: 96)
+
+                        if let lvl = card.l, !lvl.isEmpty {
+                            Text(lvl)
+                                .font(.system(size: 9, weight: .heavy))
+                                .padding(.horizontal, 6)
+                                .padding(.vertical, 2)
+                                .background(vermilion, in: Capsule())
+                                .foregroundStyle(.white)
+                                .padding(7)
+                        }
                     }
                     .frame(width: 96, height: 96)
                     .background(surfaceColor, in: RoundedRectangle(cornerRadius: 18))
                     .overlay(
                         RoundedRectangle(cornerRadius: 18)
-                            .stroke(inkColor.opacity(0.18), lineWidth: 1)
+                            .stroke(inkColor.opacity(0.22), lineWidth: 1.5)
                     )
 
                     VStack(alignment: .leading, spacing: 6) {
@@ -661,7 +676,7 @@ struct GrammarWidgetEntryView: View {
     var entry: GrammarEntry
     @Environment(\.widgetFamily) var family
 
-    private let bgColor = Color(red: 0.937, green: 0.929, blue: 0.976)
+    private let bgColor = Color(red: 0.992, green: 0.855, blue: 0.325)
     private let surfaceColor = Color.white
     private let inkColor = Color(red: 0.102, green: 0.086, blue: 0.188)
     private let mutedColor = Color(red: 0.392, green: 0.376, blue: 0.478)
