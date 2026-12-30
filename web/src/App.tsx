@@ -359,7 +359,7 @@ export default function App() {
       }`}
     >
       {/* Top Bar */}
-      <header className="sm:sticky sm:top-0 z-30 border-b border-[var(--hairline)] bg-[var(--bg)]/85 backdrop-blur-md">
+      <header className="sm:sticky sm:top-0 z-30 border-b border-[var(--hairline)] bg-[var(--bg)]/85 backdrop-blur-md pt-[env(safe-area-inset-top)]">
         <div className="w-full px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-4">
           <button
             type="button"
