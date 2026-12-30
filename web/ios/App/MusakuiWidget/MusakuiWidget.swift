@@ -406,12 +406,9 @@ struct MusakuiWidgetEntryView: View {
         VStack(spacing: 6) {
             HStack {
                 Text(entry.activeCard?.l ?? "REVIEW")
-                    .font(.system(size: 9, weight: .heavy))
+                    .font(.system(size: 9.5, weight: .heavy))
                     .tracking(1.1)
-                    .padding(.horizontal, 6)
-                    .padding(.vertical, 2)
-                    .background(vermilion, in: Capsule())
-                    .foregroundStyle(.white)
+                    .foregroundStyle(inkColor.opacity(0.75))
                 Spacer()
                 Text("🔥 \(entry.streakDays)d")
                     .font(.system(size: 10, weight: .bold))
@@ -506,12 +503,10 @@ struct MusakuiWidgetEntryView: View {
 
                         if let lvl = card.l, !lvl.isEmpty {
                             Text(lvl)
-                                .font(.system(size: 9, weight: .heavy))
-                                .padding(.horizontal, 6)
-                                .padding(.vertical, 2)
-                                .background(vermilion, in: Capsule())
-                                .foregroundStyle(.white)
-                                .padding(7)
+                                .font(.system(size: 10, weight: .heavy))
+                                .foregroundStyle(mutedColor)
+                                .padding(.top, 7)
+                                .padding(.leading, 9)
                         }
                     }
                     .frame(width: 96, height: 96)
@@ -676,7 +671,7 @@ struct GrammarWidgetEntryView: View {
     var entry: GrammarEntry
     @Environment(\.widgetFamily) var family
 
-    private let bgColor = Color(red: 0.937, green: 0.929, blue: 0.976)
+    private let bgColor = Color(red: 0.992, green: 0.855, blue: 0.325)
     private let surfaceColor = Color.white
     private let inkColor = Color(red: 0.102, green: 0.086, blue: 0.188)
     private let mutedColor = Color(red: 0.365, green: 0.349, blue: 0.455)
