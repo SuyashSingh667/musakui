@@ -320,7 +320,7 @@ export function AuthModal({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Email address"
-                className="w-full rounded-xl border border-[var(--hairline)] bg-[var(--bg)]/60 px-3.5 py-2 text-sm outline-none focus:border-[var(--matcha)]"
+                className="w-full rounded-xl border border-[var(--hairline)] bg-[var(--bg)]/60 px-3.5 py-2 text-base sm:text-sm outline-none focus:border-[var(--matcha)]"
               />
               <input
                 type="password"
@@ -328,7 +328,7 @@ export function AuthModal({
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Password (min 6 characters)"
-                className="w-full rounded-xl border border-[var(--hairline)] bg-[var(--bg)]/60 px-3.5 py-2 text-sm outline-none focus:border-[var(--matcha)]"
+                className="w-full rounded-xl border border-[var(--hairline)] bg-[var(--bg)]/60 px-3.5 py-2 text-base sm:text-sm outline-none focus:border-[var(--matcha)]"
               />
 
               {error && (

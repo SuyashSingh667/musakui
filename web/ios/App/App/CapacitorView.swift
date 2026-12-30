@@ -112,6 +112,9 @@ public final class MusakuiBridgeViewController: CAPBridgeViewController {
         super.viewDidLoad()
         webView?.configuration.userContentController.add(widgetHandler, name: "musakuiWidget")
         webView?.configuration.userContentController.add(speechHandler, name: "musakuiSpeech")
+        webView?.scrollView.minimumZoomScale = 1.0
+        webView?.scrollView.maximumZoomScale = 1.0
+        webView?.scrollView.bouncesZoom = false
     }
 }
 
