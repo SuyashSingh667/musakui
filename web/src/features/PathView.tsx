@@ -276,19 +276,14 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
       {/* Top Level Header & Switcher */}
       <div className="rounded-3xl border border-[var(--hairline)] bg-[var(--surface)] p-5 sm:p-6 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center gap-3.5">
-            <div className="w-12 h-12 rounded-2xl bg-[var(--matcha)] text-white font-display text-lg font-extrabold flex items-center justify-center shadow-xs border border-[var(--ink)]/25">
-              {level}
-            </div>
-            <div>
-              <h1 className="font-display text-2xl font-extrabold leading-tight">
-                {level} Line
-              </h1>
-              <p className="text-xs sm:text-sm text-[var(--muted)]">
-                {learnedInLevel} of {levelKanji.length} kanji · stop {currentStopIdx + 1} of{' '}
-                {totalKanjiStops}
-              </p>
-            </div>
+          <div>
+            <h1 className="font-display text-2xl font-extrabold leading-tight">
+              {level} Line
+            </h1>
+            <p className="text-xs sm:text-sm text-[var(--muted)]">
+              {learnedInLevel} of {levelKanji.length} kanji · stop {currentStopIdx + 1} of{' '}
+              {totalKanjiStops}
+            </p>
           </div>
 
           {/* N5..N1 Switcher Pills */}
