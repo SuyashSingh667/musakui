@@ -1,6 +1,10 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { FirebaseAuthentication } from '@capacitor-firebase/authentication';
 import {
   createUserWithEmailAndPassword,
+  GoogleAuthProvider,
+  signInWithCredential,
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
@@ -53,11 +57,23 @@ export function AuthModal({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
+  const isNative = Capacitor.isNativePlatform();
+  const prevUserRef = useRef<User | null>(user);
+
+  useEffect(() => {
+    if (!prevUserRef.current && user && open) {
+      dialogRef.current?.close();
+      onClose();
+    }
+    prevUserRef.current = user;
+  }, [user, open, onClose]);
+
   useEffect(() => {
     const dlg = dialogRef.current;
     if (!dlg) return;
     if (open && !dlg.open) {
       setError(null);
+      setBusy(false);
       dlg.showModal();
     } else if (!open && dlg.open) {
       dlg.close();
@@ -68,7 +84,20 @@ export function AuthModal({
     setBusy(true);
     setError(null);
     try {
-      await signInWithPopup(auth, googleProvider);
+      if (isNative) {
+        const res = await FirebaseAuthentication.signInWithGoogle();
+        const idToken = res.credential?.idToken;
+        if (!idToken) {
+          throw new Error('Google Sign-In did not return an ID token.');
+        }
+        await signInWithCredential(
+          auth,
+          GoogleAuthProvider.credential(idToken, res.credential?.accessToken),
+        );
+      } else {
+        await signInWithPopup(auth, googleProvider);
+      }
+      dialogRef.current?.close();
       onClose();
     } catch (err) {
       setError(friendlyAuthError(err));
