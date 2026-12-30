@@ -76,27 +76,35 @@ describe('SRS scheduler', () => {
     expect(getLearnedCount(p)).toBe(1);
   });
 
-  it('hides reviewed kanji for 1 day and caps random quiz batch at 8', () => {
+  it('hides newly learned and reviewed kanji for 1 day and caps random quiz batch at 10', () => {
     const t0 = 1_700_000_000_000;
     const dayMs = 24 * 60 * 60 * 1000;
-    const chars = ['日', '一', '国', '人', '年', '大', '十', '二', '本', '中'];
+    const chars = ['日', '一', '国', '人', '年', '大', '十', '二', '本', '中', '長', '出'];
     const list = chars.map(mockKanji);
     const p = createInitialProgress();
     for (const c of chars) {
-      p.cards[c] = { ...createCard(c, t0), reps: 1 };
+      p.cards[c] = scheduleCard(createCard(c, t0), 'good', t0);
     }
 
-    const eligible = getEligibleReviewKanji(p, list, t0);
-    expect(eligible).toHaveLength(10);
-
-    const batch = pickReviewQuizBatch(eligible, 8);
-    expect(batch).toHaveLength(8);
-
-    // Mark all 10 reviewed
-    for (const c of chars) {
-      p.cards[c] = markQuizReviewed(p.cards[c], 'good', t0);
-    }
+    // Newly learned cards should not appear immediately
     expect(getEligibleReviewKanji(p, list, t0 + 1000)).toHaveLength(0);
-    expect(getEligibleReviewKanji(p, list, t0 + dayMs + 1)).toHaveLength(10);
+
+    // After 1 day, all 12 become eligible, and random batch caps at 10
+    const eligible = getEligibleReviewKanji(p, list, t0 + dayMs + 1);
+    expect(eligible).toHaveLength(12);
+
+    const batch = pickReviewQuizBatch(eligible, 10);
+    expect(batch).toHaveLength(10);
+
+    // If fewer than 10 eligible, returns all of them
+    expect(pickReviewQuizBatch(eligible.slice(0, 6), 10)).toHaveLength(6);
+
+    // Mark reviewed at t1: hidden again for 1 day
+    const t1 = t0 + dayMs + 1;
+    for (const c of chars) {
+      p.cards[c] = markQuizReviewed(p.cards[c], 'good', t1);
+    }
+    expect(getEligibleReviewKanji(p, list, t1 + 1000)).toHaveLength(0);
+    expect(getEligibleReviewKanji(p, list, t1 + dayMs + 1)).toHaveLength(12);
   });
 });

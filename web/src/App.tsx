@@ -305,7 +305,7 @@ export default function App() {
   const startReviewQuiz = () => {
     if (!data) return;
     const eligible = getEligibleReviewKanji(progress, data.kanji);
-    setReviewBatch(pickReviewQuizBatch(eligible, 8));
+    setReviewBatch(pickReviewQuizBatch(eligible, 10));
     navigate('review');
   };
 

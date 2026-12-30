@@ -80,7 +80,7 @@ export function TodayView({
 
   const now = Date.now();
   const eligibleReview = getEligibleReviewKanji(progress, data.kanji, now);
-  const reviewBatchCount = Math.min(8, eligibleReview.length);
+  const reviewBatchCount = Math.min(10, eligibleReview.length);
   const dueIds = new Set(
     Object.values(progress.cards)
       .filter((c) => c.dueAt <= now)

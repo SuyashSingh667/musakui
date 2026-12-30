@@ -101,6 +101,7 @@ export function scheduleCard(
     lapses,
     lastReviewedAt: now,
     dueAt: now + intervalDays * DAY_MS,
+    nextQuizAt: card.nextQuizAt ?? now + DAY_MS,
   };
 }
 
@@ -171,7 +172,8 @@ export function getEligibleReviewKanji(
   const eligible: KanjiEntry[] = [];
   for (const card of Object.values(progress.cards)) {
     if (card.reps < 1 || card.id.startsWith('kana:')) continue;
-    if ((card.nextQuizAt ?? 0) > now) continue;
+    const readyAt = card.nextQuizAt ?? card.lastReviewedAt + DAY_MS;
+    if (readyAt > now) continue;
     const entry = byChar.get(card.id);
     if (entry) eligible.push(entry);
   }
@@ -180,7 +182,7 @@ export function getEligibleReviewKanji(
 
 export function pickReviewQuizBatch(
   eligible: KanjiEntry[],
-  maxCount = 8,
+  maxCount = 10,
   rng: () => number = Math.random,
 ): KanjiEntry[] {
   if (eligible.length <= maxCount) return [...eligible];
