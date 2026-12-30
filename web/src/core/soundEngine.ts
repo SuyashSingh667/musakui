@@ -2,6 +2,9 @@ class SoundEngine {
   private ctx: AudioContext | null = null;
   private buffers = new Map<string, AudioBuffer>();
   private loading = new Map<string, Promise<AudioBuffer | null>>();
+  private ttsBuffers = new Map<string, AudioBuffer>();
+  private activeSpeechSource: AudioBufferSourceNode | null = null;
+  private speechRequestId = 0;
   private windSource: AudioBufferSourceNode | null = null;
   private windGain: GainNode | null = null;
   private cachedVoices: SpeechSynthesisVoice[] = [];
@@ -242,8 +245,87 @@ class SoundEngine {
     return true;
   }
 
-  speakJapanese(text: string): void {
-    if (this.muted) return;
+  private stopActiveSpeech(): void {
+    if (this.activeSpeechSource) {
+      try {
+        this.activeSpeechSource.stop();
+      } catch {
+        // Ignore if already stopped
+      }
+      this.activeSpeechSource = null;
+    }
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+        window.speechSynthesis.cancel();
+      }
+    }
+  }
+
+  private getTtsEndpoint(): string {
+    if (typeof window === 'undefined') return '/api/tts';
+    const isCapacitor =
+      window.location.protocol === 'capacitor:' ||
+      Boolean(
+        (
+          window as unknown as {
+            webkit?: { messageHandlers?: { musakuiSpeech?: unknown } };
+          }
+        ).webkit?.messageHandlers?.musakuiSpeech,
+      );
+    return isCapacitor ? 'https://musakui.vercel.app/api/tts' : '/api/tts';
+  }
+
+  private async playNeuralTTS(text: string, lang: 'ja-JP' | 'en-US'): Promise<boolean> {
+    const clean = text.trim();
+    if (!clean) return false;
+    const ctx = this.ensureContext();
+    if (!ctx) return false;
+
+    const reqId = ++this.speechRequestId;
+    this.stopActiveSpeech();
+
+    const cacheKey = `${lang}:${clean}`;
+    try {
+      let buf = this.ttsBuffers.get(cacheKey);
+      if (!buf) {
+        const controller = new AbortController();
+        const timer = window.setTimeout(() => controller.abort(), 3500);
+        const url = `${this.getTtsEndpoint()}?lang=${encodeURIComponent(lang)}&text=${encodeURIComponent(clean)}`;
+        const res = await fetch(url, { signal: controller.signal });
+        window.clearTimeout(timer);
+        if (!res.ok) return false;
+        const arr = await res.arrayBuffer();
+        if (reqId !== this.speechRequestId) return true;
+        buf = await ctx.decodeAudioData(arr);
+        this.ttsBuffers.set(cacheKey, buf);
+      }
+
+      if (reqId !== this.speechRequestId) return true;
+      if (ctx.state === 'suspended') {
+        await ctx.resume();
+      }
+      if (reqId !== this.speechRequestId) return true;
+
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      const gain = ctx.createGain();
+      gain.gain.value = 1.0;
+      src.connect(gain);
+      gain.connect(ctx.destination);
+      src.onended = () => {
+        if (this.activeSpeechSource === src) {
+          this.activeSpeechSource = null;
+        }
+      };
+      this.activeSpeechSource = src;
+      src.start();
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  private speakFallbackJapanese(text: string): void {
     if (this.speakNativeIOS(text, 'ja-JP', 0.5)) return;
     this.speakWithReadyVoices(() => {
       const utter = new SpeechSynthesisUtterance(text);
@@ -263,8 +345,7 @@ class SoundEngine {
     });
   }
 
-  speakStory(text: string): void {
-    if (this.muted) return;
+  private speakFallbackStory(text: string): void {
     if (this.speakNativeIOS(text, 'en-US', 0.51)) return;
     this.speakWithReadyVoices(() => {
       const utter = new SpeechSynthesisUtterance(text);
@@ -285,6 +366,26 @@ class SoundEngine {
       ]);
       if (enVoice) utter.voice = enVoice;
       return utter;
+    });
+  }
+
+  speakJapanese(text: string): void {
+    if (this.muted) return;
+    const reqId = this.speechRequestId + 1;
+    void this.playNeuralTTS(text, 'ja-JP').then((ok) => {
+      if (!ok && reqId === this.speechRequestId) {
+        this.speakFallbackJapanese(text);
+      }
+    });
+  }
+
+  speakStory(text: string): void {
+    if (this.muted) return;
+    const reqId = this.speechRequestId + 1;
+    void this.playNeuralTTS(text, 'en-US').then((ok) => {
+      if (!ok && reqId === this.speechRequestId) {
+        this.speakFallbackStory(text);
+      }
     });
   }
 }
