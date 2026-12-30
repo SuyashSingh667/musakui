@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: 'Musakui',
   webDir: 'dist',
   ios: {
-    contentInset: 'automatic',
+    contentInset: 'never',
   },
   plugins: {
     FirebaseAuthentication: {

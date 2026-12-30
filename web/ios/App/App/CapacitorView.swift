@@ -110,6 +110,10 @@ public final class MusakuiBridgeViewController: CAPBridgeViewController {
 
     public override func viewDidLoad() {
         super.viewDidLoad()
+        view.backgroundColor = UIColor(red: 0.937, green: 0.929, blue: 0.976, alpha: 1)
+        webView?.isOpaque = false
+        webView?.backgroundColor = .clear
+        webView?.scrollView.backgroundColor = .clear
         webView?.configuration.userContentController.add(widgetHandler, name: "musakuiWidget")
         webView?.configuration.userContentController.add(speechHandler, name: "musakuiSpeech")
         webView?.scrollView.minimumZoomScale = 1.0
