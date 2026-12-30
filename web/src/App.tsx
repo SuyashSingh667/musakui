@@ -11,6 +11,7 @@ import {
   Sun,
   Moon,
   User as UserIcon,
+  Settings,
 } from 'lucide-react';
 import { auth } from './core/firebase';
 import {
@@ -29,7 +30,12 @@ import {
   scheduleCard,
   updateStreak,
 } from './core/srs';
-import type { GradeRating, KanjiEntry, UserProgress } from './types/chirami';
+import type { GradeRating, JlptLevel, KanjiEntry, UserProgress } from './types/chirami';
+import {
+  N3_GRAMMAR_PATTERNS,
+  N4_GRAMMAR_PATTERNS,
+  N5_GRAMMAR_PATTERNS,
+} from './data/grammarPatterns';
 import { TodayView } from './features/TodayView';
 import { StudioView } from './features/StudioView';
 import { SearchView } from './features/SearchView';
@@ -38,6 +44,7 @@ import { PathView } from './features/PathView';
 import { ReviewQuizView } from './features/ReviewQuizView';
 import { ScrollView } from './features/ScrollView';
 import { AuthModal } from './features/AuthModal';
+import { SettingsModal } from './features/SettingsModal';
 
 type Tab = 'today' | 'studio' | 'grammar' | 'path' | 'scroll' | 'search' | 'review';
 type ThemePref = 'light' | 'dark';
@@ -55,6 +62,14 @@ export default function App() {
   const [reviewBatch, setReviewBatch] = useState<KanjiEntry[]>([]);
   const [user, setUser] = useState<User | null>(null);
   const [authOpen, setAuthOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [grammarWidgetLevel, setGrammarWidgetLevel] = useState<JlptLevel>(() => {
+    try {
+      const saved = localStorage.getItem('musakui_grammar_widget_level_v1') as JlptLevel | null;
+      if (saved && ['N5', 'N4', 'N3', 'N2', 'N1'].includes(saved)) return saved;
+    } catch {}
+    return 'N5';
+  });
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced' | 'error'>('idle');
   const hydratedUidRef = useRef<string | null>(null);
   const progressRef = useRef(progress);
@@ -98,6 +113,66 @@ export default function App() {
 
   useEffect(() => {
     saveProgress(progress);
+    const handler = (
+      window as unknown as {
+        webkit?: {
+          messageHandlers?: {
+            musakuiWidget?: { postMessage: (msg: unknown) => void };
+          };
+        };
+      }
+    ).webkit?.messageHandlers?.musakuiWidget;
+    if (handler) {
+      const practicedCards = Object.values(progress.cards)
+        .filter((c) => c.reps >= 1 && !c.id.startsWith('kana:'))
+        .map((c) => {
+          const entry = data?.kanjiByChar.get(c.id);
+          return {
+            c: c.id,
+            m: entry?.meanings.en?.slice(0, 2).join(', ') ?? '',
+            r: entry?.on?.[0] ?? entry?.kun?.[0] ?? '',
+            q: c.nextQuizAt ?? 0,
+          };
+        });
+      const nextReading =
+        activeKanji?.on?.[0] ?? activeKanji?.kun?.[0] ?? '';
+      const grammarPatterns = [
+        ...N5_GRAMMAR_PATTERNS.map((g) => ({
+          id: g.id,
+          l: 'N5',
+          p: g.pattern,
+          m: g.meaning,
+          j: g.example?.ja ?? '',
+          e: g.example?.en ?? '',
+        })),
+        ...N4_GRAMMAR_PATTERNS.map((g) => ({
+          id: g.id,
+          l: 'N4',
+          p: g.pattern,
+          m: g.meaning,
+          j: g.example?.ja ?? '',
+          e: g.example?.en ?? '',
+        })),
+        ...N3_GRAMMAR_PATTERNS.map((g) => ({
+          id: g.id,
+          l: 'N3',
+          p: g.pattern,
+          m: g.meaning,
+          j: g.example?.ja ?? '',
+          e: g.example?.en ?? '',
+        })),
+      ];
+      handler.postMessage({
+        learnedCount: practicedCards.length,
+        streakDays: progress.streakDays,
+        nextKanji: activeKanji?.c ?? '日',
+        nextMeaning: activeKanji?.meanings.en?.slice(0, 2).join(', ') ?? 'Day, Sun',
+        nextReading,
+        practicedCards,
+        grammarWidgetLevel,
+        grammarPatterns,
+      });
+    }
     if (!user || hydratedUidRef.current !== user.uid) return;
     setSyncStatus('syncing');
     const timer = window.setTimeout(() => {
@@ -106,7 +181,14 @@ export default function App() {
         .catch(() => setSyncStatus('error'));
     }, 600);
     return () => window.clearTimeout(timer);
-  }, [progress, user]);
+  }, [progress, user, data, grammarWidgetLevel]);
+
+  const handleChangeGrammarWidgetLevel = (lvl: JlptLevel) => {
+    setGrammarWidgetLevel(lvl);
+    try {
+      localStorage.setItem('musakui_grammar_widget_level_v1', lvl);
+    } catch {}
+  };
 
   const syncUserProgress = async (u: User) => {
     setSyncStatus('syncing');
@@ -354,6 +436,15 @@ export default function App() {
             </button>
             <button
               type="button"
+              onClick={() => setSettingsOpen(true)}
+              className="p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] hover:bg-[var(--elevated)] cursor-pointer"
+              aria-label="Settings"
+              title="Settings"
+            >
+              <Settings className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
               onClick={toggleTheme}
               className="p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] hover:bg-[var(--elevated)] cursor-pointer"
               aria-label="Toggle color theme"
@@ -452,6 +543,12 @@ export default function App() {
             (c) => c.reps >= 1 && !c.id.startsWith('kana:'),
           ).length
         }
+      />
+      <SettingsModal
+        open={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        grammarWidgetLevel={grammarWidgetLevel}
+        onChangeGrammarWidgetLevel={handleChangeGrammarWidgetLevel}
       />
     </div>
   );
