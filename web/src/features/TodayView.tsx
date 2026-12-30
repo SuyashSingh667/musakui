@@ -141,7 +141,7 @@ export function TodayView({
               </span>
             </div>
 
-            {reviewBatchCount > 0 && (
+            {reviewBatchCount > 0 ? (
               <div className="pt-1 sm:pt-2">
                 <button
                   type="button"
@@ -153,6 +153,17 @@ export function TodayView({
                   <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                 </button>
               </div>
+            ) : (
+              <div className="pt-1 sm:hidden">
+                <button
+                  type="button"
+                  onClick={() => onStartReview(data.kanjiByLevel.N5[0])}
+                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[var(--indigo)] text-white text-xs font-semibold cursor-pointer hover:opacity-90"
+                >
+                  Begin N5 Path
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
             )}
           </motion.section>
 
@@ -162,13 +173,15 @@ export function TodayView({
 
           {/* Centered Kanji Jar */}
           <section className="flex-1 min-h-0 flex items-center justify-center py-0 sm:py-1">
-            <div className="scale-[0.86] sm:scale-100 origin-center">
-              <KanjiJar
-                learnedKanji={learnedKanji}
-                dueIds={dueIds}
-                highlightedLevel={highlightedLevel}
-                onSelectKanji={(k) => onStartReview(k)}
-              />
+            <div className="h-[304px] sm:h-auto flex items-center justify-center">
+              <div className="scale-[0.76] sm:scale-100 origin-center">
+                <KanjiJar
+                  learnedKanji={learnedKanji}
+                  dueIds={dueIds}
+                  highlightedLevel={highlightedLevel}
+                  onSelectKanji={(k) => onStartReview(k)}
+                />
+              </div>
             </div>
           </section>
         </div>
@@ -176,9 +189,9 @@ export function TodayView({
         <ClassicalColumn side="right" />
       </div>
 
-      {/* Beginner Starter Strip when no cards learned yet */}
+      {/* Beginner Starter Strip when no cards learned yet (desktop) */}
       {learnedCount === 0 && (
-        <section className="rounded-3xl border border-[var(--indigo)]/25 bg-[var(--indigo)]/8 p-5 flex flex-wrap items-center justify-between gap-4">
+        <section className="hidden sm:flex rounded-3xl border border-[var(--indigo)]/25 bg-[var(--indigo)]/8 p-5 flex-wrap items-center justify-between gap-4">
           <div>
             <div className="text-xs font-bold uppercase tracking-wider text-[var(--indigo)]">
               First time here?
