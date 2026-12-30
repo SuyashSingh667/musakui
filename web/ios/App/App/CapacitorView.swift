@@ -7,6 +7,35 @@ import WidgetKit
 final class MusakuiSpeechMessageHandler: NSObject, WKScriptMessageHandler {
     private let synthesizer = AVSpeechSynthesizer()
 
+    private func bestVoice(for lang: String) -> AVSpeechSynthesisVoice? {
+        let prefix = String(lang.prefix(2)).lowercased()
+        let preferredNames = prefix == "ja"
+            ? ["o-ren", "kyoko", "siri"]
+            : ["ava", "zoe", "samantha", "allison", "karen", "serena", "siri", "daniel"]
+
+        let candidates = AVSpeechSynthesisVoice.speechVoices().filter {
+            $0.language.lowercased().hasPrefix(prefix)
+        }
+
+        let sorted = candidates.sorted { a, b in
+            if a.quality.rawValue != b.quality.rawValue {
+                return a.quality.rawValue > b.quality.rawValue
+            }
+            let aExact = a.language.lowercased() == lang.lowercased()
+            let bExact = b.language.lowercased() == lang.lowercased()
+            if aExact != bExact {
+                return aExact
+            }
+            let aName = a.name.lowercased()
+            let bName = b.name.lowercased()
+            let aIdx = preferredNames.firstIndex { aName.contains($0) } ?? preferredNames.count
+            let bIdx = preferredNames.firstIndex { bName.contains($0) } ?? preferredNames.count
+            return aIdx < bIdx
+        }
+
+        return sorted.first ?? AVSpeechSynthesisVoice(language: lang)
+    }
+
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
         guard let body = message.body as? [String: Any],
               let text = body["text"] as? String,
@@ -14,7 +43,7 @@ final class MusakuiSpeechMessageHandler: NSObject, WKScriptMessageHandler {
             return
         }
         let lang = (body["lang"] as? String) ?? "ja-JP"
-        let rate = (body["rate"] as? Double) ?? 0.48
+        let rate = (body["rate"] as? Double) ?? 0.5
 
         do {
             let session = AVAudioSession.sharedInstance()
@@ -27,9 +56,9 @@ final class MusakuiSpeechMessageHandler: NSObject, WKScriptMessageHandler {
         }
 
         let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: lang)
+        utterance.voice = bestVoice(for: lang)
         utterance.rate = Float(rate)
-        utterance.pitchMultiplier = 1.02
+        utterance.pitchMultiplier = 1.0
         synthesizer.speak(utterance)
     }
 }

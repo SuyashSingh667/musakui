@@ -173,10 +173,15 @@ class SoundEngine {
       v.lang.toLowerCase().startsWith(langPrefix.toLowerCase()),
     );
 
-    // Prefer smooth local/native voices over choppy network-streamed voices
-    const sorted = [...matching].sort((a, b) =>
-      a.localService === b.localService ? 0 : a.localService ? -1 : 1,
-    );
+    const qualityScore = (v: SpeechSynthesisVoice): number => {
+      const n = v.name.toLowerCase();
+      if (n.includes('premium') || n.includes('natural') || n.includes('neural')) return 4;
+      if (n.includes('enhanced') || n.includes('siri') || n.includes('google')) return 3;
+      if (v.localService) return 2;
+      return 1;
+    };
+
+    const sorted = [...matching].sort((a, b) => qualityScore(b) - qualityScore(a));
 
     for (const name of preferredNames) {
       const found = sorted.find((v) =>
@@ -239,16 +244,16 @@ class SoundEngine {
 
   speakJapanese(text: string): void {
     if (this.muted) return;
-    if (this.speakNativeIOS(text, 'ja-JP', 0.48)) return;
+    if (this.speakNativeIOS(text, 'ja-JP', 0.5)) return;
     this.speakWithReadyVoices(() => {
       const utter = new SpeechSynthesisUtterance(text);
       utter.lang = 'ja-JP';
       utter.rate = 0.96;
-      utter.pitch = 1.02;
+      utter.pitch = 1.0;
       const jaVoice = this.pickVoice('ja', [
-        'Kyoko',
-        'O-Ren',
         'Nanami',
+        'O-Ren',
+        'Kyoko',
         'Haruka',
         'Sayaka',
         'Google 日本語',
@@ -260,22 +265,20 @@ class SoundEngine {
 
   speakStory(text: string): void {
     if (this.muted) return;
-    if (this.speakNativeIOS(text, 'en-US', 0.5)) return;
+    if (this.speakNativeIOS(text, 'en-US', 0.51)) return;
     this.speakWithReadyVoices(() => {
       const utter = new SpeechSynthesisUtterance(text);
       utter.lang = 'en-US';
       utter.rate = 1.0;
-      utter.pitch = 1.02;
+      utter.pitch = 1.0;
       const enVoice = this.pickVoice('en', [
         'Ava',
+        'Zoe',
         'Samantha',
         'Allison',
         'Karen',
         'Victoria',
         'Serena',
-        'Kathy',
-        'Nicky',
-        'Shelley',
         'Aria',
         'Jenny',
         'Google US English',
