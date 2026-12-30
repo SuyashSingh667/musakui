@@ -110,6 +110,26 @@ body {
   min-height: 100%;
 }
 
+html.today-page,
+html.today-page body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html.today-page::-webkit-scrollbar,
+html.today-page body::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  html.today-page,
+  html.today-page body {
+    overflow: hidden;
+    height: 100%;
+    overscroll-behavior: none;
+  }
+}
+
 .font-display {
   font-family: "IM Fell English", "Shippori Mincho", Georgia, serif;
   letter-spacing: -0.01em;

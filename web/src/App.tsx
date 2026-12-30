@@ -343,6 +343,13 @@ export default function App() {
     { id: 'search', label: 'Search', icon: Search },
   ];
 
+  useEffect(() => {
+    document.documentElement.classList.toggle('today-page', tab === 'today');
+    return () => {
+      document.documentElement.classList.remove('today-page');
+    };
+  }, [tab]);
+
   return (
     <div
       className={`washi-grain flex flex-col ${
