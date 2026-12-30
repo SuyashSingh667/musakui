@@ -140,6 +140,7 @@ export default function App() {
         ...N5_GRAMMAR_PATTERNS.map((g) => ({
           id: g.id,
           l: 'N5',
+          g: g.group,
           p: g.pattern,
           m: g.meaning,
           j: g.example?.ja ?? '',
@@ -148,6 +149,7 @@ export default function App() {
         ...N4_GRAMMAR_PATTERNS.map((g) => ({
           id: g.id,
           l: 'N4',
+          g: g.group,
           p: g.pattern,
           m: g.meaning,
           j: g.example?.ja ?? '',
@@ -156,6 +158,7 @@ export default function App() {
         ...N3_GRAMMAR_PATTERNS.map((g) => ({
           id: g.id,
           l: 'N3',
+          g: g.group,
           p: g.pattern,
           m: g.meaning,
           j: g.example?.ja ?? '',
@@ -461,7 +464,13 @@ export default function App() {
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 pt-2.5 pb-28 sm:py-8 sm:pb-10">
+      <main
+        className={`flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 ${
+          tab === 'today'
+            ? 'pt-2 pb-20 sm:py-6 sm:pb-8 overflow-hidden sm:overflow-visible'
+            : 'pt-2.5 pb-28 sm:py-8 sm:pb-10'
+        }`}
+      >
         {tab === 'today' && (
           <TodayView
             data={data}

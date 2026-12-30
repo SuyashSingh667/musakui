@@ -95,7 +95,7 @@ export function TodayView({
 
   return (
     <div
-      className="space-y-4 sm:space-y-8"
+      className="h-full sm:h-auto flex flex-col justify-between sm:block space-y-1 sm:space-y-6"
       onClick={() => {
         if (highlightedLevel) setHighlightedLevel(null);
       }}
@@ -104,11 +104,11 @@ export function TodayView({
       <div className="flex items-stretch justify-center gap-0 lg:gap-8">
         <ClassicalColumn side="left" />
 
-        <div className="flex-1 max-w-2xl space-y-2.5 sm:space-y-6">
+        <div className="flex-1 max-w-2xl space-y-1 sm:space-y-5">
           <motion.section
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-center space-y-1.5 sm:space-y-3 pt-0 sm:pt-1"
+            className="text-center space-y-1 sm:space-y-2.5 pt-0 sm:pt-1"
           >
             <div className="hidden sm:block">
               <DebossedSeal />
@@ -142,15 +142,15 @@ export function TodayView({
             </div>
 
             {reviewBatchCount > 0 && (
-              <div className="pt-2">
+              <div className="pt-1 sm:pt-2">
                 <button
                   type="button"
                   onClick={onOpenReviewQuiz}
-                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border-2 border-[var(--ink)]/40 bg-[var(--vermilion)] text-white font-display text-base shadow-sm hover:opacity-95 active:scale-[0.99] transition cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 sm:px-6 py-1.5 sm:py-2.5 rounded-full border-2 border-[var(--ink)]/40 bg-[var(--vermilion)] text-white font-display text-sm sm:text-base shadow-sm hover:opacity-95 active:scale-[0.99] transition cursor-pointer"
                 >
-                  <Brush className="w-4 h-4" />
+                  <Brush className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   Review Kanjis ({reviewBatchCount})
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                 </button>
               </div>
             )}
@@ -161,7 +161,7 @@ export function TodayView({
           </div>
 
           {/* Centered Kanji Jar */}
-          <section className="flex justify-center py-0 sm:py-2 scale-[0.9] sm:scale-100 origin-top -mb-9 sm:mb-0">
+          <section className="flex justify-center py-0 sm:py-1 scale-[0.82] sm:scale-100 origin-center -my-6 sm:my-0">
             <KanjiJar
               learnedKanji={learnedKanji}
               dueIds={dueIds}
@@ -196,9 +196,11 @@ export function TodayView({
       )}
 
       {/* JLPT Level Dock Below the Jar */}
-      <VictorianDivider />
+      <div className="hidden sm:block">
+        <VictorianDivider />
+      </div>
       <section
-        className="relative h-[108px] sm:h-[116px] flex items-center justify-center"
+        className="relative h-[86px] sm:h-[110px] flex items-center justify-center"
         onClick={(e) => e.stopPropagation()}
       >
         <Dock
