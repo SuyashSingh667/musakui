@@ -1,8 +1,18 @@
+export function cleanEnglishForSpeech(text: string): string {
+  return text
+    .replace(/[\u3000-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff00-\uffef]+/g, '')
+    .replace(/\(\s*[,:;·/\-]*\s*\)/g, '')
+    .replace(/\s+([,.:;!?])/g, '$1')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
 class SoundEngine {
   private ctx: AudioContext | null = null;
   private buffers = new Map<string, AudioBuffer>();
   private loading = new Map<string, Promise<AudioBuffer | null>>();
   private ttsBuffers = new Map<string, AudioBuffer>();
+  private ttsLoading = new Map<string, Promise<AudioBuffer | null>>();
   private activeSpeechSource: AudioBufferSourceNode | null = null;
   private speechRequestId = 0;
   private windSource: AudioBufferSourceNode | null = null;
@@ -275,8 +285,51 @@ class SoundEngine {
     return isCapacitor ? 'https://musakui.vercel.app/api/tts' : '/api/tts';
   }
 
-  private async playNeuralTTS(text: string, lang: 'ja-JP' | 'en-US'): Promise<boolean> {
+  private loadNeuralTTS(clean: string, lang: 'ja-JP' | 'en-US'): Promise<AudioBuffer | null> {
+    const cacheKey = `${lang}:${clean}`;
+    const existing = this.ttsBuffers.get(cacheKey);
+    if (existing) return Promise.resolve(existing);
+    const inFlight = this.ttsLoading.get(cacheKey);
+    if (inFlight) return inFlight;
+
+    const ctx = this.ensureContext();
+    if (!ctx) return Promise.resolve(null);
+
+    const promise = (async () => {
+      try {
+        const controller = new AbortController();
+        const timer = window.setTimeout(() => controller.abort(), 4500);
+        const url = `${this.getTtsEndpoint()}?lang=${encodeURIComponent(lang)}&text=${encodeURIComponent(clean)}`;
+        const res = await fetch(url, { signal: controller.signal });
+        window.clearTimeout(timer);
+        if (!res.ok) return null;
+        const arr = await res.arrayBuffer();
+        const buf = await ctx.decodeAudioData(arr);
+        this.ttsBuffers.set(cacheKey, buf);
+        return buf;
+      } catch {
+        return null;
+      } finally {
+        this.ttsLoading.delete(cacheKey);
+      }
+    })();
+
+    this.ttsLoading.set(cacheKey, promise);
+    return promise;
+  }
+
+  preloadStory(text: string): void {
+    const clean = cleanEnglishForSpeech(text);
+    if (clean) void this.loadNeuralTTS(clean, 'en-US');
+  }
+
+  preloadJapanese(text: string): void {
     const clean = text.trim();
+    if (clean) void this.loadNeuralTTS(clean, 'ja-JP');
+  }
+
+  private async playNeuralTTS(text: string, lang: 'ja-JP' | 'en-US'): Promise<boolean> {
+    const clean = lang === 'en-US' ? cleanEnglishForSpeech(text) : text.trim();
     if (!clean) return false;
     const ctx = this.ensureContext();
     if (!ctx) return false;
@@ -284,23 +337,9 @@ class SoundEngine {
     const reqId = ++this.speechRequestId;
     this.stopActiveSpeech();
 
-    const cacheKey = `${lang}:${clean}`;
     try {
-      let buf = this.ttsBuffers.get(cacheKey);
-      if (!buf) {
-        const controller = new AbortController();
-        const timer = window.setTimeout(() => controller.abort(), 3500);
-        const url = `${this.getTtsEndpoint()}?lang=${encodeURIComponent(lang)}&text=${encodeURIComponent(clean)}`;
-        const res = await fetch(url, { signal: controller.signal });
-        window.clearTimeout(timer);
-        if (!res.ok) return false;
-        const arr = await res.arrayBuffer();
-        if (reqId !== this.speechRequestId) return true;
-        buf = await ctx.decodeAudioData(arr);
-        this.ttsBuffers.set(cacheKey, buf);
-      }
-
-      if (reqId !== this.speechRequestId) return true;
+      const buf = await this.loadNeuralTTS(clean, lang);
+      if (!buf || reqId !== this.speechRequestId) return Boolean(buf);
       if (ctx.state === 'suspended') {
         await ctx.resume();
       }
@@ -346,9 +385,11 @@ class SoundEngine {
   }
 
   private speakFallbackStory(text: string): void {
-    if (this.speakNativeIOS(text, 'en-US', 0.51)) return;
+    const clean = cleanEnglishForSpeech(text);
+    if (!clean) return;
+    if (this.speakNativeIOS(clean, 'en-US', 0.51)) return;
     this.speakWithReadyVoices(() => {
-      const utter = new SpeechSynthesisUtterance(text);
+      const utter = new SpeechSynthesisUtterance(clean);
       utter.lang = 'en-US';
       utter.rate = 1.0;
       utter.pitch = 1.0;

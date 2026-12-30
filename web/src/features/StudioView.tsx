@@ -65,7 +65,15 @@ export function StudioView({
     setRevealed(false);
     setJustCompleted(false);
     setActiveStroke1Based(1);
-  }, [activeKanji.c, mode, kanaIdx]);
+    if (mode === 'kanji') {
+      if (activeKanji.story?.line?.en) {
+        soundEngine.preloadStory(activeKanji.story.line.en);
+      }
+      if (activeKanji.word?.w) {
+        soundEngine.preloadJapanese(activeKanji.word.w);
+      }
+    }
+  }, [activeKanji, mode, kanaIdx]);
 
   const stepKanji = (delta: number) => {
     const next = (currentIndex + delta + levelKanji.length) % levelKanji.length;
@@ -291,19 +299,6 @@ export function StudioView({
                   </h2>
                 </div>
               </div>
-
-              <button
-                type="button"
-                onClick={() =>
-                  soundEngine.speakJapanese(
-                    activeKanji.word?.kana || activeKanji.kun[0] || activeKanji.on[0] || activeKanji.c,
-                  )
-                }
-                className="p-2.5 rounded-full border border-[var(--hairline)] bg-[var(--elevated)] hover:opacity-85 cursor-pointer"
-                aria-label="Pronounce kanji"
-              >
-                <Volume2 className="w-4 h-4" />
-              </button>
             </div>
 
             {isPromptHidden ? (
