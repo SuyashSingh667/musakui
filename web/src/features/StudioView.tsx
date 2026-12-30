@@ -65,6 +65,9 @@ export function StudioView({
     setRevealed(false);
     setJustCompleted(false);
     setActiveStroke1Based(1);
+  }, [activeKanji.c, mode, kanaIdx]);
+
+  useEffect(() => {
     if (mode === 'kanji') {
       if (activeKanji.story?.line?.en) {
         soundEngine.preloadStory(activeKanji.story.line.en);
@@ -73,7 +76,7 @@ export function StudioView({
         soundEngine.preloadJapanese(activeKanji.word.w);
       }
     }
-  }, [activeKanji, mode, kanaIdx]);
+  }, [activeKanji, mode]);
 
   const stepKanji = (delta: number) => {
     const next = (currentIndex + delta + levelKanji.length) % levelKanji.length;
@@ -88,6 +91,8 @@ export function StudioView({
 
   const cardState = progress.cards[activeKanji.c];
   const kanaCardState = activeKana ? progress.cards[`kana:${activeKana.c}`] : undefined;
+  const canAdvanceKanji = justCompleted || (cardState?.reps ?? 0) > 0;
+  const canAdvanceKana = justCompleted || (kanaCardState?.reps ?? 0) > 0;
   const isPromptHidden = recallMode && !revealed;
   const storySteps = activeKanji.story?.steps ?? [];
   const isStudyColorMode = !recallMode && storySteps.length >= 2;
@@ -185,16 +190,16 @@ export function StudioView({
             </span>
             <button
               type="button"
-              disabled={!justCompleted}
-              onClick={() => justCompleted && stepKanji(1)}
+              disabled={!canAdvanceKanji}
+              onClick={() => canAdvanceKanji && stepKanji(1)}
               className={`p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] transition ${
-                justCompleted
+                canAdvanceKanji
                   ? 'hover:bg-[var(--elevated)] cursor-pointer'
                   : 'opacity-40 cursor-not-allowed'
               }`}
               aria-label="Next kanji"
               title={
-                justCompleted
+                canAdvanceKanji
                   ? 'Next kanji'
                   : 'Complete all strokes in order first'
               }
@@ -217,16 +222,16 @@ export function StudioView({
             </span>
             <button
               type="button"
-              disabled={!justCompleted}
-              onClick={() => justCompleted && stepKana(1)}
+              disabled={!canAdvanceKana}
+              onClick={() => canAdvanceKana && stepKana(1)}
               className={`p-2 rounded-full border border-[var(--hairline)] bg-[var(--surface)] transition ${
-                justCompleted
+                canAdvanceKana
                   ? 'hover:bg-[var(--elevated)] cursor-pointer'
                   : 'opacity-40 cursor-not-allowed'
               }`}
               aria-label="Next kana"
               title={
-                justCompleted
+                canAdvanceKana
                   ? 'Next kana'
                   : 'Complete all strokes in order first'
               }
