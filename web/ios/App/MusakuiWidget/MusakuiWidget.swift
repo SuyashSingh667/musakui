@@ -676,11 +676,12 @@ struct GrammarWidgetEntryView: View {
     var entry: GrammarEntry
     @Environment(\.widgetFamily) var family
 
-    private let bgColor = Color(red: 0.992, green: 0.855, blue: 0.325)
+    private let bgColor = Color(red: 0.937, green: 0.929, blue: 0.976)
     private let surfaceColor = Color.white
     private let inkColor = Color(red: 0.102, green: 0.086, blue: 0.188)
-    private let mutedColor = Color(red: 0.392, green: 0.376, blue: 0.478)
+    private let mutedColor = Color(red: 0.365, green: 0.349, blue: 0.455)
     private let vermilion = Color(red: 0.961, green: 0.314, blue: 0.157)
+    private let cobalt = Color(red: 0.110, green: 0.306, blue: 0.847)
     private let matcha = Color(red: 0.133, green: 0.604, blue: 0.396)
 
     var body: some View {
@@ -797,10 +798,16 @@ struct GrammarWidgetEntryView: View {
     private func mediumView(_ item: GrammarPatternWidgetItem) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 6) {
-                Text("GRAMMAR · \(entry.level)")
+                Text(entry.level)
                     .font(.system(size: 9, weight: .heavy))
-                    .tracking(1.1)
-                    .foregroundStyle(vermilion)
+                    .padding(.horizontal, 6)
+                    .padding(.vertical, 2)
+                    .background(vermilion, in: Capsule())
+                    .foregroundStyle(.white)
+                Text("GRAMMAR")
+                    .font(.system(size: 9, weight: .heavy))
+                    .tracking(1.0)
+                    .foregroundStyle(inkColor)
                 if let grp = item.g, !grp.isEmpty {
                     Text("· \(grp)")
                         .font(.system(size: 9, weight: .semibold))
@@ -811,47 +818,60 @@ struct GrammarWidgetEntryView: View {
                 Button(intent: NextGrammarIntent()) {
                     Image(systemName: "arrow.clockwise")
                         .font(.system(size: 11, weight: .bold))
-                        .foregroundStyle(mutedColor)
+                        .foregroundStyle(inkColor.opacity(0.7))
+                        .padding(4)
+                        .background(surfaceColor, in: Circle())
                 }
                 .buttonStyle(.plain)
             }
 
-            Text(item.p)
-                .font(.system(size: 21, weight: .bold, design: .serif))
-                .foregroundStyle(inkColor)
-                .lineLimit(2)
-                .minimumScaleFactor(0.75)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(item.p)
+                    .font(.system(size: 19, weight: .bold, design: .serif))
+                    .foregroundStyle(inkColor)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
 
-            if entry.revealed {
-                Text(item.m)
-                    .font(.system(size: 13, weight: .semibold))
-                    .foregroundStyle(matcha)
-                    .lineLimit(2)
-
-                if !item.j.isEmpty {
-                    Text(item.j)
-                        .font(.system(size: 11, weight: .medium))
-                        .foregroundStyle(inkColor)
+                if entry.revealed {
+                    Text(item.m)
+                        .font(.system(size: 12.5, weight: .bold))
+                        .foregroundStyle(cobalt)
                         .lineLimit(1)
-                }
-                if !item.e.isEmpty {
-                    Text(item.e)
-                        .font(.system(size: 10, weight: .regular))
+                        .minimumScaleFactor(0.8)
+
+                    if !item.j.isEmpty {
+                        Text(item.j)
+                            .font(.system(size: 11, weight: .semibold))
+                            .foregroundStyle(inkColor)
+                            .lineLimit(1)
+                    }
+                    if !item.e.isEmpty {
+                        Text(item.e)
+                            .font(.system(size: 10, weight: .medium))
+                            .foregroundStyle(mutedColor)
+                            .lineLimit(1)
+                    }
+                } else {
+                    Text("Tap Show to reveal meaning & example")
+                        .font(.system(size: 11.5, weight: .medium))
                         .foregroundStyle(mutedColor)
                         .lineLimit(1)
                 }
-            } else {
-                Text("Do you know this pattern?")
-                    .font(.system(size: 12, weight: .medium))
-                    .foregroundStyle(mutedColor)
-                    .lineLimit(2)
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 10)
+            .padding(.vertical, 8)
+            .background(surfaceColor, in: RoundedRectangle(cornerRadius: 14))
+            .overlay(
+                RoundedRectangle(cornerRadius: 14)
+                    .stroke(inkColor.opacity(0.16), lineWidth: 1.2)
+            )
 
             Spacer(minLength: 0)
 
             actionButtons(item, compact: false)
         }
-        .padding(3)
+        .padding(2)
     }
 
     @ViewBuilder
