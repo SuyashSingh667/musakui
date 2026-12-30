@@ -274,7 +274,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
   return (
     <div className="max-w-3xl mx-auto space-y-6 pb-10">
       {/* Top Level Header & Switcher */}
-      <div className="rounded-3xl border border-[var(--hairline)] bg-[var(--surface)] p-5 sm:p-6 space-y-4">
+      <div className="rounded-3xl border-2 border-[var(--ink)]/15 bg-[var(--surface)] tactile-card p-5 sm:p-6 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <h1 className="font-display text-2xl font-extrabold leading-tight">
@@ -300,12 +300,12 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                   key={lvl}
                   type="button"
                   onClick={() => setLevel(lvl)}
-                  className={`inline-flex items-center gap-1 px-3 py-1.5 sm:px-4 sm:py-2 rounded-2xl border-2 text-xs font-extrabold transition cursor-pointer ${
+                  className={`inline-flex items-center gap-1 px-3 py-1.5 sm:px-4 sm:py-2 rounded-2xl border-2 text-xs font-extrabold tactile-pill cursor-pointer ${
                     isSelected
-                      ? 'border-[var(--matcha)] bg-[var(--matcha)] text-white shadow-xs'
+                      ? 'border-[var(--ink)]/30 bg-[var(--matcha)] text-white'
                       : lvlDone
                         ? 'border-[var(--vermilion)] bg-[var(--vermilion)]/15 text-[var(--vermilion)]'
-                        : 'border-[var(--hairline)] bg-[var(--bg)]/70 text-[var(--ink)] hover:bg-[var(--elevated)]'
+                        : 'border-[var(--hairline)] bg-[var(--bg)]/80 text-[var(--ink)] hover:bg-[var(--elevated)]'
                   }`}
                 >
                   <span>{lvl}</span>
@@ -453,10 +453,10 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                         <div
                           className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border-2 flex items-center justify-center text-[11px] font-extrabold transition ${
                             isCurrent
-                              ? 'border-[var(--vermilion)] bg-[var(--vermilion)] text-white ring-4 ring-[var(--vermilion)]/25'
+                              ? 'border-[var(--ink)] bg-[var(--vermilion)] text-white ring-4 ring-[var(--vermilion)]/25 shadow-[0_3px_0_rgba(26,22,48,0.28)]'
                               : isStopDone
-                                ? 'border-[var(--matcha)] bg-[var(--matcha)] text-white'
-                                : 'border-[var(--ink)]/40 bg-[var(--bg)] text-[var(--muted)]'
+                                ? 'border-[var(--ink)]/25 bg-[var(--matcha)] text-white shadow-[0_2px_0_rgba(26,22,48,0.2)]'
+                                : 'border-[var(--ink)]/35 bg-[var(--surface)] text-[var(--muted)] shadow-xs'
                           }`}
                         >
                           {isStopDone ? (
@@ -468,7 +468,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                           )}
                         </div>
                         {isCurrent && (
-                          <span className="absolute -top-6 left-1/2 -translate-x-1/2 whitespace-nowrap px-2 py-0.5 rounded-full bg-[var(--vermilion)] text-white text-[9px] font-bold shadow-xs">
+                          <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-0.5 rounded-full border border-[var(--ink)]/20 bg-[var(--vermilion)] text-white text-[9px] font-extrabold shadow-[0_2px_0_rgba(26,22,48,0.25)] animate-float-bob">
                             You&apos;re here
                           </span>
                         )}
@@ -478,7 +478,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                       <div
                         className={`w-full max-w-[172px] rounded-xl sm:rounded-2xl px-1 sm:px-2.5 py-1.5 sm:py-2 transition ${
                           isCurrent
-                            ? 'border-2 border-[var(--ink)] bg-[var(--surface)] shadow-md mt-1'
+                            ? 'border-2 border-[var(--ink)] bg-[var(--surface)] shadow-[0_4px_0_#1a1630,0_10px_22px_-8px_rgba(26,22,48,0.22)] mt-1.5'
                             : isLocked
                               ? 'bg-transparent opacity-55'
                               : 'bg-transparent'
@@ -497,8 +497,8 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                                   isLocked
                                     ? 'border border-dashed border-[var(--ink)]/30 bg-[var(--surface)]/40 text-[var(--muted)] cursor-not-allowed'
                                     : kLearned
-                                      ? `border-2 hover:scale-105 cursor-pointer ${TILE_ACCENTS[kIdx % TILE_ACCENTS.length]}`
-                                      : 'border border-dashed border-[var(--ink)]/30 bg-[var(--surface)]/60 text-[var(--ink)]/80 hover:scale-105 cursor-pointer'
+                                      ? `border-2 shadow-[0_2px_0_rgba(26,22,48,0.18)] hover:-translate-y-0.5 active:translate-y-[1px] cursor-pointer ${TILE_ACCENTS[kIdx % TILE_ACCENTS.length]}`
+                                      : 'border border-dashed border-[var(--ink)]/35 bg-[var(--surface)] text-[var(--ink)]/85 shadow-xs hover:-translate-y-0.5 cursor-pointer'
                                 }`}
                                 title={
                                   isLocked
@@ -536,7 +536,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
                 ) ?? nextKanjiStop.kanji[0];
               onOpenKanji(target);
             }}
-            className="w-full max-w-md rounded-2xl border-2 border-[var(--ink)] bg-[#ffd94a] text-[#1a1816] px-5 py-3 shadow-lg flex items-center justify-between hover:brightness-95 transition cursor-pointer"
+            className="w-full max-w-md rounded-2xl border-2 border-[var(--ink)] bg-[var(--gold)] text-[#1a1630] px-5 py-3 tactile-cta flex items-center justify-between hover:brightness-105 cursor-pointer"
           >
             <div className="text-left">
               <div className="text-[10px] font-extrabold uppercase tracking-widest opacity-70">

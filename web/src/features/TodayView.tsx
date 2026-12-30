@@ -146,7 +146,7 @@ export function TodayView({
                 <button
                   type="button"
                   onClick={onOpenReviewQuiz}
-                  className="inline-flex items-center gap-2 px-5 sm:px-6 py-1.5 sm:py-2.5 rounded-full border-2 border-[var(--ink)]/40 bg-[var(--vermilion)] text-white font-display text-sm sm:text-base shadow-sm hover:opacity-95 active:scale-[0.99] transition cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 sm:px-6 py-1.5 sm:py-2.5 rounded-full border-2 border-[var(--ink)] bg-[var(--vermilion)] text-white font-display text-sm sm:text-base tactile-cta hover:brightness-105 cursor-pointer"
                 >
                   <Brush className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   Review Kanjis ({reviewBatchCount})
