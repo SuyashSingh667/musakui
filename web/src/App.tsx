@@ -344,7 +344,13 @@ export default function App() {
   ];
 
   return (
-    <div className="min-h-screen washi-grain flex flex-col">
+    <div
+      className={`washi-grain flex flex-col ${
+        tab === 'today'
+          ? 'h-[100dvh] sm:min-h-screen sm:h-auto overflow-hidden sm:overflow-visible'
+          : 'min-h-screen'
+      }`}
+    >
       {/* Top Bar */}
       <header className="sticky top-0 z-30 border-b border-[var(--hairline)] bg-[var(--bg)]/85 backdrop-blur-md">
         <div className="w-full px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-4">
@@ -467,7 +473,7 @@ export default function App() {
       <main
         className={`flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 ${
           tab === 'today'
-            ? 'pt-2 pb-20 sm:py-6 sm:pb-8 overflow-hidden sm:overflow-visible'
+            ? 'min-h-0 flex flex-col pt-2 pb-[calc(4rem+env(safe-area-inset-bottom))] sm:py-6 sm:pb-8 overflow-hidden sm:overflow-visible'
             : 'pt-2.5 pb-28 sm:py-8 sm:pb-10'
         }`}
       >

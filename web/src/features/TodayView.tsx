@@ -95,16 +95,16 @@ export function TodayView({
 
   return (
     <div
-      className="h-full sm:h-auto flex flex-col justify-between sm:block space-y-1 sm:space-y-6"
+      className="flex-1 min-h-0 flex flex-col justify-between sm:block space-y-0 sm:space-y-6"
       onClick={() => {
         if (highlightedLevel) setHighlightedLevel(null);
       }}
     >
       {/* Classical Framed Greeting & Jar */}
-      <div className="flex items-stretch justify-center gap-0 lg:gap-8">
+      <div className="flex-1 min-h-0 flex items-stretch justify-center gap-0 lg:gap-8">
         <ClassicalColumn side="left" />
 
-        <div className="flex-1 max-w-2xl space-y-1 sm:space-y-5">
+        <div className="flex-1 min-h-0 max-w-2xl flex flex-col justify-between sm:block space-y-0 sm:space-y-5">
           <motion.section
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
@@ -161,13 +161,15 @@ export function TodayView({
           </div>
 
           {/* Centered Kanji Jar */}
-          <section className="flex justify-center py-0 sm:py-1 scale-[0.82] sm:scale-100 origin-center -my-6 sm:my-0">
-            <KanjiJar
-              learnedKanji={learnedKanji}
-              dueIds={dueIds}
-              highlightedLevel={highlightedLevel}
-              onSelectKanji={(k) => onStartReview(k)}
-            />
+          <section className="flex-1 min-h-0 flex items-center justify-center py-0 sm:py-1">
+            <div className="scale-[0.86] sm:scale-100 origin-center">
+              <KanjiJar
+                learnedKanji={learnedKanji}
+                dueIds={dueIds}
+                highlightedLevel={highlightedLevel}
+                onSelectKanji={(k) => onStartReview(k)}
+              />
+            </div>
           </section>
         </div>
 
@@ -200,7 +202,7 @@ export function TodayView({
         <VictorianDivider />
       </div>
       <section
-        className="relative h-[86px] sm:h-[110px] flex items-center justify-center"
+        className="relative shrink-0 h-[84px] sm:h-[110px] flex items-center justify-center"
         onClick={(e) => e.stopPropagation()}
       >
         <Dock
