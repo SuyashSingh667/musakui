@@ -358,7 +358,7 @@ export function PathView({ data, progress, onOpenKanji }: PathViewProps) {
               <path
                 d={progressTrackD}
                 fill="none"
-                stroke="#6c7f5e"
+                stroke="#1c4ed8"
                 strokeWidth={isMobileTrack ? 5 : 8}
                 strokeLinecap="round"
                 strokeLinejoin="round"

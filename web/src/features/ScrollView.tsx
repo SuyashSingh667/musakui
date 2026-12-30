@@ -44,11 +44,11 @@ export function ScrollView({ data, progress, onOpenKanji }: ScrollViewProps) {
     ctx.fillStyle = '#fbf6ea';
     ctx.fillRect(0, 0, width, height);
 
-    ctx.fillStyle = '#34382b';
+    ctx.fillStyle = '#1a1630';
     ctx.fillRect(16, 12, width - 32, 12);
     ctx.fillRect(16, height - 24, width - 32, 12);
 
-    ctx.fillStyle = '#34382b';
+    ctx.fillStyle = '#1a1630';
     ctx.font = 'bold 22px "IM Fell English", Georgia, serif';
     ctx.fillText(`My ${level} scroll`, padX, 62);
 
@@ -63,13 +63,13 @@ export function ScrollView({ data, progress, onOpenKanji }: ScrollViewProps) {
       const x = padX + col * (cellSize + gap);
       const y = headerH + row * (cellSize + gap);
 
-      ctx.strokeStyle = '#34382b';
+      ctx.strokeStyle = '#1a1630';
       ctx.lineWidth = 2.5;
       ctx.beginPath();
       ctx.roundRect(x, y, cellSize, cellSize, 16);
       ctx.stroke();
 
-      ctx.fillStyle = '#34382b';
+      ctx.fillStyle = '#1a1630';
       ctx.font = '42px "Shippori Mincho", serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';

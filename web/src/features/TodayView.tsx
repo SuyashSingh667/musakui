@@ -225,8 +225,8 @@ export function TodayView({
           panelHeight={72}
           gap={12}
           roundness={0.55}
-          badgeColor="#6c7f5e"
-          accentColor="#a63d2d"
+          badgeColor="#f55028"
+          accentColor="#1c4ed8"
           items={LEVELS.map((lvl): DockItemData => {
             const total = data.kanjiByLevel[lvl].length;
             const learned = data.kanjiByLevel[lvl].filter(

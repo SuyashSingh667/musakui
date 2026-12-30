@@ -350,12 +350,12 @@ struct MusakuiWidgetEntryView: View {
     var entry: MusakuiEntry
     @Environment(\.widgetFamily) var family
 
-    private let bgColor = Color(red: 0.957, green: 0.925, blue: 0.847)
-    private let surfaceColor = Color(red: 0.984, green: 0.965, blue: 0.918)
-    private let inkColor = Color(red: 0.204, green: 0.220, blue: 0.169)
-    private let mutedColor = Color(red: 0.416, green: 0.427, blue: 0.353)
-    private let vermilion = Color(red: 0.651, green: 0.239, blue: 0.176)
-    private let matcha = Color(red: 0.424, green: 0.498, blue: 0.369)
+    private let bgColor = Color(red: 0.937, green: 0.929, blue: 0.976)
+    private let surfaceColor = Color.white
+    private let inkColor = Color(red: 0.102, green: 0.086, blue: 0.188)
+    private let mutedColor = Color(red: 0.392, green: 0.376, blue: 0.478)
+    private let vermilion = Color(red: 0.961, green: 0.314, blue: 0.157)
+    private let matcha = Color(red: 0.133, green: 0.604, blue: 0.396)
 
     var body: some View {
         Group {
@@ -661,12 +661,12 @@ struct GrammarWidgetEntryView: View {
     var entry: GrammarEntry
     @Environment(\.widgetFamily) var family
 
-    private let bgColor = Color(red: 0.957, green: 0.925, blue: 0.847)
-    private let surfaceColor = Color(red: 0.984, green: 0.965, blue: 0.918)
-    private let inkColor = Color(red: 0.204, green: 0.220, blue: 0.169)
-    private let mutedColor = Color(red: 0.416, green: 0.427, blue: 0.353)
-    private let vermilion = Color(red: 0.651, green: 0.239, blue: 0.176)
-    private let matcha = Color(red: 0.424, green: 0.498, blue: 0.369)
+    private let bgColor = Color(red: 0.937, green: 0.929, blue: 0.976)
+    private let surfaceColor = Color.white
+    private let inkColor = Color(red: 0.102, green: 0.086, blue: 0.188)
+    private let mutedColor = Color(red: 0.392, green: 0.376, blue: 0.478)
+    private let vermilion = Color(red: 0.961, green: 0.314, blue: 0.157)
+    private let matcha = Color(red: 0.133, green: 0.604, blue: 0.396)
 
     var body: some View {
         Group {
