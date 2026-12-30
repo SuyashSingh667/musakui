@@ -363,19 +363,17 @@ struct MusakuiWidgetEntryView: View {
             case .systemMedium:
                 mediumView
             case .accessoryCircular:
-                let rawMeaning = entry.activeCard?.m ?? "sun"
-                let shortMeaning = rawMeaning.split(separator: ",").first.map(String.init)?.trimmingCharacters(in: .whitespacesAndNewlines) ?? rawMeaning
-                ZStack {
-                    AccessoryWidgetBackground()
-                    VStack(spacing: 1) {
-                        Text(entry.activeCard?.c ?? "日")
-                            .font(.system(size: 20, weight: .bold, design: .serif))
-                        Text(shortMeaning)
-                            .font(.system(size: 9.5, weight: .semibold))
-                            .lineLimit(1)
-                            .minimumScaleFactor(0.6)
-                            .padding(.horizontal, 4)
-                    }
+                let rawMeaning = entry.activeCard?.m ?? ""
+                let firstPart = rawMeaning.split(separator: ",").first.map(String.init)?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+                let displayMeaning = firstPart.isEmpty ? "sun" : firstPart
+                VStack(spacing: 1) {
+                    Text(entry.activeCard?.c ?? "日")
+                        .font(.system(size: 22, weight: .bold, design: .serif))
+                    Text(displayMeaning)
+                        .font(.system(size: 10, weight: .semibold))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .padding(.horizontal, 2)
                 }
             case .accessoryRectangular:
                 VStack(alignment: .leading, spacing: 2) {
@@ -395,7 +393,11 @@ struct MusakuiWidgetEntryView: View {
             }
         }
         .containerBackground(for: .widget) {
-            bgColor
+            if family == .accessoryCircular || family == .accessoryRectangular {
+                Color.clear
+            } else {
+                bgColor
+            }
         }
     }
 
