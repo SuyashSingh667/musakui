@@ -9,11 +9,26 @@ class SoundEngine {
   public muted = false;
 
   constructor() {
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      this.cachedVoices = window.speechSynthesis.getVoices();
-      window.speechSynthesis.addEventListener?.('voiceschanged', () => {
+    if (typeof window !== 'undefined') {
+      const unlock = () => {
+        const ctx = this.ensureContext();
+        if (ctx && ctx.state === 'suspended') {
+          void ctx.resume();
+        }
+        window.removeEventListener('pointerdown', unlock, true);
+        window.removeEventListener('touchstart', unlock, true);
+        window.removeEventListener('keydown', unlock, true);
+      };
+      window.addEventListener('pointerdown', unlock, { capture: true, passive: true });
+      window.addEventListener('touchstart', unlock, { capture: true, passive: true });
+      window.addEventListener('keydown', unlock, { capture: true, passive: true });
+
+      if ('speechSynthesis' in window) {
         this.cachedVoices = window.speechSynthesis.getVoices();
-      });
+        window.speechSynthesis.addEventListener?.('voiceschanged', () => {
+          this.cachedVoices = window.speechSynthesis.getVoices();
+        });
+      }
     }
   }
 
@@ -87,6 +102,13 @@ class SoundEngine {
   ): Promise<void> {
     const ctx = this.ensureContext();
     if (!ctx) return;
+    if (ctx.state === 'suspended') {
+      try {
+        await ctx.resume();
+      } catch {
+        // Ignore resume failure
+      }
+    }
     const buf = await this.loadBuffer(name);
     if (!buf) return;
 
@@ -198,7 +220,26 @@ class SoundEngine {
     window.speechSynthesis.speak(utter);
   }
 
+  private speakNativeIOS(text: string, lang: string, rate: number): boolean {
+    if (typeof window === 'undefined') return false;
+    const webkit = (
+      window as unknown as {
+        webkit?: {
+          messageHandlers?: {
+            musakuiSpeech?: { postMessage: (msg: unknown) => void };
+          };
+        };
+      }
+    ).webkit;
+    const handler = webkit?.messageHandlers?.musakuiSpeech;
+    if (!handler) return false;
+    handler.postMessage({ text, lang, rate });
+    return true;
+  }
+
   speakJapanese(text: string): void {
+    if (this.muted) return;
+    if (this.speakNativeIOS(text, 'ja-JP', 0.48)) return;
     this.speakWithReadyVoices(() => {
       const utter = new SpeechSynthesisUtterance(text);
       utter.lang = 'ja-JP';
@@ -218,6 +259,8 @@ class SoundEngine {
   }
 
   speakStory(text: string): void {
+    if (this.muted) return;
+    if (this.speakNativeIOS(text, 'en-US', 0.5)) return;
     this.speakWithReadyVoices(() => {
       const utter = new SpeechSynthesisUtterance(text);
       utter.lang = 'en-US';
