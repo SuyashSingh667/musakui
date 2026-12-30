@@ -108,7 +108,7 @@ export function TodayView({
           <motion.section
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-center space-y-1 sm:space-y-2.5 pt-0 sm:pt-1"
+            className="text-center space-y-1.5 sm:space-y-2.5 pt-2.5 sm:pt-3"
           >
             <div className="hidden sm:block">
               <DebossedSeal />
@@ -172,9 +172,9 @@ export function TodayView({
           </div>
 
           {/* Centered Kanji Jar */}
-          <section className="flex-1 min-h-0 flex items-center justify-center py-0 sm:py-1">
-            <div className="h-[304px] sm:h-auto flex items-center justify-center">
-              <div className="scale-[0.76] sm:scale-100 origin-center">
+          <section className="flex-1 min-h-0 flex items-center justify-center py-0 sm:py-3">
+            <div className="h-[348px] sm:h-auto flex items-center justify-center">
+              <div className="scale-[0.88] sm:scale-105 origin-center">
                 <KanjiJar
                   learnedKanji={learnedKanji}
                   dueIds={dueIds}
