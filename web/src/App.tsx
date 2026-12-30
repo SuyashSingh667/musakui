@@ -112,6 +112,13 @@ export default function App() {
   }, [activeKanji]);
 
   useEffect(() => {
+    document.documentElement.classList.toggle('today-page', tab === 'today');
+    return () => {
+      document.documentElement.classList.remove('today-page');
+    };
+  }, [tab]);
+
+  useEffect(() => {
     saveProgress(progress);
     const handler = (
       window as unknown as {
@@ -342,13 +349,6 @@ export default function App() {
     { id: 'grammar', label: 'Grammar', icon: Layers },
     { id: 'search', label: 'Search', icon: Search },
   ];
-
-  useEffect(() => {
-    document.documentElement.classList.toggle('today-page', tab === 'today');
-    return () => {
-      document.documentElement.classList.remove('today-page');
-    };
-  }, [tab]);
 
   return (
     <div
