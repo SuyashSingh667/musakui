@@ -1,14 +1,14 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Flame, Sparkles, Brush, ArrowRight } from 'lucide-react';
 import type { JlptLevel, KanjiEntry, UserProgress } from '../types/chirami';
 import { getEligibleReviewKanji, getLearnedCount } from '../core/srs';
 import type { LoadedDatasets } from '../data/stores';
 import { KanjiJar } from './KanjiJar';
+import Dock, { type DockItemData } from '../ui/Dock';
 import {
   ClassicalColumn,
   DebossedSeal,
-  VictorianCorner,
   VictorianDivider,
 } from '../ui/VictorianFlourish';
 
@@ -28,6 +28,41 @@ export function TodayView({
   onOpenReviewQuiz,
 }: TodayViewProps) {
   const [highlightedLevel, setHighlightedLevel] = useState<JlptLevel | null>(null);
+  const [isDark, setIsDark] = useState(() => {
+    if (typeof document === 'undefined') return false;
+    const scheme = document
+      .querySelector('meta[name="color-scheme"]')
+      ?.getAttribute('content');
+    return (
+      scheme === 'dark' ||
+      (scheme !== 'light' &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches)
+    );
+  });
+
+  useEffect(() => {
+    const update = () => {
+      const scheme = document
+        .querySelector('meta[name="color-scheme"]')
+        ?.getAttribute('content');
+      setIsDark(
+        scheme === 'dark' ||
+          (scheme !== 'light' &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches),
+      );
+    };
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    const observer = meta ? new MutationObserver(update) : null;
+    if (meta && observer) {
+      observer.observe(meta, { attributes: true, attributeFilter: ['content'] });
+    }
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    mq.addEventListener('change', update);
+    return () => {
+      observer?.disconnect();
+      mq.removeEventListener('change', update);
+    };
+  }, []);
   const learnedCount = getLearnedCount(progress);
   const hour = new Date().getHours();
   const isMorning = hour >= 4 && hour < 12;
@@ -160,49 +195,55 @@ export function TodayView({
         </section>
       )}
 
-      {/* JLPT Level Progress Bars Below the Jar */}
+      {/* JLPT Level Dock Below the Jar */}
       <VictorianDivider />
-      <section className="grid grid-cols-2 sm:grid-cols-5 gap-3">
-        {LEVELS.map((lvl) => {
-          const total = data.kanjiByLevel[lvl].length;
-          const learned = data.kanjiByLevel[lvl].filter(
-            (k) => (progress.cards[k.c]?.reps ?? 0) >= 1,
-          ).length;
-          const pct = total > 0 ? Math.round((learned / total) * 100) : 0;
+      <section
+        className="relative h-[108px] sm:h-[116px] flex items-center justify-center"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <Dock
+          theme={isDark ? 'dark' : 'light'}
+          baseItemSize={54}
+          magnification={74}
+          panelHeight={72}
+          gap={12}
+          roundness={0.55}
+          badgeColor="#6c7f5e"
+          accentColor="#a63d2d"
+          items={LEVELS.map((lvl): DockItemData => {
+            const total = data.kanjiByLevel[lvl].length;
+            const learned = data.kanjiByLevel[lvl].filter(
+              (k) => (progress.cards[k.c]?.reps ?? 0) >= 1,
+            ).length;
+            const pct = total > 0 ? Math.round((learned / total) * 100) : 0;
+            const isSelected = highlightedLevel === lvl;
 
-          const isSelected = highlightedLevel === lvl;
-
-          return (
-            <button
-              key={lvl}
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                setHighlightedLevel((prev) => (prev === lvl ? null : lvl));
-              }}
-              className={`relative text-left rounded-2xl border p-4 transition cursor-pointer overflow-hidden ${
-                isSelected
-                  ? 'border-[var(--vermilion)] bg-[var(--vermilion)]/10 ring-1 ring-[var(--vermilion)]/50'
-                  : 'border-[var(--hairline)] bg-[var(--surface)] hover:border-[var(--matcha)]'
-              }`}
-            >
-              <VictorianCorner position="tr" />
-              <div className="flex items-center justify-between">
-                <span className="font-display text-base font-bold">{lvl}</span>
-                <span className="text-xs text-[var(--muted)]">{pct}%</span>
-              </div>
-              <div className="mt-2 h-1.5 w-full rounded-full bg-[var(--elevated)] overflow-hidden">
-                <div
-                  className="h-full rounded-full bg-[var(--matcha)] transition-all duration-500"
-                  style={{ width: `${pct}%` }}
-                />
-              </div>
-              <div className="mt-2 text-xs text-[var(--muted)]">
-                {learned} / {total}
-              </div>
-            </button>
-          );
-        })}
+            return {
+              label: `${lvl} · ${learned} / ${total} (${pct}%)`,
+              active: isSelected,
+              badge: learned > 0 ? learned : undefined,
+              className: isSelected
+                ? '[&_.dock-face]:ring-2 [&_.dock-face]:ring-[var(--vermilion)]'
+                : undefined,
+              onClick: () =>
+                setHighlightedLevel((prev) => (prev === lvl ? null : lvl)),
+              icon: (
+                <div className="flex flex-col items-center justify-center leading-none gap-1">
+                  <span
+                    className={`font-display text-sm font-extrabold ${
+                      isSelected ? 'text-[var(--vermilion)]' : ''
+                    }`}
+                  >
+                    {lvl}
+                  </span>
+                  <span className="text-[9px] font-semibold opacity-65">
+                    {pct}%
+                  </span>
+                </div>
+              ),
+            };
+          })}
+        />
       </section>
     </div>
   );
