@@ -1,6 +1,6 @@
 # Musakui 
 
-A Victorian-styled Japanese kanji, kana, and grammar learning web application built with React, TypeScript, Tailwind CSS, and Framer Motion.
+A Japanese kanji, katakana, Hiragana, and grammar learning web application built with React, TypeScript, Tailwind CSS, and Framer Motion.
 
 **Live Demo:** https://suyashsingh667.github.io/musakui/
 
