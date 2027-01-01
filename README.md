@@ -1,4 +1,4 @@
-# Musakui — Victorian Kanji Studio
+# Musakui 
 
 A Victorian-styled Japanese kanji, kana, and grammar learning web application built with React, TypeScript, Tailwind CSS, and Framer Motion.
 
